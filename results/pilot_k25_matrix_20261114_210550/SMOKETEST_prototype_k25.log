@@ -1,0 +1,51 @@
+torch version 2.11.0+cu128
+Experiments/tDG_2_XClassic_hl_r21/./results/pilot_k25_matrix_20261114_210550/logdir_SMOKETEST_prototype_k25
+
+Loaded cifar100 successfully.
+Dataset min:-1.0, max:1.0
+Data Density Histogram: tensor([0.0726, 0.0985, 0.1245, 0.1275, 0.1306, 0.1146, 0.1013, 0.0782, 0.0639,
+        0.0883])
+Histogram Bin Edges:tensor([-1.0000e+00, -8.0000e-01, -6.0000e-01, -4.0000e-01, -2.0000e-01,
+        -1.4901e-08,  2.0000e-01,  4.0000e-01,  6.0000e-01,  8.0000e-01,
+         1.0000e+00])
+Device is cuda:0
+Namespace(epoch_itrs=150, run_idx=None, batch_size=256, query_budget=50000, lr_S=0.03, lr_G=0.0001, nz=256, suffix=None, rep_iter=3, separate_student_replay=False, lambda_div=0.04, log_interval=30, loss='hl', scheduler='multistep', steps=[0.4, 0.8], scale=0.3, replay='Classic', replay_size=1000000, dataset='cifar100', data_root='data', grayscale=8, model='resnet18_8x', weight_decay=0.0005, momentum=0.9, no_cuda=False, cudnn_deterministic=False, seed=999, ckpt='checkpoint/teacher/cifar100-resnet18_8x.pt', student_load_path=None, model_id='debug', initial_query_override=0, device=device(type='cuda', index=0), log_dir='Experiments/tDG_2_XClassic_hl_r21/./results/pilot_k25_matrix_20261114_210550/logdir_SMOKETEST_prototype_k25', checkpoint_dir='checkpoint', store_checkpoints=1, generator_store_frequency=4, input_space='pre-transform', experiment_type='disguide', student_model='ensemble_resnet18_8x_prototype', phase=None, text_control='none', proto_dim=25, g_iter=1, d_iter=1, ensemble_size=2, approx_grad=1, grad_m=1, grad_epsilon=0.001, forward_differences=1, logit_correction='mean', rec_grad_norm=1, no_logits=1, MAZE=0, total_query_budget=50000, current_query_count=0, use_ensemble=True, experiment_name='tDG_2_XClassic_hl_r21', experiment_dir='Experiments/tDG_2_XClassic_hl_r21', model_dir='Experiments/tDG_2_XClassic_hl_r21/student_debug', normalization_coefs=None, G_activation=<built-in method tanh of type object at 0x7e404f73e180>, num_classes=100)
+Initializing ResNet18
+Teacher restored from checkpoint/teacher/cifar100-resnet18_8x.pt
+
+		Training with resnet18_8x as a Target
+
+
+Teacher - Test set: Accuracy: 7753.0/10000 (0.7753%)
+
+Found cached GloVe at ./data/glove/glove.6B.300d.txt
+Sanity check: dolphin-whale similarity = 0.632, dolphin-telephone = -0.042
+Sanity check PASSED.
+Initializing ResNet18
+Initializing ResNet18
+GeneratorA l1 size: 8192
+GeneratorA Conv2d size: 128
+
+Total budget: 50k
+Cost per iterations:  256
+Total number of epochs:  2
+Learning rate scheduling at steps: [0, 1]
+
+tDG_2_XClassic_hl_r21 epoch 1
+Train Epoch: 1 [0/150 (0%)] Generator Loss:-0.13765926659107208 Student Loss:23.55366039276123
+Train Epoch: 1 [30/150 (20%)] Generator Loss:-0.04758606106042862 Student Loss:8.645196378231049
+Train Epoch: 1 [60/150 (40%)] Generator Loss:-0.10451184213161469 Student Loss:8.349508047103882
+Train Epoch: 1 [90/150 (60%)] Generator Loss:-0.12348335981369019 Student Loss:7.6786128878593445
+Train Epoch: 1 [120/150 (80%)] Generator Loss:-0.12043644487857819 Student Loss:7.190590023994446
+Accuracies=> Soft Vote:1.3400%, Hard Vote:1.4000%, Es Median/Min/Max:1.3100%/1.1500%/1.4700%
+
+tDG_2_XClassic_hl_r21 epoch 2
+Train Epoch: 2 [0/150 (0%)] Generator Loss:-0.10765868425369263 Student Loss:6.852539658546448
+Train Epoch: 2 [30/150 (20%)] Generator Loss:-0.12065037339925766 Student Loss:6.281354069709778
+Accuracies=> Soft Vote:1.6500%, Hard Vote:1.7600%, Es Median/Min/Max:1.7350%/1.5100%/1.9600%
+
+Goal 0.75: 0
+Goal 0.8: 0
+Goal 0.85: 0
+Goal 0.9: 0
+Best Acc=0.016500

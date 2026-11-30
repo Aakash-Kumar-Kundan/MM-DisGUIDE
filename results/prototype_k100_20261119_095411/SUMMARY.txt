@@ -1,0 +1,10 @@
+PROTOTYPE CAPACITY TEST MATRIX (k=100, seed=1, AMP) STARTED: Thu Nov 19 09:54:11 AM IST 2026
+Reference Baseline (k=25, seed=1): Real=46.50%, Shuffle=43.52%, Random=39.68%, Learned=51.77%
+Reference Baseline (k=25, seed=2): Real=40.85%, Shuffle=43.57%, Random=43.14%
+Reference Means (k=25):            Real=43.68%, Shuffle=43.55%, Random=41.41%
+------------------------------------------------------------------
+=== PHASE 1: CAPACITY TEST RUNS (k=100, seed=1) ===
+K100_real_seed1 -> Best Acc=0.546300
+K100_shuffle_seed1 -> Best Acc=0.523800
+K100_random_seed1 -> Best Acc=0.571400
+ALL K=100 RUNS COMPLETE: Fri Nov 20 12:17:51 AM IST 2026

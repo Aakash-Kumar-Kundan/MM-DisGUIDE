@@ -1,0 +1,9 @@
+=== FUSION STRATEGIES COMPARISON STARTED: Mon Nov 16 11:32:16 AM IST 2026 ===
+
+>>> [1/2] Starting Strategy A: Early Fusion (Concat + Shared MLP) at Mon Nov 16 11:32:16 AM IST 2026
+Strategy A Finished (exit=0) -> Best Acc=0.529500 at Mon Nov 16 04:30:01 PM IST 2026
+
+>>> [2/2] Starting Strategy B: Gated Fusion (Image-Only + Prototype) at Mon Nov 16 04:30:01 PM IST 2026
+Strategy B Finished (exit=0) -> Best Acc=0.608200 (Mean Gate Value: 0.9998) at Mon Nov 16 09:24:04 PM IST 2026
+
+=== ALL RUNS COMPLETED at Mon Nov 16 09:24:04 PM IST 2026 ===

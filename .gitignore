@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Datasets and embeddings (downloaded automatically via script)
+data/*
+!data/.gitkeep
+
+# Checkpoint model weights (large binaries - download or train separately)
+checkpoint/teacher/*
+!checkpoint/teacher/.gitkeep
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Temporary experiment runs / Tensorboard
+Experiments/
+tboard/
+latest_experiments.txt
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

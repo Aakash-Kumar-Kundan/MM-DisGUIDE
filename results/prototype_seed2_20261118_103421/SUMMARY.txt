@@ -1,0 +1,19 @@
+PROTOTYPE CONFIRMATION MATRIX (k=25, seed=2, AMP) STARTED: Wed Nov 18 10:34:21 AM IST 2026
+Seed 1 Baseline Reference: Real=46.50%, Shuffle=43.52%, Random=39.68%
+------------------------------------------------------------------
+=== PHASE 1: SEED 2 RUNS (k=25, seed=2) ===
+SEED2_real_k25 -> Best Acc=0.408500
+SEED2_shuffle_k25 -> Best Acc=0.435700
+SEED2_random_k25 -> Best Acc=0.431400
+ALL SEED 2 RUNS COMPLETE: Thu Nov 19 12:55:49 AM IST 2026
+
+==================================================================
+COMPARISON (Seed 1 vs Seed 2):
+Condition | Seed 1 Acc | Seed 2 Acc | Delta / Consistency
+------------------------------------------------------------------
+Real      | 46.50%     | (see above)|
+Shuffle   | 43.52%     | (see above)|
+Random    | 39.68%     | (see above)|
+==================================================================
+If Seed 2 preserves Real > Shuffle > Random, semantic ordering is
+robustly confirmed across seeds.

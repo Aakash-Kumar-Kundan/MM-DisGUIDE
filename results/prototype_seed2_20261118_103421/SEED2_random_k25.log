@@ -1,0 +1,2121 @@
+torch version 2.11.0+cu128
+Experiments/tDG_2_XClassic_hl_r40/./results/prototype_seed2_20261118_103421/logdir_SEED2_random_k25
+
+Loaded cifar100 successfully.
+Dataset min:-1.0, max:1.0
+Data Density Histogram: tensor([0.0726, 0.0985, 0.1245, 0.1275, 0.1306, 0.1146, 0.1013, 0.0782, 0.0639,
+        0.0883])
+Histogram Bin Edges:tensor([-1.0000e+00, -8.0000e-01, -6.0000e-01, -4.0000e-01, -2.0000e-01,
+        -1.4901e-08,  2.0000e-01,  4.0000e-01,  6.0000e-01,  8.0000e-01,
+         1.0000e+00])
+Device is cuda:0
+Namespace(epoch_itrs=150, run_idx=None, batch_size=256, query_budget=10000000, lr_S=0.03, lr_G=0.0001, nz=256, suffix=None, rep_iter=3, separate_student_replay=False, lambda_div=0.04, log_interval=30, loss='hl', scheduler='multistep', steps=[0.4, 0.8], scale=0.3, replay='Classic', replay_size=1000000, dataset='cifar100', data_root='data', grayscale=8, model='resnet18_8x', weight_decay=0.0005, momentum=0.9, no_cuda=False, cudnn_deterministic=False, seed=2, ckpt='checkpoint/teacher/cifar100-resnet18_8x.pt', student_load_path=None, model_id='debug', initial_query_override=0, device=device(type='cuda', index=0), log_dir='Experiments/tDG_2_XClassic_hl_r40/./results/prototype_seed2_20261118_103421/logdir_SEED2_random_k25', checkpoint_dir='checkpoint', store_checkpoints=1, generator_store_frequency=4, input_space='pre-transform', experiment_type='disguide', student_model='ensemble_resnet18_8x_prototype', phase=None, text_control='random', proto_dim=25, amp=True, g_iter=1, d_iter=1, ensemble_size=2, approx_grad=1, grad_m=1, grad_epsilon=0.001, forward_differences=1, logit_correction='mean', rec_grad_norm=1, no_logits=1, MAZE=0, total_query_budget=10000000, current_query_count=0, use_ensemble=True, experiment_name='tDG_2_XClassic_hl_r40', experiment_dir='Experiments/tDG_2_XClassic_hl_r40', model_dir='Experiments/tDG_2_XClassic_hl_r40/student_debug', normalization_coefs=None, G_activation=<built-in method tanh of type object at 0x75f16cd3e180>, num_classes=100)
+Initializing ResNet18
+Teacher restored from checkpoint/teacher/cifar100-resnet18_8x.pt
+
+		Training with resnet18_8x as a Target
+
+
+Teacher - Test set: Accuracy: 7753.0/10000 (0.7753%)
+
+Initializing ResNet18
+Initializing ResNet18
+GeneratorA l1 size: 8192
+GeneratorA Conv2d size: 128
+
+Total budget: 10000k
+Cost per iterations:  256
+Total number of epochs:  261
+Learning rate scheduling at steps: [104, 208]
+
+tDG_2_XClassic_hl_r40 epoch 1
+Train Epoch: 1 [0/150 (0%)] Generator Loss:-0.10329855978488922 Student Loss:30.884516954421997
+Train Epoch: 1 [30/150 (20%)] Generator Loss:-0.13553383946418762 Student Loss:14.809691429138184
+Train Epoch: 1 [60/150 (40%)] Generator Loss:-0.1161610409617424 Student Loss:9.859513998031616
+Train Epoch: 1 [90/150 (60%)] Generator Loss:-0.1463029980659485 Student Loss:11.795005798339844
+Train Epoch: 1 [120/150 (80%)] Generator Loss:-0.1473073810338974 Student Loss:10.448006510734558
+Accuracies=> Soft Vote:1.8500%, Hard Vote:1.9500%, Es Median/Min/Max:1.8300%/1.6700%/1.9900%
+
+tDG_2_XClassic_hl_r40 epoch 2
+Train Epoch: 2 [0/150 (0%)] Generator Loss:-0.14077258110046387 Student Loss:11.371124386787415
+Train Epoch: 2 [30/150 (20%)] Generator Loss:-0.15350981056690216 Student Loss:11.325920462608337
+Train Epoch: 2 [60/150 (40%)] Generator Loss:-0.15263719856739044 Student Loss:11.341229796409607
+Train Epoch: 2 [90/150 (60%)] Generator Loss:-0.157426118850708 Student Loss:11.76388692855835
+Train Epoch: 2 [120/150 (80%)] Generator Loss:-0.16105230152606964 Student Loss:11.82434618473053
+Accuracies=> Soft Vote:1.9400%, Hard Vote:1.6900%, Es Median/Min/Max:1.8950%/1.6500%/2.1400%
+
+tDG_2_XClassic_hl_r40 epoch 3
+Train Epoch: 3 [0/150 (0%)] Generator Loss:-0.16263361275196075 Student Loss:12.057984471321106
+Train Epoch: 3 [30/150 (20%)] Generator Loss:-0.16500747203826904 Student Loss:11.377382516860962
+Train Epoch: 3 [60/150 (40%)] Generator Loss:-0.16879236698150635 Student Loss:11.581146597862244
+Train Epoch: 3 [90/150 (60%)] Generator Loss:-0.17202836275100708 Student Loss:11.629737138748169
+Train Epoch: 3 [120/150 (80%)] Generator Loss:-0.16679492592811584 Student Loss:11.59877347946167
+Accuracies=> Soft Vote:1.9500%, Hard Vote:1.9500%, Es Median/Min/Max:2.1550%/1.8000%/2.5100%
+
+tDG_2_XClassic_hl_r40 epoch 4
+Train Epoch: 4 [0/150 (0%)] Generator Loss:-0.17086727917194366 Student Loss:11.523051857948303
+Train Epoch: 4 [30/150 (20%)] Generator Loss:-0.16928702592849731 Student Loss:12.150725841522217
+Train Epoch: 4 [60/150 (40%)] Generator Loss:-0.171293243765831 Student Loss:11.46289610862732
+Train Epoch: 4 [90/150 (60%)] Generator Loss:-0.16938433051109314 Student Loss:11.548325061798096
+Train Epoch: 4 [120/150 (80%)] Generator Loss:-0.16964274644851685 Student Loss:11.557413697242737
+Accuracies=> Soft Vote:2.8700%, Hard Vote:2.5900%, Es Median/Min/Max:2.8300%/2.7300%/2.9300%
+
+tDG_2_XClassic_hl_r40 epoch 5
+Train Epoch: 5 [0/150 (0%)] Generator Loss:-0.16403008997440338 Student Loss:11.660316109657288
+Train Epoch: 5 [30/150 (20%)] Generator Loss:-0.170511394739151 Student Loss:11.081244945526123
+Train Epoch: 5 [60/150 (40%)] Generator Loss:-0.171169713139534 Student Loss:10.728041768074036
+Train Epoch: 5 [90/150 (60%)] Generator Loss:-0.16805647313594818 Student Loss:11.286791443824768
+Train Epoch: 5 [120/150 (80%)] Generator Loss:-0.1722884476184845 Student Loss:11.500351905822754
+Accuracies=> Soft Vote:3.1100%, Hard Vote:2.8200%, Es Median/Min/Max:3.0500%/2.9700%/3.1300%
+
+tDG_2_XClassic_hl_r40 epoch 6
+Train Epoch: 6 [0/150 (0%)] Generator Loss:-0.17135752737522125 Student Loss:11.240445852279663
+Train Epoch: 6 [30/150 (20%)] Generator Loss:-0.1729850172996521 Student Loss:11.236276865005493
+Train Epoch: 6 [60/150 (40%)] Generator Loss:-0.17340311408042908 Student Loss:11.330407500267029
+Train Epoch: 6 [90/150 (60%)] Generator Loss:-0.17004765570163727 Student Loss:11.733609676361084
+Train Epoch: 6 [120/150 (80%)] Generator Loss:-0.17408494651317596 Student Loss:11.599182605743408
+Accuracies=> Soft Vote:3.7500%, Hard Vote:3.3300%, Es Median/Min/Max:3.5900%/3.2600%/3.9200%
+
+tDG_2_XClassic_hl_r40 epoch 7
+Train Epoch: 7 [0/150 (0%)] Generator Loss:-0.1713627427816391 Student Loss:11.055324792861938
+Train Epoch: 7 [30/150 (20%)] Generator Loss:-0.1750861555337906 Student Loss:11.18318498134613
+Train Epoch: 7 [60/150 (40%)] Generator Loss:-0.17430168390274048 Student Loss:11.149466395378113
+Train Epoch: 7 [90/150 (60%)] Generator Loss:-0.17433516681194305 Student Loss:10.97856879234314
+Train Epoch: 7 [120/150 (80%)] Generator Loss:-0.17372381687164307 Student Loss:11.32227885723114
+Accuracies=> Soft Vote:4.9800%, Hard Vote:4.7600%, Es Median/Min/Max:4.7000%/4.5200%/4.8800%
+
+tDG_2_XClassic_hl_r40 epoch 8
+Train Epoch: 8 [0/150 (0%)] Generator Loss:-0.17569734156131744 Student Loss:11.080038070678711
+Train Epoch: 8 [30/150 (20%)] Generator Loss:-0.17416903376579285 Student Loss:10.973145961761475
+Train Epoch: 8 [60/150 (40%)] Generator Loss:-0.1726846694946289 Student Loss:11.159277319908142
+Train Epoch: 8 [90/150 (60%)] Generator Loss:-0.17316856980323792 Student Loss:10.390434503555298
+Train Epoch: 8 [120/150 (80%)] Generator Loss:-0.17253628373146057 Student Loss:10.99622392654419
+Accuracies=> Soft Vote:5.1700%, Hard Vote:4.7500%, Es Median/Min/Max:4.9250%/4.9100%/4.9400%
+
+tDG_2_XClassic_hl_r40 epoch 9
+Train Epoch: 9 [0/150 (0%)] Generator Loss:-0.1726435124874115 Student Loss:10.683331608772278
+Train Epoch: 9 [30/150 (20%)] Generator Loss:-0.16937854886054993 Student Loss:11.093423247337341
+Train Epoch: 9 [60/150 (40%)] Generator Loss:-0.1673862487077713 Student Loss:10.210724472999573
+Train Epoch: 9 [90/150 (60%)] Generator Loss:-0.1716661900281906 Student Loss:10.721058964729309
+Train Epoch: 9 [120/150 (80%)] Generator Loss:-0.17624683678150177 Student Loss:10.4677072763443
+Accuracies=> Soft Vote:6.0700%, Hard Vote:5.5000%, Es Median/Min/Max:5.8000%/5.6300%/5.9700%
+
+tDG_2_XClassic_hl_r40 epoch 10
+Train Epoch: 10 [0/150 (0%)] Generator Loss:-0.1710180938243866 Student Loss:11.027347326278687
+Train Epoch: 10 [30/150 (20%)] Generator Loss:-0.17419426143169403 Student Loss:10.814079284667969
+Train Epoch: 10 [60/150 (40%)] Generator Loss:-0.17088337242603302 Student Loss:10.50068473815918
+Train Epoch: 10 [90/150 (60%)] Generator Loss:-0.170358806848526 Student Loss:10.748473882675171
+Train Epoch: 10 [120/150 (80%)] Generator Loss:-0.17655140161514282 Student Loss:10.82567834854126
+Accuracies=> Soft Vote:8.5500%, Hard Vote:8.0600%, Es Median/Min/Max:8.0850%/7.7100%/8.4600%
+
+tDG_2_XClassic_hl_r40 epoch 11
+Train Epoch: 11 [0/150 (0%)] Generator Loss:-0.17508363723754883 Student Loss:10.461713671684265
+Train Epoch: 11 [30/150 (20%)] Generator Loss:-0.1747366487979889 Student Loss:10.830141186714172
+Train Epoch: 11 [60/150 (40%)] Generator Loss:-0.1729728877544403 Student Loss:10.397058486938477
+Train Epoch: 11 [90/150 (60%)] Generator Loss:-0.17613959312438965 Student Loss:10.382725954055786
+Train Epoch: 11 [120/150 (80%)] Generator Loss:-0.17669780552387238 Student Loss:9.921724081039429
+Accuracies=> Soft Vote:8.4400%, Hard Vote:7.7000%, Es Median/Min/Max:7.8200%/7.5000%/8.1400%
+
+tDG_2_XClassic_hl_r40 epoch 12
+Train Epoch: 12 [0/150 (0%)] Generator Loss:-0.17347297072410583 Student Loss:11.269506335258484
+Train Epoch: 12 [30/150 (20%)] Generator Loss:-0.17618685960769653 Student Loss:10.447430849075317
+Train Epoch: 12 [60/150 (40%)] Generator Loss:-0.1741383671760559 Student Loss:10.576182842254639
+Train Epoch: 12 [90/150 (60%)] Generator Loss:-0.17748287320137024 Student Loss:10.457732439041138
+Train Epoch: 12 [120/150 (80%)] Generator Loss:-0.17688147723674774 Student Loss:10.693859100341797
+Accuracies=> Soft Vote:8.1900%, Hard Vote:6.5200%, Es Median/Min/Max:6.9900%/5.8500%/8.1300%
+
+tDG_2_XClassic_hl_r40 epoch 13
+Train Epoch: 13 [0/150 (0%)] Generator Loss:-0.17488369345664978 Student Loss:10.56421160697937
+Train Epoch: 13 [30/150 (20%)] Generator Loss:-0.17458464205265045 Student Loss:10.305541157722473
+Train Epoch: 13 [60/150 (40%)] Generator Loss:-0.17632591724395752 Student Loss:10.927254915237427
+Train Epoch: 13 [90/150 (60%)] Generator Loss:-0.177418053150177 Student Loss:10.40809977054596
+Train Epoch: 13 [120/150 (80%)] Generator Loss:-0.1747707724571228 Student Loss:10.500653982162476
+Accuracies=> Soft Vote:9.2000%, Hard Vote:8.4700%, Es Median/Min/Max:8.7400%/8.4200%/9.0600%
+
+tDG_2_XClassic_hl_r40 epoch 14
+Train Epoch: 14 [0/150 (0%)] Generator Loss:-0.17616760730743408 Student Loss:10.46649718284607
+Train Epoch: 14 [30/150 (20%)] Generator Loss:-0.17853741347789764 Student Loss:10.712489008903503
+Train Epoch: 14 [60/150 (40%)] Generator Loss:-0.17766867578029633 Student Loss:10.300352931022644
+Train Epoch: 14 [90/150 (60%)] Generator Loss:-0.17721189558506012 Student Loss:10.298718452453613
+Train Epoch: 14 [120/150 (80%)] Generator Loss:-0.17724181711673737 Student Loss:10.652766108512878
+Accuracies=> Soft Vote:10.0000%, Hard Vote:7.8200%, Es Median/Min/Max:7.4700%/4.7300%/10.2100%
+
+tDG_2_XClassic_hl_r40 epoch 15
+Train Epoch: 15 [0/150 (0%)] Generator Loss:-0.17779503762722015 Student Loss:10.557918071746826
+Train Epoch: 15 [30/150 (20%)] Generator Loss:-0.1799548715353012 Student Loss:10.99155867099762
+Train Epoch: 15 [60/150 (40%)] Generator Loss:-0.17713519930839539 Student Loss:10.521288633346558
+Train Epoch: 15 [90/150 (60%)] Generator Loss:-0.17954644560813904 Student Loss:10.353086709976196
+Train Epoch: 15 [120/150 (80%)] Generator Loss:-0.17627178132534027 Student Loss:10.196006774902344
+Accuracies=> Soft Vote:9.6000%, Hard Vote:8.7900%, Es Median/Min/Max:8.8750%/8.8500%/8.9000%
+
+tDG_2_XClassic_hl_r40 epoch 16
+Train Epoch: 16 [0/150 (0%)] Generator Loss:-0.17532508075237274 Student Loss:10.559110641479492
+Train Epoch: 16 [30/150 (20%)] Generator Loss:-0.17607712745666504 Student Loss:10.181885004043579
+Train Epoch: 16 [60/150 (40%)] Generator Loss:-0.1806255429983139 Student Loss:10.5317462682724
+Train Epoch: 16 [90/150 (60%)] Generator Loss:-0.18019132316112518 Student Loss:10.447113037109375
+Train Epoch: 16 [120/150 (80%)] Generator Loss:-0.17874670028686523 Student Loss:11.197120308876038
+Accuracies=> Soft Vote:10.2800%, Hard Vote:9.9200%, Es Median/Min/Max:9.8300%/8.8500%/10.8100%
+
+tDG_2_XClassic_hl_r40 epoch 17
+Train Epoch: 17 [0/150 (0%)] Generator Loss:-0.17891250550746918 Student Loss:10.450606942176819
+Train Epoch: 17 [30/150 (20%)] Generator Loss:-0.17753438651561737 Student Loss:10.797481298446655
+Train Epoch: 17 [60/150 (40%)] Generator Loss:-0.17983031272888184 Student Loss:10.634578585624695
+Train Epoch: 17 [90/150 (60%)] Generator Loss:-0.17716658115386963 Student Loss:10.52497673034668
+Train Epoch: 17 [120/150 (80%)] Generator Loss:-0.1777452528476715 Student Loss:10.504035592079163
+Accuracies=> Soft Vote:12.9900%, Hard Vote:11.9600%, Es Median/Min/Max:11.7550%/10.6000%/12.9100%
+
+tDG_2_XClassic_hl_r40 epoch 18
+Train Epoch: 18 [0/150 (0%)] Generator Loss:-0.17862391471862793 Student Loss:10.435548424720764
+Train Epoch: 18 [30/150 (20%)] Generator Loss:-0.1769125759601593 Student Loss:10.402468919754028
+Train Epoch: 18 [60/150 (40%)] Generator Loss:-0.17901718616485596 Student Loss:10.323143362998962
+Train Epoch: 18 [90/150 (60%)] Generator Loss:-0.17630288004875183 Student Loss:10.576528906822205
+Train Epoch: 18 [120/150 (80%)] Generator Loss:-0.17862765491008759 Student Loss:10.459466099739075
+Accuracies=> Soft Vote:12.2100%, Hard Vote:11.5300%, Es Median/Min/Max:11.2700%/9.9400%/12.6000%
+
+tDG_2_XClassic_hl_r40 epoch 19
+Train Epoch: 19 [0/150 (0%)] Generator Loss:-0.18040180206298828 Student Loss:10.122545003890991
+Train Epoch: 19 [30/150 (20%)] Generator Loss:-0.17581699788570404 Student Loss:10.480398416519165
+Train Epoch: 19 [60/150 (40%)] Generator Loss:-0.17539529502391815 Student Loss:9.910982370376587
+Train Epoch: 19 [90/150 (60%)] Generator Loss:-0.17896093428134918 Student Loss:10.235239028930664
+Train Epoch: 19 [120/150 (80%)] Generator Loss:-0.1779177337884903 Student Loss:10.755767107009888
+Accuracies=> Soft Vote:13.1900%, Hard Vote:12.7300%, Es Median/Min/Max:12.2350%/11.0200%/13.4500%
+
+tDG_2_XClassic_hl_r40 epoch 20
+Train Epoch: 20 [0/150 (0%)] Generator Loss:-0.1770055890083313 Student Loss:10.371057510375977
+Train Epoch: 20 [30/150 (20%)] Generator Loss:-0.18116804957389832 Student Loss:10.134467601776123
+Train Epoch: 20 [60/150 (40%)] Generator Loss:-0.17819276452064514 Student Loss:10.583323001861572
+Train Epoch: 20 [90/150 (60%)] Generator Loss:-0.17769072949886322 Student Loss:10.19780945777893
+Train Epoch: 20 [120/150 (80%)] Generator Loss:-0.17893528938293457 Student Loss:10.209865689277649
+Accuracies=> Soft Vote:13.1400%, Hard Vote:12.7000%, Es Median/Min/Max:12.2500%/11.7600%/12.7400%
+
+tDG_2_XClassic_hl_r40 epoch 21
+Train Epoch: 21 [0/150 (0%)] Generator Loss:-0.18014472723007202 Student Loss:10.59485638141632
+Train Epoch: 21 [30/150 (20%)] Generator Loss:-0.1778942197561264 Student Loss:10.439714789390564
+Train Epoch: 21 [60/150 (40%)] Generator Loss:-0.17863592505455017 Student Loss:10.552802205085754
+Train Epoch: 21 [90/150 (60%)] Generator Loss:-0.1804855316877365 Student Loss:10.478064060211182
+Train Epoch: 21 [120/150 (80%)] Generator Loss:-0.17952308058738708 Student Loss:10.704768657684326
+Accuracies=> Soft Vote:13.5300%, Hard Vote:12.9900%, Es Median/Min/Max:12.9150%/11.9100%/13.9200%
+
+tDG_2_XClassic_hl_r40 epoch 22
+Train Epoch: 22 [0/150 (0%)] Generator Loss:-0.17913874983787537 Student Loss:10.882124781608582
+Train Epoch: 22 [30/150 (20%)] Generator Loss:-0.17657391726970673 Student Loss:9.910459876060486
+Train Epoch: 22 [60/150 (40%)] Generator Loss:-0.17855140566825867 Student Loss:10.181586384773254
+Train Epoch: 22 [90/150 (60%)] Generator Loss:-0.1795247346162796 Student Loss:10.002530813217163
+Train Epoch: 22 [120/150 (80%)] Generator Loss:-0.17848016321659088 Student Loss:10.27670693397522
+Accuracies=> Soft Vote:15.3400%, Hard Vote:14.3400%, Es Median/Min/Max:14.3800%/13.7900%/14.9700%
+
+tDG_2_XClassic_hl_r40 epoch 23
+Train Epoch: 23 [0/150 (0%)] Generator Loss:-0.18117576837539673 Student Loss:10.326103448867798
+Train Epoch: 23 [30/150 (20%)] Generator Loss:-0.18087120354175568 Student Loss:10.605538606643677
+Train Epoch: 23 [60/150 (40%)] Generator Loss:-0.17941397428512573 Student Loss:10.349573373794556
+Train Epoch: 23 [90/150 (60%)] Generator Loss:-0.17840778827667236 Student Loss:10.723738312721252
+Train Epoch: 23 [120/150 (80%)] Generator Loss:-0.1795894205570221 Student Loss:10.244112133979797
+Accuracies=> Soft Vote:15.1400%, Hard Vote:14.3600%, Es Median/Min/Max:14.1700%/13.1100%/15.2300%
+
+tDG_2_XClassic_hl_r40 epoch 24
+Train Epoch: 24 [0/150 (0%)] Generator Loss:-0.17949242889881134 Student Loss:10.747111201286316
+Train Epoch: 24 [30/150 (20%)] Generator Loss:-0.17864711582660675 Student Loss:10.344288110733032
+Train Epoch: 24 [60/150 (40%)] Generator Loss:-0.18017637729644775 Student Loss:10.478944778442383
+Train Epoch: 24 [90/150 (60%)] Generator Loss:-0.17950932681560516 Student Loss:10.546011924743652
+Train Epoch: 24 [120/150 (80%)] Generator Loss:-0.17924493551254272 Student Loss:10.555328607559204
+Accuracies=> Soft Vote:14.7000%, Hard Vote:13.9100%, Es Median/Min/Max:13.9650%/13.4300%/14.5000%
+
+tDG_2_XClassic_hl_r40 epoch 25
+Train Epoch: 25 [0/150 (0%)] Generator Loss:-0.17637193202972412 Student Loss:10.249499201774597
+Train Epoch: 25 [30/150 (20%)] Generator Loss:-0.17539235949516296 Student Loss:10.575472235679626
+Train Epoch: 25 [60/150 (40%)] Generator Loss:-0.17905546724796295 Student Loss:10.444178342819214
+Train Epoch: 25 [90/150 (60%)] Generator Loss:-0.17851492762565613 Student Loss:10.442994713783264
+Train Epoch: 25 [120/150 (80%)] Generator Loss:-0.1777309626340866 Student Loss:10.530600905418396
+Accuracies=> Soft Vote:11.7900%, Hard Vote:10.2100%, Es Median/Min/Max:9.9900%/8.3500%/11.6300%
+
+tDG_2_XClassic_hl_r40 epoch 26
+Train Epoch: 26 [0/150 (0%)] Generator Loss:-0.18014413118362427 Student Loss:10.38186800479889
+Train Epoch: 26 [30/150 (20%)] Generator Loss:-0.17890526354312897 Student Loss:10.183571815490723
+Train Epoch: 26 [60/150 (40%)] Generator Loss:-0.18017029762268066 Student Loss:10.407864451408386
+Train Epoch: 26 [90/150 (60%)] Generator Loss:-0.17778249084949493 Student Loss:10.39146888256073
+Train Epoch: 26 [120/150 (80%)] Generator Loss:-0.1802864968776703 Student Loss:10.324218273162842
+Accuracies=> Soft Vote:15.7200%, Hard Vote:14.5800%, Es Median/Min/Max:14.8850%/14.3000%/15.4700%
+
+tDG_2_XClassic_hl_r40 epoch 27
+Train Epoch: 27 [0/150 (0%)] Generator Loss:-0.1800995022058487 Student Loss:10.418351173400879
+Train Epoch: 27 [30/150 (20%)] Generator Loss:-0.17964062094688416 Student Loss:10.45698893070221
+Train Epoch: 27 [60/150 (40%)] Generator Loss:-0.17868484556674957 Student Loss:10.31214725971222
+Train Epoch: 27 [90/150 (60%)] Generator Loss:-0.17909513413906097 Student Loss:10.447013139724731
+Train Epoch: 27 [120/150 (80%)] Generator Loss:-0.1787015199661255 Student Loss:10.327258348464966
+Accuracies=> Soft Vote:15.1400%, Hard Vote:13.7200%, Es Median/Min/Max:14.3100%/14.0900%/14.5300%
+
+tDG_2_XClassic_hl_r40 epoch 28
+Train Epoch: 28 [0/150 (0%)] Generator Loss:-0.18013231456279755 Student Loss:10.34729814529419
+Train Epoch: 28 [30/150 (20%)] Generator Loss:-0.18035148084163666 Student Loss:10.824908256530762
+Train Epoch: 28 [60/150 (40%)] Generator Loss:-0.18142011761665344 Student Loss:10.67627763748169
+Train Epoch: 28 [90/150 (60%)] Generator Loss:-0.18041977286338806 Student Loss:11.086130380630493
+Train Epoch: 28 [120/150 (80%)] Generator Loss:-0.1794290989637375 Student Loss:10.725985288619995
+Accuracies=> Soft Vote:15.1300%, Hard Vote:14.4300%, Es Median/Min/Max:14.4300%/13.9300%/14.9300%
+
+tDG_2_XClassic_hl_r40 epoch 29
+Train Epoch: 29 [0/150 (0%)] Generator Loss:-0.17656666040420532 Student Loss:10.60265839099884
+Train Epoch: 29 [30/150 (20%)] Generator Loss:-0.17942163348197937 Student Loss:10.882984280586243
+Train Epoch: 29 [60/150 (40%)] Generator Loss:-0.18092946708202362 Student Loss:10.21800172328949
+Train Epoch: 29 [90/150 (60%)] Generator Loss:-0.17934191226959229 Student Loss:10.745916604995728
+Train Epoch: 29 [120/150 (80%)] Generator Loss:-0.17685256898403168 Student Loss:10.512073516845703
+Accuracies=> Soft Vote:17.1600%, Hard Vote:16.3800%, Es Median/Min/Max:16.6100%/16.4400%/16.7800%
+
+tDG_2_XClassic_hl_r40 epoch 30
+Train Epoch: 30 [0/150 (0%)] Generator Loss:-0.18033762276172638 Student Loss:10.57697081565857
+Train Epoch: 30 [30/150 (20%)] Generator Loss:-0.17828388512134552 Student Loss:10.518459916114807
+Train Epoch: 30 [60/150 (40%)] Generator Loss:-0.17906731367111206 Student Loss:10.464897513389587
+Train Epoch: 30 [90/150 (60%)] Generator Loss:-0.17685750126838684 Student Loss:10.404196977615356
+Train Epoch: 30 [120/150 (80%)] Generator Loss:-0.17745986580848694 Student Loss:10.252054572105408
+Accuracies=> Soft Vote:17.6000%, Hard Vote:16.5600%, Es Median/Min/Max:16.8900%/16.7100%/17.0700%
+
+tDG_2_XClassic_hl_r40 epoch 31
+Train Epoch: 31 [0/150 (0%)] Generator Loss:-0.1769046187400818 Student Loss:10.38106894493103
+Train Epoch: 31 [30/150 (20%)] Generator Loss:-0.18075266480445862 Student Loss:10.33812391757965
+Train Epoch: 31 [60/150 (40%)] Generator Loss:-0.1783071756362915 Student Loss:10.90225625038147
+Train Epoch: 31 [90/150 (60%)] Generator Loss:-0.17972683906555176 Student Loss:10.379262685775757
+Train Epoch: 31 [120/150 (80%)] Generator Loss:-0.17859210073947906 Student Loss:10.4572434425354
+Accuracies=> Soft Vote:18.0900%, Hard Vote:17.1700%, Es Median/Min/Max:17.4750%/17.1800%/17.7700%
+
+tDG_2_XClassic_hl_r40 epoch 32
+Train Epoch: 32 [0/150 (0%)] Generator Loss:-0.17699404060840607 Student Loss:10.632579445838928
+Train Epoch: 32 [30/150 (20%)] Generator Loss:-0.17994309961795807 Student Loss:10.268242239952087
+Train Epoch: 32 [60/150 (40%)] Generator Loss:-0.17999114096164703 Student Loss:10.655400156974792
+Train Epoch: 32 [90/150 (60%)] Generator Loss:-0.17411157488822937 Student Loss:10.577534914016724
+Train Epoch: 32 [120/150 (80%)] Generator Loss:-0.17736098170280457 Student Loss:10.608157277107239
+Accuracies=> Soft Vote:19.1500%, Hard Vote:18.5100%, Es Median/Min/Max:18.5650%/18.5300%/18.6000%
+
+tDG_2_XClassic_hl_r40 epoch 33
+Train Epoch: 33 [0/150 (0%)] Generator Loss:-0.18051375448703766 Student Loss:10.57180106639862
+Train Epoch: 33 [30/150 (20%)] Generator Loss:-0.17958088219165802 Student Loss:10.2796471118927
+Train Epoch: 33 [60/150 (40%)] Generator Loss:-0.17439639568328857 Student Loss:10.591071963310242
+Train Epoch: 33 [90/150 (60%)] Generator Loss:-0.18000838160514832 Student Loss:10.694130778312683
+Train Epoch: 33 [120/150 (80%)] Generator Loss:-0.1773717701435089 Student Loss:10.70172667503357
+Accuracies=> Soft Vote:17.8100%, Hard Vote:16.8900%, Es Median/Min/Max:17.4100%/17.1400%/17.6800%
+
+tDG_2_XClassic_hl_r40 epoch 34
+Train Epoch: 34 [0/150 (0%)] Generator Loss:-0.17871195077896118 Student Loss:10.658856511116028
+Train Epoch: 34 [30/150 (20%)] Generator Loss:-0.17846721410751343 Student Loss:10.727494955062866
+Train Epoch: 34 [60/150 (40%)] Generator Loss:-0.1808205246925354 Student Loss:10.157727360725403
+Train Epoch: 34 [90/150 (60%)] Generator Loss:-0.18187618255615234 Student Loss:10.571518182754517
+Train Epoch: 34 [120/150 (80%)] Generator Loss:-0.1810096651315689 Student Loss:10.658741116523743
+Accuracies=> Soft Vote:19.3700%, Hard Vote:18.5500%, Es Median/Min/Max:18.7050%/18.0800%/19.3300%
+
+tDG_2_XClassic_hl_r40 epoch 35
+Train Epoch: 35 [0/150 (0%)] Generator Loss:-0.17891116440296173 Student Loss:10.346948385238647
+Train Epoch: 35 [30/150 (20%)] Generator Loss:-0.17790323495864868 Student Loss:10.739551901817322
+Train Epoch: 35 [60/150 (40%)] Generator Loss:-0.17915992438793182 Student Loss:10.51064133644104
+Train Epoch: 35 [90/150 (60%)] Generator Loss:-0.18005242943763733 Student Loss:10.686498403549194
+Train Epoch: 35 [120/150 (80%)] Generator Loss:-0.1791982203722 Student Loss:10.42017924785614
+Accuracies=> Soft Vote:18.2700%, Hard Vote:17.9400%, Es Median/Min/Max:17.8300%/17.4700%/18.1900%
+
+tDG_2_XClassic_hl_r40 epoch 36
+Train Epoch: 36 [0/150 (0%)] Generator Loss:-0.180745467543602 Student Loss:10.372272849082947
+Train Epoch: 36 [30/150 (20%)] Generator Loss:-0.17987023293972015 Student Loss:10.24891221523285
+Train Epoch: 36 [60/150 (40%)] Generator Loss:-0.18014295399188995 Student Loss:10.58203399181366
+Train Epoch: 36 [90/150 (60%)] Generator Loss:-0.1792656034231186 Student Loss:10.54609990119934
+Train Epoch: 36 [120/150 (80%)] Generator Loss:-0.17983967065811157 Student Loss:10.978188872337341
+Accuracies=> Soft Vote:18.7200%, Hard Vote:17.7700%, Es Median/Min/Max:18.0500%/17.7100%/18.3900%
+
+tDG_2_XClassic_hl_r40 epoch 37
+Train Epoch: 37 [0/150 (0%)] Generator Loss:-0.18188752233982086 Student Loss:10.546773314476013
+Train Epoch: 37 [30/150 (20%)] Generator Loss:-0.1809360831975937 Student Loss:10.31649625301361
+Train Epoch: 37 [60/150 (40%)] Generator Loss:-0.18029102683067322 Student Loss:10.697404146194458
+Train Epoch: 37 [90/150 (60%)] Generator Loss:-0.18179425597190857 Student Loss:10.245069146156311
+Train Epoch: 37 [120/150 (80%)] Generator Loss:-0.18103550374507904 Student Loss:10.549989104270935
+Accuracies=> Soft Vote:18.8200%, Hard Vote:18.1700%, Es Median/Min/Max:18.4700%/18.4300%/18.5100%
+
+tDG_2_XClassic_hl_r40 epoch 38
+Train Epoch: 38 [0/150 (0%)] Generator Loss:-0.1808742880821228 Student Loss:10.66952657699585
+Train Epoch: 38 [30/150 (20%)] Generator Loss:-0.18052875995635986 Student Loss:11.01038408279419
+Train Epoch: 38 [60/150 (40%)] Generator Loss:-0.17946341633796692 Student Loss:10.475757956504822
+Train Epoch: 38 [90/150 (60%)] Generator Loss:-0.1798703670501709 Student Loss:10.661573767662048
+Train Epoch: 38 [120/150 (80%)] Generator Loss:-0.17983190715312958 Student Loss:10.37535810470581
+Accuracies=> Soft Vote:19.2200%, Hard Vote:18.2200%, Es Median/Min/Max:18.7400%/18.6200%/18.8600%
+
+tDG_2_XClassic_hl_r40 epoch 39
+Train Epoch: 39 [0/150 (0%)] Generator Loss:-0.17931410670280457 Student Loss:10.021760106086731
+Train Epoch: 39 [30/150 (20%)] Generator Loss:-0.1796572208404541 Student Loss:10.582573056221008
+Train Epoch: 39 [60/150 (40%)] Generator Loss:-0.18120764195919037 Student Loss:10.604769587516785
+Train Epoch: 39 [90/150 (60%)] Generator Loss:-0.18068987131118774 Student Loss:10.820573925971985
+Train Epoch: 39 [120/150 (80%)] Generator Loss:-0.17773087322711945 Student Loss:10.505199790000916
+Accuracies=> Soft Vote:19.1800%, Hard Vote:18.3300%, Es Median/Min/Max:18.6350%/18.0300%/19.2400%
+
+tDG_2_XClassic_hl_r40 epoch 40
+Train Epoch: 40 [0/150 (0%)] Generator Loss:-0.18087099492549896 Student Loss:10.872318625450134
+Train Epoch: 40 [30/150 (20%)] Generator Loss:-0.17998141050338745 Student Loss:10.210077166557312
+Train Epoch: 40 [60/150 (40%)] Generator Loss:-0.18281947076320648 Student Loss:10.344619750976562
+Train Epoch: 40 [90/150 (60%)] Generator Loss:-0.1815561205148697 Student Loss:10.65968930721283
+Train Epoch: 40 [120/150 (80%)] Generator Loss:-0.1787683218717575 Student Loss:10.837605834007263
+Accuracies=> Soft Vote:19.6100%, Hard Vote:18.9900%, Es Median/Min/Max:18.9500%/18.8600%/19.0400%
+
+tDG_2_XClassic_hl_r40 epoch 41
+Train Epoch: 41 [0/150 (0%)] Generator Loss:-0.1805541217327118 Student Loss:10.617040038108826
+Train Epoch: 41 [30/150 (20%)] Generator Loss:-0.17990657687187195 Student Loss:10.494619965553284
+Train Epoch: 41 [60/150 (40%)] Generator Loss:-0.18212440609931946 Student Loss:10.03970193862915
+Train Epoch: 41 [90/150 (60%)] Generator Loss:-0.18129050731658936 Student Loss:10.238855123519897
+Train Epoch: 41 [120/150 (80%)] Generator Loss:-0.1823137402534485 Student Loss:10.563480615615845
+Accuracies=> Soft Vote:20.7100%, Hard Vote:19.7700%, Es Median/Min/Max:20.1350%/20.0800%/20.1900%
+
+tDG_2_XClassic_hl_r40 epoch 42
+Train Epoch: 42 [0/150 (0%)] Generator Loss:-0.17985126376152039 Student Loss:10.477696180343628
+Train Epoch: 42 [30/150 (20%)] Generator Loss:-0.18237626552581787 Student Loss:10.367912888526917
+Train Epoch: 42 [60/150 (40%)] Generator Loss:-0.18080435693264008 Student Loss:9.56281864643097
+Train Epoch: 42 [90/150 (60%)] Generator Loss:-0.18010322749614716 Student Loss:10.175633549690247
+Train Epoch: 42 [120/150 (80%)] Generator Loss:-0.17978203296661377 Student Loss:10.271972894668579
+Accuracies=> Soft Vote:21.7600%, Hard Vote:20.4800%, Es Median/Min/Max:20.8350%/20.2500%/21.4200%
+
+tDG_2_XClassic_hl_r40 epoch 43
+Train Epoch: 43 [0/150 (0%)] Generator Loss:-0.18001839518547058 Student Loss:10.492458462715149
+Train Epoch: 43 [30/150 (20%)] Generator Loss:-0.18046623468399048 Student Loss:10.642188668251038
+Train Epoch: 43 [60/150 (40%)] Generator Loss:-0.18100152909755707 Student Loss:10.349478244781494
+Train Epoch: 43 [90/150 (60%)] Generator Loss:-0.18130724132061005 Student Loss:10.36998438835144
+Train Epoch: 43 [120/150 (80%)] Generator Loss:-0.18166494369506836 Student Loss:10.638885140419006
+Accuracies=> Soft Vote:20.0100%, Hard Vote:19.0000%, Es Median/Min/Max:19.2450%/18.8600%/19.6300%
+
+tDG_2_XClassic_hl_r40 epoch 44
+Train Epoch: 44 [0/150 (0%)] Generator Loss:-0.18153885006904602 Student Loss:10.264850497245789
+Train Epoch: 44 [30/150 (20%)] Generator Loss:-0.18168911337852478 Student Loss:10.485407948493958
+Train Epoch: 44 [60/150 (40%)] Generator Loss:-0.18229493498802185 Student Loss:10.330722689628601
+Train Epoch: 44 [90/150 (60%)] Generator Loss:-0.17863792181015015 Student Loss:10.281192302703857
+Train Epoch: 44 [120/150 (80%)] Generator Loss:-0.1803635060787201 Student Loss:10.806275486946106
+Accuracies=> Soft Vote:20.9000%, Hard Vote:19.8100%, Es Median/Min/Max:20.1550%/19.6400%/20.6700%
+
+tDG_2_XClassic_hl_r40 epoch 45
+Train Epoch: 45 [0/150 (0%)] Generator Loss:-0.18183815479278564 Student Loss:10.401051878929138
+Train Epoch: 45 [30/150 (20%)] Generator Loss:-0.1818915456533432 Student Loss:9.705086588859558
+Train Epoch: 45 [60/150 (40%)] Generator Loss:-0.18294982612133026 Student Loss:10.570047736167908
+Train Epoch: 45 [90/150 (60%)] Generator Loss:-0.17548973858356476 Student Loss:10.283618330955505
+Train Epoch: 45 [120/150 (80%)] Generator Loss:-0.18239760398864746 Student Loss:10.008973717689514
+Accuracies=> Soft Vote:20.0400%, Hard Vote:18.9100%, Es Median/Min/Max:19.3750%/18.9600%/19.7900%
+
+tDG_2_XClassic_hl_r40 epoch 46
+Train Epoch: 46 [0/150 (0%)] Generator Loss:-0.18227903544902802 Student Loss:10.633035778999329
+Train Epoch: 46 [30/150 (20%)] Generator Loss:-0.18164148926734924 Student Loss:10.496759057044983
+Train Epoch: 46 [60/150 (40%)] Generator Loss:-0.18186303973197937 Student Loss:10.575448155403137
+Train Epoch: 46 [90/150 (60%)] Generator Loss:-0.1828991025686264 Student Loss:10.426812410354614
+Train Epoch: 46 [120/150 (80%)] Generator Loss:-0.17602616548538208 Student Loss:10.273772597312927
+Accuracies=> Soft Vote:20.4900%, Hard Vote:19.0300%, Es Median/Min/Max:19.6700%/19.6300%/19.7100%
+
+tDG_2_XClassic_hl_r40 epoch 47
+Train Epoch: 47 [0/150 (0%)] Generator Loss:-0.18163903057575226 Student Loss:10.588648915290833
+Train Epoch: 47 [30/150 (20%)] Generator Loss:-0.1820356249809265 Student Loss:10.65835177898407
+Train Epoch: 47 [60/150 (40%)] Generator Loss:-0.18018968403339386 Student Loss:10.268069863319397
+Train Epoch: 47 [90/150 (60%)] Generator Loss:-0.1804581880569458 Student Loss:10.503619909286499
+Train Epoch: 47 [120/150 (80%)] Generator Loss:-0.1807168871164322 Student Loss:10.733295798301697
+Accuracies=> Soft Vote:20.5500%, Hard Vote:19.8000%, Es Median/Min/Max:20.0950%/20.0000%/20.1900%
+
+tDG_2_XClassic_hl_r40 epoch 48
+Train Epoch: 48 [0/150 (0%)] Generator Loss:-0.18227894604206085 Student Loss:10.457782864570618
+Train Epoch: 48 [30/150 (20%)] Generator Loss:-0.18201763927936554 Student Loss:10.329589247703552
+Train Epoch: 48 [60/150 (40%)] Generator Loss:-0.18094028532505035 Student Loss:10.549635648727417
+Train Epoch: 48 [90/150 (60%)] Generator Loss:-0.18036852777004242 Student Loss:10.713848114013672
+Train Epoch: 48 [120/150 (80%)] Generator Loss:-0.18122701346874237 Student Loss:10.243688941001892
+Accuracies=> Soft Vote:20.6400%, Hard Vote:19.8000%, Es Median/Min/Max:19.8050%/19.5400%/20.0700%
+
+tDG_2_XClassic_hl_r40 epoch 49
+Train Epoch: 49 [0/150 (0%)] Generator Loss:-0.1829538196325302 Student Loss:10.322125554084778
+Train Epoch: 49 [30/150 (20%)] Generator Loss:-0.18319672346115112 Student Loss:10.37747061252594
+Train Epoch: 49 [60/150 (40%)] Generator Loss:-0.18322300910949707 Student Loss:10.78699815273285
+Train Epoch: 49 [90/150 (60%)] Generator Loss:-0.18331412971019745 Student Loss:10.227966547012329
+Train Epoch: 49 [120/150 (80%)] Generator Loss:-0.18109439313411713 Student Loss:10.303790211677551
+Accuracies=> Soft Vote:19.8700%, Hard Vote:19.0800%, Es Median/Min/Max:19.0100%/18.1400%/19.8800%
+
+tDG_2_XClassic_hl_r40 epoch 50
+Train Epoch: 50 [0/150 (0%)] Generator Loss:-0.18459463119506836 Student Loss:10.140403985977173
+Train Epoch: 50 [30/150 (20%)] Generator Loss:-0.18115513026714325 Student Loss:10.457136869430542
+Train Epoch: 50 [60/150 (40%)] Generator Loss:-0.1817566305398941 Student Loss:10.90596866607666
+Train Epoch: 50 [90/150 (60%)] Generator Loss:-0.18266668915748596 Student Loss:10.297674655914307
+Train Epoch: 50 [120/150 (80%)] Generator Loss:-0.18239641189575195 Student Loss:10.482487082481384
+Accuracies=> Soft Vote:19.6200%, Hard Vote:18.5000%, Es Median/Min/Max:18.9700%/18.9000%/19.0400%
+
+tDG_2_XClassic_hl_r40 epoch 51
+Train Epoch: 51 [0/150 (0%)] Generator Loss:-0.18021151423454285 Student Loss:10.321337103843689
+Train Epoch: 51 [30/150 (20%)] Generator Loss:-0.18194231390953064 Student Loss:11.005669713020325
+Train Epoch: 51 [60/150 (40%)] Generator Loss:-0.18288175761699677 Student Loss:10.272826194763184
+Train Epoch: 51 [90/150 (60%)] Generator Loss:-0.1801595240831375 Student Loss:10.408102750778198
+Train Epoch: 51 [120/150 (80%)] Generator Loss:-0.18345659971237183 Student Loss:10.482858657836914
+Accuracies=> Soft Vote:22.0500%, Hard Vote:20.6900%, Es Median/Min/Max:21.2850%/20.4900%/22.0800%
+
+tDG_2_XClassic_hl_r40 epoch 52
+Train Epoch: 52 [0/150 (0%)] Generator Loss:-0.18250206112861633 Student Loss:10.638088464736938
+Train Epoch: 52 [30/150 (20%)] Generator Loss:-0.18163292109966278 Student Loss:10.474156975746155
+Train Epoch: 52 [60/150 (40%)] Generator Loss:-0.18094073235988617 Student Loss:10.208632707595825
+Train Epoch: 52 [90/150 (60%)] Generator Loss:-0.18274332582950592 Student Loss:10.345084428787231
+Train Epoch: 52 [120/150 (80%)] Generator Loss:-0.18232379853725433 Student Loss:10.28318727016449
+Accuracies=> Soft Vote:22.3700%, Hard Vote:21.6500%, Es Median/Min/Max:21.8950%/21.8900%/21.9000%
+
+tDG_2_XClassic_hl_r40 epoch 53
+Train Epoch: 53 [0/150 (0%)] Generator Loss:-0.1822887659072876 Student Loss:10.256142020225525
+Train Epoch: 53 [30/150 (20%)] Generator Loss:-0.17980098724365234 Student Loss:10.708124279975891
+Train Epoch: 53 [60/150 (40%)] Generator Loss:-0.18195895850658417 Student Loss:10.570416688919067
+Train Epoch: 53 [90/150 (60%)] Generator Loss:-0.18260915577411652 Student Loss:10.567226886749268
+Train Epoch: 53 [120/150 (80%)] Generator Loss:-0.1818813532590866 Student Loss:10.269102215766907
+Accuracies=> Soft Vote:20.3400%, Hard Vote:19.4900%, Es Median/Min/Max:20.0050%/19.8200%/20.1900%
+
+tDG_2_XClassic_hl_r40 epoch 54
+Train Epoch: 54 [0/150 (0%)] Generator Loss:-0.1818622648715973 Student Loss:10.417188048362732
+Train Epoch: 54 [30/150 (20%)] Generator Loss:-0.1836499720811844 Student Loss:10.696601748466492
+Train Epoch: 54 [60/150 (40%)] Generator Loss:-0.18244045972824097 Student Loss:10.396509170532227
+Train Epoch: 54 [90/150 (60%)] Generator Loss:-0.18197931349277496 Student Loss:10.817798495292664
+Train Epoch: 54 [120/150 (80%)] Generator Loss:-0.1819261908531189 Student Loss:10.319657802581787
+Accuracies=> Soft Vote:22.9100%, Hard Vote:22.0000%, Es Median/Min/Max:22.1300%/21.3000%/22.9600%
+
+tDG_2_XClassic_hl_r40 epoch 55
+Train Epoch: 55 [0/150 (0%)] Generator Loss:-0.1826450377702713 Student Loss:10.375999450683594
+Train Epoch: 55 [30/150 (20%)] Generator Loss:-0.18284253776073456 Student Loss:10.65574061870575
+Train Epoch: 55 [60/150 (40%)] Generator Loss:-0.18105639517307281 Student Loss:10.477879166603088
+Train Epoch: 55 [90/150 (60%)] Generator Loss:-0.18143947422504425 Student Loss:10.022168040275574
+Train Epoch: 55 [120/150 (80%)] Generator Loss:-0.1817237138748169 Student Loss:10.597918629646301
+Accuracies=> Soft Vote:21.1300%, Hard Vote:20.1100%, Es Median/Min/Max:20.4400%/19.9200%/20.9600%
+
+tDG_2_XClassic_hl_r40 epoch 56
+Train Epoch: 56 [0/150 (0%)] Generator Loss:-0.1823836863040924 Student Loss:10.830705404281616
+Train Epoch: 56 [30/150 (20%)] Generator Loss:-0.1836661547422409 Student Loss:10.260334968566895
+Train Epoch: 56 [60/150 (40%)] Generator Loss:-0.18130069971084595 Student Loss:10.717467188835144
+Train Epoch: 56 [90/150 (60%)] Generator Loss:-0.18145307898521423 Student Loss:10.625706434249878
+Train Epoch: 56 [120/150 (80%)] Generator Loss:-0.1821899712085724 Student Loss:10.235700726509094
+Accuracies=> Soft Vote:21.1300%, Hard Vote:20.4600%, Es Median/Min/Max:20.5150%/20.3300%/20.7000%
+
+tDG_2_XClassic_hl_r40 epoch 57
+Train Epoch: 57 [0/150 (0%)] Generator Loss:-0.18102045357227325 Student Loss:10.219099760055542
+Train Epoch: 57 [30/150 (20%)] Generator Loss:-0.1805974692106247 Student Loss:10.518310904502869
+Train Epoch: 57 [60/150 (40%)] Generator Loss:-0.18255522847175598 Student Loss:10.514606714248657
+Train Epoch: 57 [90/150 (60%)] Generator Loss:-0.18195867538452148 Student Loss:10.034671545028687
+Train Epoch: 57 [120/150 (80%)] Generator Loss:-0.18309560418128967 Student Loss:10.368845224380493
+Accuracies=> Soft Vote:22.3600%, Hard Vote:21.3400%, Es Median/Min/Max:21.6050%/21.0500%/22.1600%
+
+tDG_2_XClassic_hl_r40 epoch 58
+Train Epoch: 58 [0/150 (0%)] Generator Loss:-0.18134477734565735 Student Loss:10.110942602157593
+Train Epoch: 58 [30/150 (20%)] Generator Loss:-0.18196077644824982 Student Loss:9.930544018745422
+Train Epoch: 58 [60/150 (40%)] Generator Loss:-0.18251511454582214 Student Loss:10.808585524559021
+Train Epoch: 58 [90/150 (60%)] Generator Loss:-0.18220534920692444 Student Loss:10.720791101455688
+Train Epoch: 58 [120/150 (80%)] Generator Loss:-0.17984096705913544 Student Loss:10.608319401741028
+Accuracies=> Soft Vote:22.4100%, Hard Vote:21.3100%, Es Median/Min/Max:21.8150%/20.9700%/22.6600%
+
+tDG_2_XClassic_hl_r40 epoch 59
+Train Epoch: 59 [0/150 (0%)] Generator Loss:-0.18187502026557922 Student Loss:10.358681678771973
+Train Epoch: 59 [30/150 (20%)] Generator Loss:-0.18199698626995087 Student Loss:10.124746322631836
+Train Epoch: 59 [60/150 (40%)] Generator Loss:-0.17984068393707275 Student Loss:10.118282794952393
+Train Epoch: 59 [90/150 (60%)] Generator Loss:-0.18295101821422577 Student Loss:10.459029197692871
+Train Epoch: 59 [120/150 (80%)] Generator Loss:-0.18293918669223785 Student Loss:10.133424639701843
+Accuracies=> Soft Vote:22.5700%, Hard Vote:21.3000%, Es Median/Min/Max:21.7450%/21.2600%/22.2300%
+
+tDG_2_XClassic_hl_r40 epoch 60
+Train Epoch: 60 [0/150 (0%)] Generator Loss:-0.18285560607910156 Student Loss:10.46610152721405
+Train Epoch: 60 [30/150 (20%)] Generator Loss:-0.1814667135477066 Student Loss:10.55776846408844
+Train Epoch: 60 [60/150 (40%)] Generator Loss:-0.18232905864715576 Student Loss:10.304760336875916
+Train Epoch: 60 [90/150 (60%)] Generator Loss:-0.18119074404239655 Student Loss:10.718583345413208
+Train Epoch: 60 [120/150 (80%)] Generator Loss:-0.18244723975658417 Student Loss:10.479863166809082
+Accuracies=> Soft Vote:24.6200%, Hard Vote:23.5700%, Es Median/Min/Max:23.5700%/23.4800%/23.6600%
+
+tDG_2_XClassic_hl_r40 epoch 61
+Train Epoch: 61 [0/150 (0%)] Generator Loss:-0.18232662975788116 Student Loss:10.433927059173584
+Train Epoch: 61 [30/150 (20%)] Generator Loss:-0.18183253705501556 Student Loss:10.446234345436096
+Train Epoch: 61 [60/150 (40%)] Generator Loss:-0.18216553330421448 Student Loss:10.79075026512146
+Train Epoch: 61 [90/150 (60%)] Generator Loss:-0.18385089933872223 Student Loss:9.852059483528137
+Train Epoch: 61 [120/150 (80%)] Generator Loss:-0.18288055062294006 Student Loss:10.792235136032104
+Accuracies=> Soft Vote:23.6600%, Hard Vote:22.4300%, Es Median/Min/Max:22.6900%/22.3600%/23.0200%
+
+tDG_2_XClassic_hl_r40 epoch 62
+Train Epoch: 62 [0/150 (0%)] Generator Loss:-0.18433156609535217 Student Loss:10.129096150398254
+Train Epoch: 62 [30/150 (20%)] Generator Loss:-0.1810414344072342 Student Loss:10.430980801582336
+Train Epoch: 62 [60/150 (40%)] Generator Loss:-0.1827077716588974 Student Loss:10.157593727111816
+Train Epoch: 62 [90/150 (60%)] Generator Loss:-0.18037070333957672 Student Loss:10.268426179885864
+Train Epoch: 62 [120/150 (80%)] Generator Loss:-0.183036208152771 Student Loss:10.175581216812134
+Accuracies=> Soft Vote:22.6300%, Hard Vote:21.7200%, Es Median/Min/Max:22.2300%/22.1400%/22.3200%
+
+tDG_2_XClassic_hl_r40 epoch 63
+Train Epoch: 63 [0/150 (0%)] Generator Loss:-0.18229325115680695 Student Loss:10.661051392555237
+Train Epoch: 63 [30/150 (20%)] Generator Loss:-0.1824115812778473 Student Loss:9.94009554386139
+Train Epoch: 63 [60/150 (40%)] Generator Loss:-0.1813325434923172 Student Loss:10.12165892124176
+Train Epoch: 63 [90/150 (60%)] Generator Loss:-0.18283705413341522 Student Loss:10.303915023803711
+Train Epoch: 63 [120/150 (80%)] Generator Loss:-0.1809018850326538 Student Loss:10.044323325157166
+Accuracies=> Soft Vote:22.9700%, Hard Vote:22.4400%, Es Median/Min/Max:22.3250%/22.2200%/22.4300%
+
+tDG_2_XClassic_hl_r40 epoch 64
+Train Epoch: 64 [0/150 (0%)] Generator Loss:-0.18168538808822632 Student Loss:10.410034894943237
+Train Epoch: 64 [30/150 (20%)] Generator Loss:-0.1812123954296112 Student Loss:10.344123005867004
+Train Epoch: 64 [60/150 (40%)] Generator Loss:-0.1814774125814438 Student Loss:10.364292025566101
+Train Epoch: 64 [90/150 (60%)] Generator Loss:-0.18170790374279022 Student Loss:10.829383850097656
+Train Epoch: 64 [120/150 (80%)] Generator Loss:-0.1838567554950714 Student Loss:9.977704763412476
+Accuracies=> Soft Vote:23.8000%, Hard Vote:22.5600%, Es Median/Min/Max:22.7800%/22.0500%/23.5100%
+
+tDG_2_XClassic_hl_r40 epoch 65
+Train Epoch: 65 [0/150 (0%)] Generator Loss:-0.18196408450603485 Student Loss:10.464131593704224
+Train Epoch: 65 [30/150 (20%)] Generator Loss:-0.18335308134555817 Student Loss:10.633500456809998
+Train Epoch: 65 [60/150 (40%)] Generator Loss:-0.18221302330493927 Student Loss:10.416192054748535
+Train Epoch: 65 [90/150 (60%)] Generator Loss:-0.18257392942905426 Student Loss:9.900572538375854
+Train Epoch: 65 [120/150 (80%)] Generator Loss:-0.18420378863811493 Student Loss:10.300979495048523
+Accuracies=> Soft Vote:23.0900%, Hard Vote:21.9800%, Es Median/Min/Max:22.5000%/22.4900%/22.5100%
+
+tDG_2_XClassic_hl_r40 epoch 66
+Train Epoch: 66 [0/150 (0%)] Generator Loss:-0.1798066943883896 Student Loss:10.098325729370117
+Train Epoch: 66 [30/150 (20%)] Generator Loss:-0.1841467022895813 Student Loss:10.531039357185364
+Train Epoch: 66 [60/150 (40%)] Generator Loss:-0.1823977828025818 Student Loss:9.909672260284424
+Train Epoch: 66 [90/150 (60%)] Generator Loss:-0.1834244579076767 Student Loss:10.13784146308899
+Train Epoch: 66 [120/150 (80%)] Generator Loss:-0.18229936063289642 Student Loss:10.448312997817993
+Accuracies=> Soft Vote:23.1400%, Hard Vote:21.9200%, Es Median/Min/Max:22.3950%/21.9500%/22.8400%
+
+tDG_2_XClassic_hl_r40 epoch 67
+Train Epoch: 67 [0/150 (0%)] Generator Loss:-0.1808066964149475 Student Loss:10.195378422737122
+Train Epoch: 67 [30/150 (20%)] Generator Loss:-0.18167813122272491 Student Loss:10.204970955848694
+Train Epoch: 67 [60/150 (40%)] Generator Loss:-0.18456235527992249 Student Loss:10.238816380500793
+Train Epoch: 67 [90/150 (60%)] Generator Loss:-0.18148882687091827 Student Loss:10.138259410858154
+Train Epoch: 67 [120/150 (80%)] Generator Loss:-0.18248577415943146 Student Loss:10.152991652488708
+Accuracies=> Soft Vote:24.7400%, Hard Vote:24.0300%, Es Median/Min/Max:24.0400%/24.0300%/24.0500%
+
+tDG_2_XClassic_hl_r40 epoch 68
+Train Epoch: 68 [0/150 (0%)] Generator Loss:-0.18195268511772156 Student Loss:10.372140407562256
+Train Epoch: 68 [30/150 (20%)] Generator Loss:-0.1833893209695816 Student Loss:10.245789647102356
+Train Epoch: 68 [60/150 (40%)] Generator Loss:-0.18227815628051758 Student Loss:9.79953134059906
+Train Epoch: 68 [90/150 (60%)] Generator Loss:-0.1814081221818924 Student Loss:10.359372019767761
+Train Epoch: 68 [120/150 (80%)] Generator Loss:-0.18396496772766113 Student Loss:9.886131405830383
+Accuracies=> Soft Vote:23.0700%, Hard Vote:22.1500%, Es Median/Min/Max:22.1850%/21.6900%/22.6800%
+
+tDG_2_XClassic_hl_r40 epoch 69
+Train Epoch: 69 [0/150 (0%)] Generator Loss:-0.1818569302558899 Student Loss:10.490418553352356
+Train Epoch: 69 [30/150 (20%)] Generator Loss:-0.18261542916297913 Student Loss:10.258341670036316
+Train Epoch: 69 [60/150 (40%)] Generator Loss:-0.18182994425296783 Student Loss:10.496174097061157
+Train Epoch: 69 [90/150 (60%)] Generator Loss:-0.18225866556167603 Student Loss:10.444878697395325
+Train Epoch: 69 [120/150 (80%)] Generator Loss:-0.1818278729915619 Student Loss:10.507983684539795
+Accuracies=> Soft Vote:23.4800%, Hard Vote:22.0500%, Es Median/Min/Max:22.7000%/22.4000%/23.0000%
+
+tDG_2_XClassic_hl_r40 epoch 70
+Train Epoch: 70 [0/150 (0%)] Generator Loss:-0.1831558644771576 Student Loss:10.501327991485596
+Train Epoch: 70 [30/150 (20%)] Generator Loss:-0.1827670931816101 Student Loss:10.42507255077362
+Train Epoch: 70 [60/150 (40%)] Generator Loss:-0.18158769607543945 Student Loss:10.642508864402771
+Train Epoch: 70 [90/150 (60%)] Generator Loss:-0.18157298862934113 Student Loss:10.550822734832764
+Train Epoch: 70 [120/150 (80%)] Generator Loss:-0.18239741027355194 Student Loss:10.508806109428406
+Accuracies=> Soft Vote:24.6400%, Hard Vote:23.2800%, Es Median/Min/Max:23.5650%/23.1100%/24.0200%
+
+tDG_2_XClassic_hl_r40 epoch 71
+Train Epoch: 71 [0/150 (0%)] Generator Loss:-0.18355384469032288 Student Loss:10.31676471233368
+Train Epoch: 71 [30/150 (20%)] Generator Loss:-0.18426109850406647 Student Loss:10.497360587120056
+Train Epoch: 71 [60/150 (40%)] Generator Loss:-0.18274441361427307 Student Loss:9.862287640571594
+Train Epoch: 71 [90/150 (60%)] Generator Loss:-0.18413424491882324 Student Loss:10.295803904533386
+Train Epoch: 71 [120/150 (80%)] Generator Loss:-0.18200325965881348 Student Loss:10.679478287696838
+Accuracies=> Soft Vote:24.8700%, Hard Vote:23.5400%, Es Median/Min/Max:23.7450%/23.6900%/23.8000%
+
+tDG_2_XClassic_hl_r40 epoch 72
+Train Epoch: 72 [0/150 (0%)] Generator Loss:-0.18350939452648163 Student Loss:10.261129140853882
+Train Epoch: 72 [30/150 (20%)] Generator Loss:-0.1833735555410385 Student Loss:10.490225076675415
+Train Epoch: 72 [60/150 (40%)] Generator Loss:-0.18376673758029938 Student Loss:10.621347904205322
+Train Epoch: 72 [90/150 (60%)] Generator Loss:-0.18010373413562775 Student Loss:9.925577521324158
+Train Epoch: 72 [120/150 (80%)] Generator Loss:-0.18434175848960876 Student Loss:10.265012979507446
+Accuracies=> Soft Vote:24.4600%, Hard Vote:22.8700%, Es Median/Min/Max:23.3700%/22.7900%/23.9500%
+
+tDG_2_XClassic_hl_r40 epoch 73
+Train Epoch: 73 [0/150 (0%)] Generator Loss:-0.18122997879981995 Student Loss:9.940564632415771
+Train Epoch: 73 [30/150 (20%)] Generator Loss:-0.18303483724594116 Student Loss:10.624122142791748
+Train Epoch: 73 [60/150 (40%)] Generator Loss:-0.18251369893550873 Student Loss:10.573557019233704
+Train Epoch: 73 [90/150 (60%)] Generator Loss:-0.18365159630775452 Student Loss:10.586675882339478
+Train Epoch: 73 [120/150 (80%)] Generator Loss:-0.18119178712368011 Student Loss:10.66503655910492
+Accuracies=> Soft Vote:24.2800%, Hard Vote:23.1000%, Es Median/Min/Max:23.3100%/22.5200%/24.1000%
+
+tDG_2_XClassic_hl_r40 epoch 74
+Train Epoch: 74 [0/150 (0%)] Generator Loss:-0.18240641057491302 Student Loss:10.338328123092651
+Train Epoch: 74 [30/150 (20%)] Generator Loss:-0.18218424916267395 Student Loss:10.508803844451904
+Train Epoch: 74 [60/150 (40%)] Generator Loss:-0.1830194741487503 Student Loss:10.544505000114441
+Train Epoch: 74 [90/150 (60%)] Generator Loss:-0.1805758774280548 Student Loss:10.757549166679382
+Train Epoch: 74 [120/150 (80%)] Generator Loss:-0.18295976519584656 Student Loss:10.384145021438599
+Accuracies=> Soft Vote:24.2300%, Hard Vote:23.4400%, Es Median/Min/Max:23.2300%/22.1000%/24.3600%
+
+tDG_2_XClassic_hl_r40 epoch 75
+Train Epoch: 75 [0/150 (0%)] Generator Loss:-0.181203693151474 Student Loss:10.398080468177795
+Train Epoch: 75 [30/150 (20%)] Generator Loss:-0.18383747339248657 Student Loss:10.246440529823303
+Train Epoch: 75 [60/150 (40%)] Generator Loss:-0.1821632832288742 Student Loss:10.19826364517212
+Train Epoch: 75 [90/150 (60%)] Generator Loss:-0.18250466883182526 Student Loss:10.910447359085083
+Train Epoch: 75 [120/150 (80%)] Generator Loss:-0.18334552645683289 Student Loss:10.167271614074707
+Accuracies=> Soft Vote:23.9700%, Hard Vote:22.8100%, Es Median/Min/Max:23.3650%/23.3500%/23.3800%
+
+tDG_2_XClassic_hl_r40 epoch 76
+Train Epoch: 76 [0/150 (0%)] Generator Loss:-0.18044936656951904 Student Loss:10.16682493686676
+Train Epoch: 76 [30/150 (20%)] Generator Loss:-0.18506799638271332 Student Loss:10.021850824356079
+Train Epoch: 76 [60/150 (40%)] Generator Loss:-0.18386663496494293 Student Loss:10.583809614181519
+Train Epoch: 76 [90/150 (60%)] Generator Loss:-0.18242982029914856 Student Loss:10.583869218826294
+Train Epoch: 76 [120/150 (80%)] Generator Loss:-0.18043267726898193 Student Loss:10.390665173530579
+Accuracies=> Soft Vote:24.5100%, Hard Vote:23.4800%, Es Median/Min/Max:23.4650%/22.5100%/24.4200%
+
+tDG_2_XClassic_hl_r40 epoch 77
+Train Epoch: 77 [0/150 (0%)] Generator Loss:-0.18452787399291992 Student Loss:10.394585847854614
+Train Epoch: 77 [30/150 (20%)] Generator Loss:-0.1825765073299408 Student Loss:10.442316889762878
+Train Epoch: 77 [60/150 (40%)] Generator Loss:-0.18340526521205902 Student Loss:10.444560170173645
+Train Epoch: 77 [90/150 (60%)] Generator Loss:-0.18218226730823517 Student Loss:10.638476133346558
+Train Epoch: 77 [120/150 (80%)] Generator Loss:-0.18271778523921967 Student Loss:10.13229513168335
+Accuracies=> Soft Vote:23.8700%, Hard Vote:22.8300%, Es Median/Min/Max:23.4350%/22.9400%/23.9300%
+
+tDG_2_XClassic_hl_r40 epoch 78
+Train Epoch: 78 [0/150 (0%)] Generator Loss:-0.18221311271190643 Student Loss:10.234078764915466
+Train Epoch: 78 [30/150 (20%)] Generator Loss:-0.18228764832019806 Student Loss:10.677481412887573
+Train Epoch: 78 [60/150 (40%)] Generator Loss:-0.18442365527153015 Student Loss:10.151575922966003
+Train Epoch: 78 [90/150 (60%)] Generator Loss:-0.18348246812820435 Student Loss:10.23039197921753
+Train Epoch: 78 [120/150 (80%)] Generator Loss:-0.18348060548305511 Student Loss:10.368793249130249
+Accuracies=> Soft Vote:24.2900%, Hard Vote:23.4600%, Es Median/Min/Max:23.4600%/22.9300%/23.9900%
+
+tDG_2_XClassic_hl_r40 epoch 79
+Train Epoch: 79 [0/150 (0%)] Generator Loss:-0.18228140473365784 Student Loss:10.332669377326965
+Train Epoch: 79 [30/150 (20%)] Generator Loss:-0.18188916146755219 Student Loss:10.871336817741394
+Train Epoch: 79 [60/150 (40%)] Generator Loss:-0.18329884111881256 Student Loss:10.29850161075592
+Train Epoch: 79 [90/150 (60%)] Generator Loss:-0.18375231325626373 Student Loss:10.892623543739319
+Train Epoch: 79 [120/150 (80%)] Generator Loss:-0.1814398467540741 Student Loss:10.777043104171753
+Accuracies=> Soft Vote:24.5300%, Hard Vote:23.6200%, Es Median/Min/Max:23.4650%/22.9700%/23.9600%
+
+tDG_2_XClassic_hl_r40 epoch 80
+Train Epoch: 80 [0/150 (0%)] Generator Loss:-0.182831272482872 Student Loss:10.298244714736938
+Train Epoch: 80 [30/150 (20%)] Generator Loss:-0.18237817287445068 Student Loss:10.4883451461792
+Train Epoch: 80 [60/150 (40%)] Generator Loss:-0.18389613926410675 Student Loss:10.238103032112122
+Train Epoch: 80 [90/150 (60%)] Generator Loss:-0.18270345032215118 Student Loss:10.076976537704468
+Train Epoch: 80 [120/150 (80%)] Generator Loss:-0.1835503727197647 Student Loss:10.476873874664307
+Accuracies=> Soft Vote:25.9600%, Hard Vote:25.2900%, Es Median/Min/Max:25.0200%/24.4200%/25.6200%
+
+tDG_2_XClassic_hl_r40 epoch 81
+Train Epoch: 81 [0/150 (0%)] Generator Loss:-0.1828163117170334 Student Loss:9.973533391952515
+Train Epoch: 81 [30/150 (20%)] Generator Loss:-0.1823647916316986 Student Loss:10.286080718040466
+Train Epoch: 81 [60/150 (40%)] Generator Loss:-0.18181538581848145 Student Loss:10.10012412071228
+Train Epoch: 81 [90/150 (60%)] Generator Loss:-0.18427568674087524 Student Loss:10.657397747039795
+Train Epoch: 81 [120/150 (80%)] Generator Loss:-0.18311214447021484 Student Loss:10.871653199195862
+Accuracies=> Soft Vote:26.8600%, Hard Vote:25.0900%, Es Median/Min/Max:25.3850%/25.0600%/25.7100%
+
+tDG_2_XClassic_hl_r40 epoch 82
+Train Epoch: 82 [0/150 (0%)] Generator Loss:-0.18352772295475006 Student Loss:9.562113881111145
+Train Epoch: 82 [30/150 (20%)] Generator Loss:-0.18424057960510254 Student Loss:11.017337799072266
+Train Epoch: 82 [60/150 (40%)] Generator Loss:-0.18250027298927307 Student Loss:10.842617511749268
+Train Epoch: 82 [90/150 (60%)] Generator Loss:-0.18433202803134918 Student Loss:10.275750398635864
+Train Epoch: 82 [120/150 (80%)] Generator Loss:-0.1835358738899231 Student Loss:10.723861932754517
+Accuracies=> Soft Vote:24.9200%, Hard Vote:23.3800%, Es Median/Min/Max:24.0050%/23.8700%/24.1400%
+
+tDG_2_XClassic_hl_r40 epoch 83
+Train Epoch: 83 [0/150 (0%)] Generator Loss:-0.18417182564735413 Student Loss:10.526790380477905
+Train Epoch: 83 [30/150 (20%)] Generator Loss:-0.18329459428787231 Student Loss:10.446235179901123
+Train Epoch: 83 [60/150 (40%)] Generator Loss:-0.1812662035226822 Student Loss:10.234790802001953
+Train Epoch: 83 [90/150 (60%)] Generator Loss:-0.18060895800590515 Student Loss:10.153955101966858
+Train Epoch: 83 [120/150 (80%)] Generator Loss:-0.18191412091255188 Student Loss:10.457966327667236
+Accuracies=> Soft Vote:25.2400%, Hard Vote:24.0500%, Es Median/Min/Max:24.3450%/24.1600%/24.5300%
+
+tDG_2_XClassic_hl_r40 epoch 84
+Train Epoch: 84 [0/150 (0%)] Generator Loss:-0.18224641680717468 Student Loss:10.480117082595825
+Train Epoch: 84 [30/150 (20%)] Generator Loss:-0.18359719216823578 Student Loss:10.201438546180725
+Train Epoch: 84 [60/150 (40%)] Generator Loss:-0.1806006282567978 Student Loss:10.178788542747498
+Train Epoch: 84 [90/150 (60%)] Generator Loss:-0.18160021305084229 Student Loss:10.382907271385193
+Train Epoch: 84 [120/150 (80%)] Generator Loss:-0.18136465549468994 Student Loss:10.524309635162354
+Accuracies=> Soft Vote:24.3500%, Hard Vote:22.9900%, Es Median/Min/Max:23.4550%/22.9300%/23.9800%
+
+tDG_2_XClassic_hl_r40 epoch 85
+Train Epoch: 85 [0/150 (0%)] Generator Loss:-0.1848796308040619 Student Loss:10.693482398986816
+Train Epoch: 85 [30/150 (20%)] Generator Loss:-0.18310652673244476 Student Loss:10.618408799171448
+Train Epoch: 85 [60/150 (40%)] Generator Loss:-0.18438085913658142 Student Loss:10.505496978759766
+Train Epoch: 85 [90/150 (60%)] Generator Loss:-0.18309372663497925 Student Loss:10.478211879730225
+Train Epoch: 85 [120/150 (80%)] Generator Loss:-0.18278507888317108 Student Loss:10.656892657279968
+Accuracies=> Soft Vote:25.4000%, Hard Vote:24.1200%, Es Median/Min/Max:24.4550%/23.9000%/25.0100%
+
+tDG_2_XClassic_hl_r40 epoch 86
+Train Epoch: 86 [0/150 (0%)] Generator Loss:-0.18218623101711273 Student Loss:10.285882115364075
+Train Epoch: 86 [30/150 (20%)] Generator Loss:-0.18215830624103546 Student Loss:10.1620774269104
+Train Epoch: 86 [60/150 (40%)] Generator Loss:-0.18418605625629425 Student Loss:10.381983757019043
+Train Epoch: 86 [90/150 (60%)] Generator Loss:-0.18336187303066254 Student Loss:10.314711570739746
+Train Epoch: 86 [120/150 (80%)] Generator Loss:-0.1844562143087387 Student Loss:10.310969710350037
+Accuracies=> Soft Vote:25.7800%, Hard Vote:24.4400%, Es Median/Min/Max:24.7150%/23.5400%/25.8900%
+
+tDG_2_XClassic_hl_r40 epoch 87
+Train Epoch: 87 [0/150 (0%)] Generator Loss:-0.18408983945846558 Student Loss:10.314656496047974
+Train Epoch: 87 [30/150 (20%)] Generator Loss:-0.1817159652709961 Student Loss:10.611239314079285
+Train Epoch: 87 [60/150 (40%)] Generator Loss:-0.18391656875610352 Student Loss:9.979135990142822
+Train Epoch: 87 [90/150 (60%)] Generator Loss:-0.1832728087902069 Student Loss:10.65459668636322
+Train Epoch: 87 [120/150 (80%)] Generator Loss:-0.17988699674606323 Student Loss:10.638298034667969
+Accuracies=> Soft Vote:25.0700%, Hard Vote:23.7100%, Es Median/Min/Max:24.0000%/23.2900%/24.7100%
+
+tDG_2_XClassic_hl_r40 epoch 88
+Train Epoch: 88 [0/150 (0%)] Generator Loss:-0.18253743648529053 Student Loss:10.659673929214478
+Train Epoch: 88 [30/150 (20%)] Generator Loss:-0.1814829707145691 Student Loss:10.200154662132263
+Train Epoch: 88 [60/150 (40%)] Generator Loss:-0.18223796784877777 Student Loss:10.422464489936829
+Train Epoch: 88 [90/150 (60%)] Generator Loss:-0.18250422179698944 Student Loss:10.4239422082901
+Train Epoch: 88 [120/150 (80%)] Generator Loss:-0.18362973630428314 Student Loss:10.12075412273407
+Accuracies=> Soft Vote:25.6400%, Hard Vote:24.5600%, Es Median/Min/Max:24.6950%/24.0900%/25.3000%
+
+tDG_2_XClassic_hl_r40 epoch 89
+Train Epoch: 89 [0/150 (0%)] Generator Loss:-0.18281561136245728 Student Loss:10.015473127365112
+Train Epoch: 89 [30/150 (20%)] Generator Loss:-0.18472112715244293 Student Loss:10.51975131034851
+Train Epoch: 89 [60/150 (40%)] Generator Loss:-0.17996516823768616 Student Loss:10.193372964859009
+Train Epoch: 89 [90/150 (60%)] Generator Loss:-0.18306893110275269 Student Loss:10.382683396339417
+Train Epoch: 89 [120/150 (80%)] Generator Loss:-0.1851627379655838 Student Loss:10.57094657421112
+Accuracies=> Soft Vote:24.8500%, Hard Vote:23.5600%, Es Median/Min/Max:23.8700%/22.9500%/24.7900%
+
+tDG_2_XClassic_hl_r40 epoch 90
+Train Epoch: 90 [0/150 (0%)] Generator Loss:-0.18322239816188812 Student Loss:10.141474485397339
+Train Epoch: 90 [30/150 (20%)] Generator Loss:-0.1831331104040146 Student Loss:9.930579900741577
+Train Epoch: 90 [60/150 (40%)] Generator Loss:-0.18386593461036682 Student Loss:10.487073540687561
+Train Epoch: 90 [90/150 (60%)] Generator Loss:-0.18159566819667816 Student Loss:10.74979555606842
+Train Epoch: 90 [120/150 (80%)] Generator Loss:-0.18389692902565002 Student Loss:10.596705079078674
+Accuracies=> Soft Vote:27.5000%, Hard Vote:26.3800%, Es Median/Min/Max:26.4550%/26.1700%/26.7400%
+
+tDG_2_XClassic_hl_r40 epoch 91
+Train Epoch: 91 [0/150 (0%)] Generator Loss:-0.18304958939552307 Student Loss:10.5690758228302
+Train Epoch: 91 [30/150 (20%)] Generator Loss:-0.18192487955093384 Student Loss:10.269540071487427
+Train Epoch: 91 [60/150 (40%)] Generator Loss:-0.18354809284210205 Student Loss:10.027871370315552
+Train Epoch: 91 [90/150 (60%)] Generator Loss:-0.1838974505662918 Student Loss:10.437424302101135
+Train Epoch: 91 [120/150 (80%)] Generator Loss:-0.18324151635169983 Student Loss:10.518690824508667
+Accuracies=> Soft Vote:26.3900%, Hard Vote:25.3000%, Es Median/Min/Max:25.4700%/25.0300%/25.9100%
+
+tDG_2_XClassic_hl_r40 epoch 92
+Train Epoch: 92 [0/150 (0%)] Generator Loss:-0.18320706486701965 Student Loss:10.343961477279663
+Train Epoch: 92 [30/150 (20%)] Generator Loss:-0.18426543474197388 Student Loss:10.230449438095093
+Train Epoch: 92 [60/150 (40%)] Generator Loss:-0.18329724669456482 Student Loss:10.26096773147583
+Train Epoch: 92 [90/150 (60%)] Generator Loss:-0.1845363825559616 Student Loss:10.188328981399536
+Train Epoch: 92 [120/150 (80%)] Generator Loss:-0.1840686947107315 Student Loss:10.276500701904297
+Accuracies=> Soft Vote:26.6400%, Hard Vote:25.3300%, Es Median/Min/Max:25.5300%/24.5300%/26.5300%
+
+tDG_2_XClassic_hl_r40 epoch 93
+Train Epoch: 93 [0/150 (0%)] Generator Loss:-0.18348996341228485 Student Loss:9.963005304336548
+Train Epoch: 93 [30/150 (20%)] Generator Loss:-0.18345683813095093 Student Loss:10.372184753417969
+Train Epoch: 93 [60/150 (40%)] Generator Loss:-0.18326647579669952 Student Loss:10.745951294898987
+Train Epoch: 93 [90/150 (60%)] Generator Loss:-0.18378502130508423 Student Loss:10.096083521842957
+Train Epoch: 93 [120/150 (80%)] Generator Loss:-0.18263734877109528 Student Loss:10.216353178024292
+Accuracies=> Soft Vote:26.2400%, Hard Vote:25.7400%, Es Median/Min/Max:25.3050%/24.8700%/25.7400%
+
+tDG_2_XClassic_hl_r40 epoch 94
+Train Epoch: 94 [0/150 (0%)] Generator Loss:-0.18360769748687744 Student Loss:10.45548701286316
+Train Epoch: 94 [30/150 (20%)] Generator Loss:-0.18330496549606323 Student Loss:10.39366352558136
+Train Epoch: 94 [60/150 (40%)] Generator Loss:-0.18265122175216675 Student Loss:10.695519924163818
+Train Epoch: 94 [90/150 (60%)] Generator Loss:-0.1830936074256897 Student Loss:10.288227915763855
+Train Epoch: 94 [120/150 (80%)] Generator Loss:-0.18453148007392883 Student Loss:10.4553941488266
+Accuracies=> Soft Vote:26.5400%, Hard Vote:25.3400%, Es Median/Min/Max:25.5300%/25.4600%/25.6000%
+
+tDG_2_XClassic_hl_r40 epoch 95
+Train Epoch: 95 [0/150 (0%)] Generator Loss:-0.18281666934490204 Student Loss:10.461177110671997
+Train Epoch: 95 [30/150 (20%)] Generator Loss:-0.18365713953971863 Student Loss:10.615546822547913
+Train Epoch: 95 [60/150 (40%)] Generator Loss:-0.18350273370742798 Student Loss:10.644713521003723
+Train Epoch: 95 [90/150 (60%)] Generator Loss:-0.18333585560321808 Student Loss:10.623466610908508
+Train Epoch: 95 [120/150 (80%)] Generator Loss:-0.1827428936958313 Student Loss:10.280858159065247
+Accuracies=> Soft Vote:26.3000%, Hard Vote:24.5400%, Es Median/Min/Max:25.2950%/25.0500%/25.5400%
+
+tDG_2_XClassic_hl_r40 epoch 96
+Train Epoch: 96 [0/150 (0%)] Generator Loss:-0.18439653515815735 Student Loss:10.516329646110535
+Train Epoch: 96 [30/150 (20%)] Generator Loss:-0.1847447007894516 Student Loss:10.526002764701843
+Train Epoch: 96 [60/150 (40%)] Generator Loss:-0.18331032991409302 Student Loss:10.209720015525818
+Train Epoch: 96 [90/150 (60%)] Generator Loss:-0.18356643617153168 Student Loss:10.574024558067322
+Train Epoch: 96 [120/150 (80%)] Generator Loss:-0.18338677287101746 Student Loss:10.807384490966797
+Accuracies=> Soft Vote:26.4700%, Hard Vote:25.6600%, Es Median/Min/Max:25.6750%/24.7000%/26.6500%
+
+tDG_2_XClassic_hl_r40 epoch 97
+Train Epoch: 97 [0/150 (0%)] Generator Loss:-0.18428198993206024 Student Loss:10.49669599533081
+Train Epoch: 97 [30/150 (20%)] Generator Loss:-0.18216392397880554 Student Loss:10.391880750656128
+Train Epoch: 97 [60/150 (40%)] Generator Loss:-0.1848447173833847 Student Loss:10.144296169281006
+Train Epoch: 97 [90/150 (60%)] Generator Loss:-0.18359661102294922 Student Loss:10.41841471195221
+Train Epoch: 97 [120/150 (80%)] Generator Loss:-0.18506599962711334 Student Loss:10.564239501953125
+Accuracies=> Soft Vote:27.1500%, Hard Vote:26.1900%, Es Median/Min/Max:25.6650%/25.0100%/26.3200%
+
+tDG_2_XClassic_hl_r40 epoch 98
+Train Epoch: 98 [0/150 (0%)] Generator Loss:-0.1832130402326584 Student Loss:10.799250841140747
+Train Epoch: 98 [30/150 (20%)] Generator Loss:-0.18400050699710846 Student Loss:10.471478939056396
+Train Epoch: 98 [60/150 (40%)] Generator Loss:-0.18318812549114227 Student Loss:10.70595920085907
+Train Epoch: 98 [90/150 (60%)] Generator Loss:-0.1836119443178177 Student Loss:10.940500736236572
+Train Epoch: 98 [120/150 (80%)] Generator Loss:-0.1847347915172577 Student Loss:10.160419225692749
+Accuracies=> Soft Vote:25.6500%, Hard Vote:24.3300%, Es Median/Min/Max:24.5650%/23.9700%/25.1600%
+
+tDG_2_XClassic_hl_r40 epoch 99
+Train Epoch: 99 [0/150 (0%)] Generator Loss:-0.18373386561870575 Student Loss:10.150933742523193
+Train Epoch: 99 [30/150 (20%)] Generator Loss:-0.18308910727500916 Student Loss:10.462433695793152
+Train Epoch: 99 [60/150 (40%)] Generator Loss:-0.1833297610282898 Student Loss:10.208798050880432
+Train Epoch: 99 [90/150 (60%)] Generator Loss:-0.184331014752388 Student Loss:10.16237211227417
+Train Epoch: 99 [120/150 (80%)] Generator Loss:-0.18369260430335999 Student Loss:10.493738889694214
+Accuracies=> Soft Vote:26.5800%, Hard Vote:25.4900%, Es Median/Min/Max:25.4950%/25.3500%/25.6400%
+
+tDG_2_XClassic_hl_r40 epoch 100
+Train Epoch: 100 [0/150 (0%)] Generator Loss:-0.183986097574234 Student Loss:10.3585786819458
+Train Epoch: 100 [30/150 (20%)] Generator Loss:-0.1815030872821808 Student Loss:9.968928933143616
+Train Epoch: 100 [60/150 (40%)] Generator Loss:-0.18310880661010742 Student Loss:10.28226923942566
+Train Epoch: 100 [90/150 (60%)] Generator Loss:-0.18384817242622375 Student Loss:10.429759621620178
+Train Epoch: 100 [120/150 (80%)] Generator Loss:-0.1829715371131897 Student Loss:10.561221599578857
+Accuracies=> Soft Vote:26.0900%, Hard Vote:24.7500%, Es Median/Min/Max:24.9600%/24.7700%/25.1500%
+
+tDG_2_XClassic_hl_r40 epoch 101
+Train Epoch: 101 [0/150 (0%)] Generator Loss:-0.18360130488872528 Student Loss:10.983136415481567
+Train Epoch: 101 [30/150 (20%)] Generator Loss:-0.18458597362041473 Student Loss:10.87428593635559
+Train Epoch: 101 [60/150 (40%)] Generator Loss:-0.18171153962612152 Student Loss:10.634861707687378
+Train Epoch: 101 [90/150 (60%)] Generator Loss:-0.18295836448669434 Student Loss:10.332975029945374
+Train Epoch: 101 [120/150 (80%)] Generator Loss:-0.1830279678106308 Student Loss:10.988324284553528
+Accuracies=> Soft Vote:26.8600%, Hard Vote:25.4900%, Es Median/Min/Max:25.9150%/25.7200%/26.1100%
+
+tDG_2_XClassic_hl_r40 epoch 102
+Train Epoch: 102 [0/150 (0%)] Generator Loss:-0.1838207244873047 Student Loss:10.448150515556335
+Train Epoch: 102 [30/150 (20%)] Generator Loss:-0.18490807712078094 Student Loss:10.760641694068909
+Train Epoch: 102 [60/150 (40%)] Generator Loss:-0.18071851134300232 Student Loss:10.590395092964172
+Train Epoch: 102 [90/150 (60%)] Generator Loss:-0.1838279813528061 Student Loss:10.612541913986206
+Train Epoch: 102 [120/150 (80%)] Generator Loss:-0.18343143165111542 Student Loss:10.296315431594849
+Accuracies=> Soft Vote:27.3200%, Hard Vote:26.2900%, Es Median/Min/Max:25.9750%/25.0600%/26.8900%
+
+tDG_2_XClassic_hl_r40 epoch 103
+Train Epoch: 103 [0/150 (0%)] Generator Loss:-0.18318578600883484 Student Loss:11.038429975509644
+Train Epoch: 103 [30/150 (20%)] Generator Loss:-0.1838224232196808 Student Loss:10.903077006340027
+Train Epoch: 103 [60/150 (40%)] Generator Loss:-0.18446741998195648 Student Loss:10.762108564376831
+Train Epoch: 103 [90/150 (60%)] Generator Loss:-0.183647021651268 Student Loss:11.07514202594757
+Train Epoch: 103 [120/150 (80%)] Generator Loss:-0.18237616121768951 Student Loss:10.918478608131409
+Accuracies=> Soft Vote:26.0300%, Hard Vote:25.0300%, Es Median/Min/Max:25.4400%/25.3600%/25.5200%
+
+tDG_2_XClassic_hl_r40 epoch 104
+Train Epoch: 104 [0/150 (0%)] Generator Loss:-0.1832512617111206 Student Loss:10.1204172372818
+Train Epoch: 104 [30/150 (20%)] Generator Loss:-0.18253035843372345 Student Loss:10.672769546508789
+Train Epoch: 104 [60/150 (40%)] Generator Loss:-0.18394729495048523 Student Loss:10.329061269760132
+Train Epoch: 104 [90/150 (60%)] Generator Loss:-0.18374571204185486 Student Loss:10.515593647956848
+Train Epoch: 104 [120/150 (80%)] Generator Loss:-0.18449538946151733 Student Loss:10.360808730125427
+Accuracies=> Soft Vote:27.6300%, Hard Vote:26.7200%, Es Median/Min/Max:26.8500%/26.4100%/27.2900%
+
+tDG_2_XClassic_hl_r40 epoch 105
+Train Epoch: 105 [0/150 (0%)] Generator Loss:-0.18423961102962494 Student Loss:10.509299397468567
+Train Epoch: 105 [30/150 (20%)] Generator Loss:-0.1845364272594452 Student Loss:9.791051149368286
+Train Epoch: 105 [60/150 (40%)] Generator Loss:-0.18472543358802795 Student Loss:9.342112421989441
+Train Epoch: 105 [90/150 (60%)] Generator Loss:-0.183711975812912 Student Loss:9.019434928894043
+Train Epoch: 105 [120/150 (80%)] Generator Loss:-0.18371953070163727 Student Loss:9.157109498977661
+Accuracies=> Soft Vote:29.8500%, Hard Vote:28.9100%, Es Median/Min/Max:29.0550%/28.1500%/29.9600%
+
+tDG_2_XClassic_hl_r40 epoch 106
+Train Epoch: 106 [0/150 (0%)] Generator Loss:-0.18412308394908905 Student Loss:9.233218550682068
+Train Epoch: 106 [30/150 (20%)] Generator Loss:-0.18426735699176788 Student Loss:8.694773614406586
+Train Epoch: 106 [60/150 (40%)] Generator Loss:-0.18368473649024963 Student Loss:8.90023398399353
+Train Epoch: 106 [90/150 (60%)] Generator Loss:-0.18447215855121613 Student Loss:8.88753068447113
+Train Epoch: 106 [120/150 (80%)] Generator Loss:-0.18364478647708893 Student Loss:8.261742532253265
+Accuracies=> Soft Vote:31.6100%, Hard Vote:30.6400%, Es Median/Min/Max:30.8000%/30.4100%/31.1900%
+
+tDG_2_XClassic_hl_r40 epoch 107
+Train Epoch: 107 [0/150 (0%)] Generator Loss:-0.18430835008621216 Student Loss:8.8166743516922
+Train Epoch: 107 [30/150 (20%)] Generator Loss:-0.18432773649692535 Student Loss:9.200040340423584
+Train Epoch: 107 [60/150 (40%)] Generator Loss:-0.18363045156002045 Student Loss:8.568334341049194
+Train Epoch: 107 [90/150 (60%)] Generator Loss:-0.18430954217910767 Student Loss:8.382765531539917
+Train Epoch: 107 [120/150 (80%)] Generator Loss:-0.1838759034872055 Student Loss:8.44886702299118
+Accuracies=> Soft Vote:31.4000%, Hard Vote:30.6900%, Es Median/Min/Max:30.6750%/30.0000%/31.3500%
+
+tDG_2_XClassic_hl_r40 epoch 108
+Train Epoch: 108 [0/150 (0%)] Generator Loss:-0.18434524536132812 Student Loss:9.00206458568573
+Train Epoch: 108 [30/150 (20%)] Generator Loss:-0.18370480835437775 Student Loss:8.550831198692322
+Train Epoch: 108 [60/150 (40%)] Generator Loss:-0.18354061245918274 Student Loss:8.687919020652771
+Train Epoch: 108 [90/150 (60%)] Generator Loss:-0.18287791311740875 Student Loss:8.829881846904755
+Train Epoch: 108 [120/150 (80%)] Generator Loss:-0.18428188562393188 Student Loss:8.712195754051208
+Accuracies=> Soft Vote:30.7500%, Hard Vote:29.4900%, Es Median/Min/Max:29.8650%/29.8500%/29.8800%
+
+tDG_2_XClassic_hl_r40 epoch 109
+Train Epoch: 109 [0/150 (0%)] Generator Loss:-0.18320979177951813 Student Loss:8.909203350543976
+Train Epoch: 109 [30/150 (20%)] Generator Loss:-0.18383942544460297 Student Loss:8.52980124950409
+Train Epoch: 109 [60/150 (40%)] Generator Loss:-0.18308964371681213 Student Loss:8.843580543994904
+Train Epoch: 109 [90/150 (60%)] Generator Loss:-0.18281280994415283 Student Loss:8.651307225227356
+Train Epoch: 109 [120/150 (80%)] Generator Loss:-0.18325871229171753 Student Loss:8.385777652263641
+Accuracies=> Soft Vote:31.8500%, Hard Vote:30.6600%, Es Median/Min/Max:31.1150%/31.0600%/31.1700%
+
+tDG_2_XClassic_hl_r40 epoch 110
+Train Epoch: 110 [0/150 (0%)] Generator Loss:-0.18324486911296844 Student Loss:8.440601587295532
+Train Epoch: 110 [30/150 (20%)] Generator Loss:-0.18387296795845032 Student Loss:8.25969409942627
+Train Epoch: 110 [60/150 (40%)] Generator Loss:-0.18408368527889252 Student Loss:8.906958758831024
+Train Epoch: 110 [90/150 (60%)] Generator Loss:-0.18351294100284576 Student Loss:8.135097324848175
+Train Epoch: 110 [120/150 (80%)] Generator Loss:-0.18460743129253387 Student Loss:8.765108525753021
+Accuracies=> Soft Vote:31.9600%, Hard Vote:31.0100%, Es Median/Min/Max:31.1600%/30.5100%/31.8100%
+
+tDG_2_XClassic_hl_r40 epoch 111
+Train Epoch: 111 [0/150 (0%)] Generator Loss:-0.18421703577041626 Student Loss:8.648980736732483
+Train Epoch: 111 [30/150 (20%)] Generator Loss:-0.18401391804218292 Student Loss:8.484034597873688
+Train Epoch: 111 [60/150 (40%)] Generator Loss:-0.18409733474254608 Student Loss:9.053025305271149
+Train Epoch: 111 [90/150 (60%)] Generator Loss:-0.18360893428325653 Student Loss:9.131224572658539
+Train Epoch: 111 [120/150 (80%)] Generator Loss:-0.1843944489955902 Student Loss:8.857220828533173
+Accuracies=> Soft Vote:32.2300%, Hard Vote:31.2300%, Es Median/Min/Max:31.3650%/30.6800%/32.0500%
+
+tDG_2_XClassic_hl_r40 epoch 112
+Train Epoch: 112 [0/150 (0%)] Generator Loss:-0.18390369415283203 Student Loss:8.501947283744812
+Train Epoch: 112 [30/150 (20%)] Generator Loss:-0.18361710011959076 Student Loss:8.927466094493866
+Train Epoch: 112 [60/150 (40%)] Generator Loss:-0.18453529477119446 Student Loss:8.587524831295013
+Train Epoch: 112 [90/150 (60%)] Generator Loss:-0.18352679908275604 Student Loss:8.44412511587143
+Train Epoch: 112 [120/150 (80%)] Generator Loss:-0.1829713135957718 Student Loss:8.667721629142761
+Accuracies=> Soft Vote:32.5000%, Hard Vote:31.2700%, Es Median/Min/Max:31.3150%/31.2500%/31.3800%
+
+tDG_2_XClassic_hl_r40 epoch 113
+Train Epoch: 113 [0/150 (0%)] Generator Loss:-0.183793306350708 Student Loss:9.013411819934845
+Train Epoch: 113 [30/150 (20%)] Generator Loss:-0.18370133638381958 Student Loss:8.70102846622467
+Train Epoch: 113 [60/150 (40%)] Generator Loss:-0.1840476095676422 Student Loss:8.658631026744843
+Train Epoch: 113 [90/150 (60%)] Generator Loss:-0.18416009843349457 Student Loss:8.735095739364624
+Train Epoch: 113 [120/150 (80%)] Generator Loss:-0.18366312980651855 Student Loss:8.861224889755249
+Accuracies=> Soft Vote:33.9500%, Hard Vote:32.4700%, Es Median/Min/Max:32.5650%/32.1800%/32.9500%
+
+tDG_2_XClassic_hl_r40 epoch 114
+Train Epoch: 114 [0/150 (0%)] Generator Loss:-0.18481919169425964 Student Loss:7.979706764221191
+Train Epoch: 114 [30/150 (20%)] Generator Loss:-0.18363437056541443 Student Loss:8.729088246822357
+Train Epoch: 114 [60/150 (40%)] Generator Loss:-0.1843009740114212 Student Loss:8.58231770992279
+Train Epoch: 114 [90/150 (60%)] Generator Loss:-0.18436786532402039 Student Loss:8.807864308357239
+Train Epoch: 114 [120/150 (80%)] Generator Loss:-0.1848624050617218 Student Loss:8.600447237491608
+Accuracies=> Soft Vote:32.2400%, Hard Vote:31.4400%, Es Median/Min/Max:31.5600%/31.4900%/31.6300%
+
+tDG_2_XClassic_hl_r40 epoch 115
+Train Epoch: 115 [0/150 (0%)] Generator Loss:-0.18408440053462982 Student Loss:8.82001942396164
+Train Epoch: 115 [30/150 (20%)] Generator Loss:-0.1831357628107071 Student Loss:8.84369295835495
+Train Epoch: 115 [60/150 (40%)] Generator Loss:-0.18357202410697937 Student Loss:8.975282788276672
+Train Epoch: 115 [90/150 (60%)] Generator Loss:-0.18507130444049835 Student Loss:8.744916379451752
+Train Epoch: 115 [120/150 (80%)] Generator Loss:-0.18437273800373077 Student Loss:8.979703724384308
+Accuracies=> Soft Vote:32.6200%, Hard Vote:31.4900%, Es Median/Min/Max:31.7950%/31.5400%/32.0500%
+
+tDG_2_XClassic_hl_r40 epoch 116
+Train Epoch: 116 [0/150 (0%)] Generator Loss:-0.1841200590133667 Student Loss:8.824906826019287
+Train Epoch: 116 [30/150 (20%)] Generator Loss:-0.18449930846691132 Student Loss:8.270781874656677
+Train Epoch: 116 [60/150 (40%)] Generator Loss:-0.18379729986190796 Student Loss:9.150453269481659
+Train Epoch: 116 [90/150 (60%)] Generator Loss:-0.1842896193265915 Student Loss:8.889922201633453
+Train Epoch: 116 [120/150 (80%)] Generator Loss:-0.1832585334777832 Student Loss:8.823370635509491
+Accuracies=> Soft Vote:32.8800%, Hard Vote:31.4900%, Es Median/Min/Max:31.6800%/31.5200%/31.8400%
+
+tDG_2_XClassic_hl_r40 epoch 117
+Train Epoch: 117 [0/150 (0%)] Generator Loss:-0.1840481162071228 Student Loss:8.554525375366211
+Train Epoch: 117 [30/150 (20%)] Generator Loss:-0.18302872776985168 Student Loss:8.789546132087708
+Train Epoch: 117 [60/150 (40%)] Generator Loss:-0.18301644921302795 Student Loss:8.691632747650146
+Train Epoch: 117 [90/150 (60%)] Generator Loss:-0.18429546058177948 Student Loss:8.919180989265442
+Train Epoch: 117 [120/150 (80%)] Generator Loss:-0.18359684944152832 Student Loss:8.8133784532547
+Accuracies=> Soft Vote:33.2900%, Hard Vote:31.9500%, Es Median/Min/Max:32.0650%/32.0200%/32.1100%
+
+tDG_2_XClassic_hl_r40 epoch 118
+Train Epoch: 118 [0/150 (0%)] Generator Loss:-0.18453378975391388 Student Loss:8.82999724149704
+Train Epoch: 118 [30/150 (20%)] Generator Loss:-0.1845463365316391 Student Loss:9.108322203159332
+Train Epoch: 118 [60/150 (40%)] Generator Loss:-0.18427959084510803 Student Loss:8.933380603790283
+Train Epoch: 118 [90/150 (60%)] Generator Loss:-0.18441063165664673 Student Loss:8.532539963722229
+Train Epoch: 118 [120/150 (80%)] Generator Loss:-0.18349061906337738 Student Loss:8.586399137973785
+Accuracies=> Soft Vote:33.1700%, Hard Vote:32.3500%, Es Median/Min/Max:32.1850%/32.1000%/32.2700%
+
+tDG_2_XClassic_hl_r40 epoch 119
+Train Epoch: 119 [0/150 (0%)] Generator Loss:-0.18446630239486694 Student Loss:9.044497549533844
+Train Epoch: 119 [30/150 (20%)] Generator Loss:-0.1844298392534256 Student Loss:8.902088105678558
+Train Epoch: 119 [60/150 (40%)] Generator Loss:-0.1848793774843216 Student Loss:9.02599310874939
+Train Epoch: 119 [90/150 (60%)] Generator Loss:-0.1835700273513794 Student Loss:9.037326395511627
+Train Epoch: 119 [120/150 (80%)] Generator Loss:-0.18467490375041962 Student Loss:9.11616563796997
+Accuracies=> Soft Vote:33.0300%, Hard Vote:32.2700%, Es Median/Min/Max:32.0600%/31.0800%/33.0400%
+
+tDG_2_XClassic_hl_r40 epoch 120
+Train Epoch: 120 [0/150 (0%)] Generator Loss:-0.1851031333208084 Student Loss:8.881132245063782
+Train Epoch: 120 [30/150 (20%)] Generator Loss:-0.18363206088542938 Student Loss:8.354451715946198
+Train Epoch: 120 [60/150 (40%)] Generator Loss:-0.1839165836572647 Student Loss:8.803136944770813
+Train Epoch: 120 [90/150 (60%)] Generator Loss:-0.18393811583518982 Student Loss:8.884440422058105
+Train Epoch: 120 [120/150 (80%)] Generator Loss:-0.1844595968723297 Student Loss:8.675725996494293
+Accuracies=> Soft Vote:33.2500%, Hard Vote:31.5700%, Es Median/Min/Max:32.1600%/31.4600%/32.8600%
+
+tDG_2_XClassic_hl_r40 epoch 121
+Train Epoch: 121 [0/150 (0%)] Generator Loss:-0.18490035831928253 Student Loss:8.734088063240051
+Train Epoch: 121 [30/150 (20%)] Generator Loss:-0.18345046043395996 Student Loss:8.819358706474304
+Train Epoch: 121 [60/150 (40%)] Generator Loss:-0.18407213687896729 Student Loss:8.780113816261292
+Train Epoch: 121 [90/150 (60%)] Generator Loss:-0.18463097512722015 Student Loss:8.790886104106903
+Train Epoch: 121 [120/150 (80%)] Generator Loss:-0.18250180780887604 Student Loss:8.731961369514465
+Accuracies=> Soft Vote:32.5700%, Hard Vote:31.5900%, Es Median/Min/Max:31.5100%/30.9600%/32.0600%
+
+tDG_2_XClassic_hl_r40 epoch 122
+Train Epoch: 122 [0/150 (0%)] Generator Loss:-0.1834576427936554 Student Loss:8.673603296279907
+Train Epoch: 122 [30/150 (20%)] Generator Loss:-0.18444086611270905 Student Loss:8.430686712265015
+Train Epoch: 122 [60/150 (40%)] Generator Loss:-0.1834051012992859 Student Loss:8.94666737318039
+Train Epoch: 122 [90/150 (60%)] Generator Loss:-0.18296554684638977 Student Loss:8.866679012775421
+Train Epoch: 122 [120/150 (80%)] Generator Loss:-0.18509651720523834 Student Loss:8.401408791542053
+Accuracies=> Soft Vote:34.5300%, Hard Vote:33.1100%, Es Median/Min/Max:33.4900%/33.1700%/33.8100%
+
+tDG_2_XClassic_hl_r40 epoch 123
+Train Epoch: 123 [0/150 (0%)] Generator Loss:-0.18458184599876404 Student Loss:8.933007776737213
+Train Epoch: 123 [30/150 (20%)] Generator Loss:-0.1845260113477707 Student Loss:9.183793544769287
+Train Epoch: 123 [60/150 (40%)] Generator Loss:-0.1834057718515396 Student Loss:9.004413843154907
+Train Epoch: 123 [90/150 (60%)] Generator Loss:-0.18318350613117218 Student Loss:8.957313299179077
+Train Epoch: 123 [120/150 (80%)] Generator Loss:-0.18381749093532562 Student Loss:9.030354261398315
+Accuracies=> Soft Vote:33.4100%, Hard Vote:31.9700%, Es Median/Min/Max:32.4700%/32.3900%/32.5500%
+
+tDG_2_XClassic_hl_r40 epoch 124
+Train Epoch: 124 [0/150 (0%)] Generator Loss:-0.1835886836051941 Student Loss:8.591911852359772
+Train Epoch: 124 [30/150 (20%)] Generator Loss:-0.18538406491279602 Student Loss:9.197669506072998
+Train Epoch: 124 [60/150 (40%)] Generator Loss:-0.18439972400665283 Student Loss:9.27325814962387
+Train Epoch: 124 [90/150 (60%)] Generator Loss:-0.18265876173973083 Student Loss:9.140732109546661
+Train Epoch: 124 [120/150 (80%)] Generator Loss:-0.18418024480342865 Student Loss:9.144372522830963
+Accuracies=> Soft Vote:32.5200%, Hard Vote:31.4600%, Es Median/Min/Max:31.5350%/30.5700%/32.5000%
+
+tDG_2_XClassic_hl_r40 epoch 125
+Train Epoch: 125 [0/150 (0%)] Generator Loss:-0.18395061790943146 Student Loss:8.671994030475616
+Train Epoch: 125 [30/150 (20%)] Generator Loss:-0.18403074145317078 Student Loss:8.812314867973328
+Train Epoch: 125 [60/150 (40%)] Generator Loss:-0.18286144733428955 Student Loss:9.13195514678955
+Train Epoch: 125 [90/150 (60%)] Generator Loss:-0.1850249320268631 Student Loss:8.79743242263794
+Train Epoch: 125 [120/150 (80%)] Generator Loss:-0.1842074990272522 Student Loss:8.624890387058258
+Accuracies=> Soft Vote:32.6700%, Hard Vote:31.6400%, Es Median/Min/Max:31.4850%/31.0900%/31.8800%
+
+tDG_2_XClassic_hl_r40 epoch 126
+Train Epoch: 126 [0/150 (0%)] Generator Loss:-0.18465349078178406 Student Loss:8.969723284244537
+Train Epoch: 126 [30/150 (20%)] Generator Loss:-0.18328683078289032 Student Loss:8.967147707939148
+Train Epoch: 126 [60/150 (40%)] Generator Loss:-0.18380683660507202 Student Loss:9.083043932914734
+Train Epoch: 126 [90/150 (60%)] Generator Loss:-0.18335263431072235 Student Loss:8.613945960998535
+Train Epoch: 126 [120/150 (80%)] Generator Loss:-0.1845802664756775 Student Loss:8.87097954750061
+Accuracies=> Soft Vote:33.1400%, Hard Vote:31.6200%, Es Median/Min/Max:32.1800%/31.8900%/32.4700%
+
+tDG_2_XClassic_hl_r40 epoch 127
+Train Epoch: 127 [0/150 (0%)] Generator Loss:-0.18444491922855377 Student Loss:8.38352918624878
+Train Epoch: 127 [30/150 (20%)] Generator Loss:-0.18462388217449188 Student Loss:8.745064616203308
+Train Epoch: 127 [60/150 (40%)] Generator Loss:-0.18440920114517212 Student Loss:9.024009108543396
+Train Epoch: 127 [90/150 (60%)] Generator Loss:-0.18445217609405518 Student Loss:9.082049369812012
+Train Epoch: 127 [120/150 (80%)] Generator Loss:-0.18412825465202332 Student Loss:8.80103850364685
+Accuracies=> Soft Vote:33.3300%, Hard Vote:32.2600%, Es Median/Min/Max:32.4050%/32.1800%/32.6300%
+
+tDG_2_XClassic_hl_r40 epoch 128
+Train Epoch: 128 [0/150 (0%)] Generator Loss:-0.18358741700649261 Student Loss:8.8394176363945
+Train Epoch: 128 [30/150 (20%)] Generator Loss:-0.1845768541097641 Student Loss:8.622097790241241
+Train Epoch: 128 [60/150 (40%)] Generator Loss:-0.18545766174793243 Student Loss:8.85626471042633
+Train Epoch: 128 [90/150 (60%)] Generator Loss:-0.18303228914737701 Student Loss:8.869943022727966
+Train Epoch: 128 [120/150 (80%)] Generator Loss:-0.18508093059062958 Student Loss:9.022871732711792
+Accuracies=> Soft Vote:33.1400%, Hard Vote:31.6400%, Es Median/Min/Max:31.8800%/31.2900%/32.4700%
+
+tDG_2_XClassic_hl_r40 epoch 129
+Train Epoch: 129 [0/150 (0%)] Generator Loss:-0.18406401574611664 Student Loss:9.315161347389221
+Train Epoch: 129 [30/150 (20%)] Generator Loss:-0.18411380052566528 Student Loss:8.864066541194916
+Train Epoch: 129 [60/150 (40%)] Generator Loss:-0.18386772274971008 Student Loss:8.744848191738129
+Train Epoch: 129 [90/150 (60%)] Generator Loss:-0.1844664067029953 Student Loss:9.097228407859802
+Train Epoch: 129 [120/150 (80%)] Generator Loss:-0.18428048491477966 Student Loss:9.00607144832611
+Accuracies=> Soft Vote:32.3900%, Hard Vote:31.0100%, Es Median/Min/Max:31.2300%/30.9600%/31.5000%
+
+tDG_2_XClassic_hl_r40 epoch 130
+Train Epoch: 130 [0/150 (0%)] Generator Loss:-0.1824675351381302 Student Loss:8.754607021808624
+Train Epoch: 130 [30/150 (20%)] Generator Loss:-0.18460297584533691 Student Loss:8.830268740653992
+Train Epoch: 130 [60/150 (40%)] Generator Loss:-0.1848338395357132 Student Loss:9.389612436294556
+Train Epoch: 130 [90/150 (60%)] Generator Loss:-0.18361328542232513 Student Loss:9.307092666625977
+Train Epoch: 130 [120/150 (80%)] Generator Loss:-0.18446382880210876 Student Loss:8.967809200286865
+Accuracies=> Soft Vote:32.3200%, Hard Vote:31.6200%, Es Median/Min/Max:31.7250%/31.3700%/32.0800%
+
+tDG_2_XClassic_hl_r40 epoch 131
+Train Epoch: 131 [0/150 (0%)] Generator Loss:-0.1839834302663803 Student Loss:9.235478699207306
+Train Epoch: 131 [30/150 (20%)] Generator Loss:-0.18368561565876007 Student Loss:8.374672651290894
+Train Epoch: 131 [60/150 (40%)] Generator Loss:-0.18464145064353943 Student Loss:9.341059982776642
+Train Epoch: 131 [90/150 (60%)] Generator Loss:-0.18395760655403137 Student Loss:8.76314902305603
+Train Epoch: 131 [120/150 (80%)] Generator Loss:-0.18468095362186432 Student Loss:8.877192318439484
+Accuracies=> Soft Vote:32.8900%, Hard Vote:31.1700%, Es Median/Min/Max:31.6950%/31.5900%/31.8000%
+
+tDG_2_XClassic_hl_r40 epoch 132
+Train Epoch: 132 [0/150 (0%)] Generator Loss:-0.1844867318868637 Student Loss:9.212993502616882
+Train Epoch: 132 [30/150 (20%)] Generator Loss:-0.1845393031835556 Student Loss:9.198733687400818
+Train Epoch: 132 [60/150 (40%)] Generator Loss:-0.18397583067417145 Student Loss:9.196624159812927
+Train Epoch: 132 [90/150 (60%)] Generator Loss:-0.18501673638820648 Student Loss:8.553084552288055
+Train Epoch: 132 [120/150 (80%)] Generator Loss:-0.18504978716373444 Student Loss:8.751202583312988
+Accuracies=> Soft Vote:33.5100%, Hard Vote:32.3200%, Es Median/Min/Max:32.4250%/31.9100%/32.9400%
+
+tDG_2_XClassic_hl_r40 epoch 133
+Train Epoch: 133 [0/150 (0%)] Generator Loss:-0.18382851779460907 Student Loss:8.856110870838165
+Train Epoch: 133 [30/150 (20%)] Generator Loss:-0.18405447900295258 Student Loss:9.102224588394165
+Train Epoch: 133 [60/150 (40%)] Generator Loss:-0.18446841835975647 Student Loss:9.060514092445374
+Train Epoch: 133 [90/150 (60%)] Generator Loss:-0.18453077971935272 Student Loss:8.945515096187592
+Train Epoch: 133 [120/150 (80%)] Generator Loss:-0.18484921753406525 Student Loss:8.79089868068695
+Accuracies=> Soft Vote:33.5700%, Hard Vote:32.9700%, Es Median/Min/Max:32.4800%/32.1600%/32.8000%
+
+tDG_2_XClassic_hl_r40 epoch 134
+Train Epoch: 134 [0/150 (0%)] Generator Loss:-0.18497729301452637 Student Loss:9.013036012649536
+Train Epoch: 134 [30/150 (20%)] Generator Loss:-0.18481767177581787 Student Loss:9.165322721004486
+Train Epoch: 134 [60/150 (40%)] Generator Loss:-0.1849377155303955 Student Loss:8.768266081809998
+Train Epoch: 134 [90/150 (60%)] Generator Loss:-0.18383260071277618 Student Loss:9.154793620109558
+Train Epoch: 134 [120/150 (80%)] Generator Loss:-0.18452520668506622 Student Loss:8.849541306495667
+Accuracies=> Soft Vote:34.1100%, Hard Vote:32.6800%, Es Median/Min/Max:33.0500%/32.8700%/33.2300%
+
+tDG_2_XClassic_hl_r40 epoch 135
+Train Epoch: 135 [0/150 (0%)] Generator Loss:-0.18279722332954407 Student Loss:9.078784584999084
+Train Epoch: 135 [30/150 (20%)] Generator Loss:-0.18477897346019745 Student Loss:9.181239485740662
+Train Epoch: 135 [60/150 (40%)] Generator Loss:-0.18572935461997986 Student Loss:9.076249122619629
+Train Epoch: 135 [90/150 (60%)] Generator Loss:-0.18471606075763702 Student Loss:9.018499374389648
+Train Epoch: 135 [120/150 (80%)] Generator Loss:-0.18475154042243958 Student Loss:8.768224656581879
+Accuracies=> Soft Vote:34.7600%, Hard Vote:33.7100%, Es Median/Min/Max:33.5000%/33.1700%/33.8300%
+
+tDG_2_XClassic_hl_r40 epoch 136
+Train Epoch: 136 [0/150 (0%)] Generator Loss:-0.18522556126117706 Student Loss:9.322211980819702
+Train Epoch: 136 [30/150 (20%)] Generator Loss:-0.18410427868366241 Student Loss:8.812129616737366
+Train Epoch: 136 [60/150 (40%)] Generator Loss:-0.18461473286151886 Student Loss:9.223046779632568
+Train Epoch: 136 [90/150 (60%)] Generator Loss:-0.18551447987556458 Student Loss:8.619316458702087
+Train Epoch: 136 [120/150 (80%)] Generator Loss:-0.1845407783985138 Student Loss:9.46789425611496
+Accuracies=> Soft Vote:33.4300%, Hard Vote:31.9900%, Es Median/Min/Max:32.3000%/31.8100%/32.7900%
+
+tDG_2_XClassic_hl_r40 epoch 137
+Train Epoch: 137 [0/150 (0%)] Generator Loss:-0.18436813354492188 Student Loss:9.066935300827026
+Train Epoch: 137 [30/150 (20%)] Generator Loss:-0.18425902724266052 Student Loss:9.225494384765625
+Train Epoch: 137 [60/150 (40%)] Generator Loss:-0.184376522898674 Student Loss:8.92171859741211
+Train Epoch: 137 [90/150 (60%)] Generator Loss:-0.1842508167028427 Student Loss:8.960150122642517
+Train Epoch: 137 [120/150 (80%)] Generator Loss:-0.18468952178955078 Student Loss:9.199769854545593
+Accuracies=> Soft Vote:34.6300%, Hard Vote:33.3000%, Es Median/Min/Max:33.4150%/32.9800%/33.8500%
+
+tDG_2_XClassic_hl_r40 epoch 138
+Train Epoch: 138 [0/150 (0%)] Generator Loss:-0.184747114777565 Student Loss:9.163031220436096
+Train Epoch: 138 [30/150 (20%)] Generator Loss:-0.18490606546401978 Student Loss:9.36882746219635
+Train Epoch: 138 [60/150 (40%)] Generator Loss:-0.18414288759231567 Student Loss:8.993781864643097
+Train Epoch: 138 [90/150 (60%)] Generator Loss:-0.1850103884935379 Student Loss:8.891830384731293
+Train Epoch: 138 [120/150 (80%)] Generator Loss:-0.18505792319774628 Student Loss:9.206782341003418
+Accuracies=> Soft Vote:34.3000%, Hard Vote:33.0400%, Es Median/Min/Max:33.1450%/32.2100%/34.0800%
+
+tDG_2_XClassic_hl_r40 epoch 139
+Train Epoch: 139 [0/150 (0%)] Generator Loss:-0.18518005311489105 Student Loss:9.073352932929993
+Train Epoch: 139 [30/150 (20%)] Generator Loss:-0.1853809803724289 Student Loss:9.116235733032227
+Train Epoch: 139 [60/150 (40%)] Generator Loss:-0.1849040389060974 Student Loss:8.853615880012512
+Train Epoch: 139 [90/150 (60%)] Generator Loss:-0.18626311421394348 Student Loss:8.852601170539856
+Train Epoch: 139 [120/150 (80%)] Generator Loss:-0.18454332649707794 Student Loss:9.256601810455322
+Accuracies=> Soft Vote:34.1900%, Hard Vote:32.4900%, Es Median/Min/Max:32.9050%/31.7600%/34.0500%
+
+tDG_2_XClassic_hl_r40 epoch 140
+Train Epoch: 140 [0/150 (0%)] Generator Loss:-0.185599684715271 Student Loss:8.930795907974243
+Train Epoch: 140 [30/150 (20%)] Generator Loss:-0.1846037656068802 Student Loss:8.992542028427124
+Train Epoch: 140 [60/150 (40%)] Generator Loss:-0.18489521741867065 Student Loss:9.29376745223999
+Train Epoch: 140 [90/150 (60%)] Generator Loss:-0.18438029289245605 Student Loss:9.26116681098938
+Train Epoch: 140 [120/150 (80%)] Generator Loss:-0.1851937174797058 Student Loss:8.660076797008514
+Accuracies=> Soft Vote:34.7400%, Hard Vote:33.7300%, Es Median/Min/Max:33.4200%/33.2400%/33.6000%
+
+tDG_2_XClassic_hl_r40 epoch 141
+Train Epoch: 141 [0/150 (0%)] Generator Loss:-0.18535242974758148 Student Loss:8.945786952972412
+Train Epoch: 141 [30/150 (20%)] Generator Loss:-0.18430902063846588 Student Loss:9.100539326667786
+Train Epoch: 141 [60/150 (40%)] Generator Loss:-0.18462085723876953 Student Loss:9.075980305671692
+Train Epoch: 141 [90/150 (60%)] Generator Loss:-0.18383531272411346 Student Loss:9.11755383014679
+Train Epoch: 141 [120/150 (80%)] Generator Loss:-0.1838178038597107 Student Loss:9.3946133852005
+Accuracies=> Soft Vote:34.4500%, Hard Vote:33.1300%, Es Median/Min/Max:33.1150%/32.7600%/33.4700%
+
+tDG_2_XClassic_hl_r40 epoch 142
+Train Epoch: 142 [0/150 (0%)] Generator Loss:-0.18499106168746948 Student Loss:8.957940816879272
+Train Epoch: 142 [30/150 (20%)] Generator Loss:-0.18590204417705536 Student Loss:8.769393920898438
+Train Epoch: 142 [60/150 (40%)] Generator Loss:-0.18442441523075104 Student Loss:8.893873929977417
+Train Epoch: 142 [90/150 (60%)] Generator Loss:-0.18539509177207947 Student Loss:9.083532273769379
+Train Epoch: 142 [120/150 (80%)] Generator Loss:-0.18473157286643982 Student Loss:9.120956420898438
+Accuracies=> Soft Vote:34.6500%, Hard Vote:33.0500%, Es Median/Min/Max:33.4850%/33.2300%/33.7400%
+
+tDG_2_XClassic_hl_r40 epoch 143
+Train Epoch: 143 [0/150 (0%)] Generator Loss:-0.18439650535583496 Student Loss:8.637438774108887
+Train Epoch: 143 [30/150 (20%)] Generator Loss:-0.18391916155815125 Student Loss:8.893825590610504
+Train Epoch: 143 [60/150 (40%)] Generator Loss:-0.18551000952720642 Student Loss:9.301990747451782
+Train Epoch: 143 [90/150 (60%)] Generator Loss:-0.18470020592212677 Student Loss:9.146552085876465
+Train Epoch: 143 [120/150 (80%)] Generator Loss:-0.18488751351833344 Student Loss:9.017624735832214
+Accuracies=> Soft Vote:34.2000%, Hard Vote:32.6700%, Es Median/Min/Max:32.9400%/32.8100%/33.0700%
+
+tDG_2_XClassic_hl_r40 epoch 144
+Train Epoch: 144 [0/150 (0%)] Generator Loss:-0.18531712889671326 Student Loss:9.002330780029297
+Train Epoch: 144 [30/150 (20%)] Generator Loss:-0.18449324369430542 Student Loss:9.639342069625854
+Train Epoch: 144 [60/150 (40%)] Generator Loss:-0.1852560192346573 Student Loss:8.890292048454285
+Train Epoch: 144 [90/150 (60%)] Generator Loss:-0.18427500128746033 Student Loss:9.024661421775818
+Train Epoch: 144 [120/150 (80%)] Generator Loss:-0.18471887707710266 Student Loss:9.495033502578735
+Accuracies=> Soft Vote:35.1400%, Hard Vote:33.9700%, Es Median/Min/Max:33.8700%/33.2400%/34.5000%
+
+tDG_2_XClassic_hl_r40 epoch 145
+Train Epoch: 145 [0/150 (0%)] Generator Loss:-0.18611975014209747 Student Loss:9.260674834251404
+Train Epoch: 145 [30/150 (20%)] Generator Loss:-0.18495073914527893 Student Loss:9.038623690605164
+Train Epoch: 145 [60/150 (40%)] Generator Loss:-0.18495668470859528 Student Loss:8.999334931373596
+Train Epoch: 145 [90/150 (60%)] Generator Loss:-0.18548278510570526 Student Loss:8.870448648929596
+Train Epoch: 145 [120/150 (80%)] Generator Loss:-0.18548916280269623 Student Loss:9.1488538980484
+Accuracies=> Soft Vote:35.0100%, Hard Vote:33.4800%, Es Median/Min/Max:33.7450%/33.2500%/34.2400%
+
+tDG_2_XClassic_hl_r40 epoch 146
+Train Epoch: 146 [0/150 (0%)] Generator Loss:-0.185018852353096 Student Loss:8.982515931129456
+Train Epoch: 146 [30/150 (20%)] Generator Loss:-0.18437783420085907 Student Loss:8.860377788543701
+Train Epoch: 146 [60/150 (40%)] Generator Loss:-0.18548431992530823 Student Loss:9.378650903701782
+Train Epoch: 146 [90/150 (60%)] Generator Loss:-0.18495263159275055 Student Loss:8.98082160949707
+Train Epoch: 146 [120/150 (80%)] Generator Loss:-0.18404199182987213 Student Loss:9.181162655353546
+Accuracies=> Soft Vote:34.5000%, Hard Vote:33.1000%, Es Median/Min/Max:33.1050%/32.4600%/33.7500%
+
+tDG_2_XClassic_hl_r40 epoch 147
+Train Epoch: 147 [0/150 (0%)] Generator Loss:-0.1846923679113388 Student Loss:9.092294096946716
+Train Epoch: 147 [30/150 (20%)] Generator Loss:-0.18444547057151794 Student Loss:9.053944885730743
+Train Epoch: 147 [60/150 (40%)] Generator Loss:-0.1856057345867157 Student Loss:8.991701304912567
+Train Epoch: 147 [90/150 (60%)] Generator Loss:-0.1845751702785492 Student Loss:9.062465012073517
+Train Epoch: 147 [120/150 (80%)] Generator Loss:-0.18513114750385284 Student Loss:9.276608884334564
+Accuracies=> Soft Vote:35.3200%, Hard Vote:33.9100%, Es Median/Min/Max:34.0600%/33.8100%/34.3100%
+
+tDG_2_XClassic_hl_r40 epoch 148
+Train Epoch: 148 [0/150 (0%)] Generator Loss:-0.18410712480545044 Student Loss:8.620104491710663
+Train Epoch: 148 [30/150 (20%)] Generator Loss:-0.18517054617404938 Student Loss:9.279256343841553
+Train Epoch: 148 [60/150 (40%)] Generator Loss:-0.18616630136966705 Student Loss:9.180069923400879
+Train Epoch: 148 [90/150 (60%)] Generator Loss:-0.18466046452522278 Student Loss:9.138859868049622
+Train Epoch: 148 [120/150 (80%)] Generator Loss:-0.18428440392017365 Student Loss:9.308281004428864
+Accuracies=> Soft Vote:34.9000%, Hard Vote:33.2300%, Es Median/Min/Max:33.4650%/33.4100%/33.5200%
+
+tDG_2_XClassic_hl_r40 epoch 149
+Train Epoch: 149 [0/150 (0%)] Generator Loss:-0.18390429019927979 Student Loss:9.428415060043335
+Train Epoch: 149 [30/150 (20%)] Generator Loss:-0.18490177392959595 Student Loss:9.0459503531456
+Train Epoch: 149 [60/150 (40%)] Generator Loss:-0.18493442237377167 Student Loss:9.091042280197144
+Train Epoch: 149 [90/150 (60%)] Generator Loss:-0.1852123737335205 Student Loss:8.752237677574158
+Train Epoch: 149 [120/150 (80%)] Generator Loss:-0.1851663440465927 Student Loss:9.030691504478455
+Accuracies=> Soft Vote:35.6000%, Hard Vote:34.1600%, Es Median/Min/Max:34.3600%/33.6700%/35.0500%
+
+tDG_2_XClassic_hl_r40 epoch 150
+Train Epoch: 150 [0/150 (0%)] Generator Loss:-0.18429994583129883 Student Loss:8.91940450668335
+Train Epoch: 150 [30/150 (20%)] Generator Loss:-0.18513688445091248 Student Loss:8.62767881155014
+Train Epoch: 150 [60/150 (40%)] Generator Loss:-0.18459266424179077 Student Loss:9.094044923782349
+Train Epoch: 150 [90/150 (60%)] Generator Loss:-0.18612174689769745 Student Loss:8.823689043521881
+Train Epoch: 150 [120/150 (80%)] Generator Loss:-0.18523815274238586 Student Loss:9.065875768661499
+Accuracies=> Soft Vote:35.0800%, Hard Vote:33.7000%, Es Median/Min/Max:33.9700%/33.7400%/34.2000%
+
+tDG_2_XClassic_hl_r40 epoch 151
+Train Epoch: 151 [0/150 (0%)] Generator Loss:-0.18519911170005798 Student Loss:8.814469695091248
+Train Epoch: 151 [30/150 (20%)] Generator Loss:-0.1850503534078598 Student Loss:8.943062543869019
+Train Epoch: 151 [60/150 (40%)] Generator Loss:-0.18425600230693817 Student Loss:9.173132538795471
+Train Epoch: 151 [90/150 (60%)] Generator Loss:-0.1853671371936798 Student Loss:9.156552195549011
+Train Epoch: 151 [120/150 (80%)] Generator Loss:-0.18534131348133087 Student Loss:9.329677700996399
+Accuracies=> Soft Vote:35.9400%, Hard Vote:34.0300%, Es Median/Min/Max:34.5050%/34.3100%/34.7000%
+
+tDG_2_XClassic_hl_r40 epoch 152
+Train Epoch: 152 [0/150 (0%)] Generator Loss:-0.18569548428058624 Student Loss:9.090833961963654
+Train Epoch: 152 [30/150 (20%)] Generator Loss:-0.18435797095298767 Student Loss:9.309624910354614
+Train Epoch: 152 [60/150 (40%)] Generator Loss:-0.18381205201148987 Student Loss:9.082303166389465
+Train Epoch: 152 [90/150 (60%)] Generator Loss:-0.1857503056526184 Student Loss:8.744397103786469
+Train Epoch: 152 [120/150 (80%)] Generator Loss:-0.1854371875524521 Student Loss:9.117590725421906
+Accuracies=> Soft Vote:34.7900%, Hard Vote:33.3900%, Es Median/Min/Max:33.2100%/32.4100%/34.0100%
+
+tDG_2_XClassic_hl_r40 epoch 153
+Train Epoch: 153 [0/150 (0%)] Generator Loss:-0.18543875217437744 Student Loss:9.053440570831299
+Train Epoch: 153 [30/150 (20%)] Generator Loss:-0.18570248782634735 Student Loss:8.972274720668793
+Train Epoch: 153 [60/150 (40%)] Generator Loss:-0.18582703173160553 Student Loss:9.46013355255127
+Train Epoch: 153 [90/150 (60%)] Generator Loss:-0.18443474173545837 Student Loss:9.167264342308044
+Train Epoch: 153 [120/150 (80%)] Generator Loss:-0.1858719438314438 Student Loss:9.114136457443237
+Accuracies=> Soft Vote:35.3300%, Hard Vote:34.3000%, Es Median/Min/Max:34.2950%/33.9600%/34.6300%
+
+tDG_2_XClassic_hl_r40 epoch 154
+Train Epoch: 154 [0/150 (0%)] Generator Loss:-0.1857101172208786 Student Loss:9.63293731212616
+Train Epoch: 154 [30/150 (20%)] Generator Loss:-0.1846231371164322 Student Loss:9.356558322906494
+Train Epoch: 154 [60/150 (40%)] Generator Loss:-0.18459928035736084 Student Loss:8.68112313747406
+Train Epoch: 154 [90/150 (60%)] Generator Loss:-0.18442285060882568 Student Loss:9.52518892288208
+Train Epoch: 154 [120/150 (80%)] Generator Loss:-0.18531443178653717 Student Loss:8.724335253238678
+Accuracies=> Soft Vote:36.2200%, Hard Vote:34.7400%, Es Median/Min/Max:34.5850%/34.4600%/34.7100%
+
+tDG_2_XClassic_hl_r40 epoch 155
+Train Epoch: 155 [0/150 (0%)] Generator Loss:-0.18514269590377808 Student Loss:9.191826164722443
+Train Epoch: 155 [30/150 (20%)] Generator Loss:-0.1843894124031067 Student Loss:8.94694471359253
+Train Epoch: 155 [60/150 (40%)] Generator Loss:-0.18554732203483582 Student Loss:9.487777352333069
+Train Epoch: 155 [90/150 (60%)] Generator Loss:-0.18435955047607422 Student Loss:8.984188437461853
+Train Epoch: 155 [120/150 (80%)] Generator Loss:-0.18385286629199982 Student Loss:9.670356154441833
+Accuracies=> Soft Vote:35.7900%, Hard Vote:34.0600%, Es Median/Min/Max:34.5200%/33.6800%/35.3600%
+
+tDG_2_XClassic_hl_r40 epoch 156
+Train Epoch: 156 [0/150 (0%)] Generator Loss:-0.18510569632053375 Student Loss:8.880682229995728
+Train Epoch: 156 [30/150 (20%)] Generator Loss:-0.18396823108196259 Student Loss:8.93452364206314
+Train Epoch: 156 [60/150 (40%)] Generator Loss:-0.18528831005096436 Student Loss:9.568014860153198
+Train Epoch: 156 [90/150 (60%)] Generator Loss:-0.1843828707933426 Student Loss:9.536223292350769
+Train Epoch: 156 [120/150 (80%)] Generator Loss:-0.18493042886257172 Student Loss:9.57162618637085
+Accuracies=> Soft Vote:35.3100%, Hard Vote:33.4100%, Es Median/Min/Max:33.9000%/33.7900%/34.0100%
+
+tDG_2_XClassic_hl_r40 epoch 157
+Train Epoch: 157 [0/150 (0%)] Generator Loss:-0.18514591455459595 Student Loss:9.088036894798279
+Train Epoch: 157 [30/150 (20%)] Generator Loss:-0.18555375933647156 Student Loss:9.24881625175476
+Train Epoch: 157 [60/150 (40%)] Generator Loss:-0.18466810882091522 Student Loss:9.284363150596619
+Train Epoch: 157 [90/150 (60%)] Generator Loss:-0.18318629264831543 Student Loss:9.054736971855164
+Train Epoch: 157 [120/150 (80%)] Generator Loss:-0.1859230101108551 Student Loss:8.821932673454285
+Accuracies=> Soft Vote:34.8400%, Hard Vote:33.3800%, Es Median/Min/Max:33.5450%/33.4200%/33.6700%
+
+tDG_2_XClassic_hl_r40 epoch 158
+Train Epoch: 158 [0/150 (0%)] Generator Loss:-0.18440485000610352 Student Loss:9.364579319953918
+Train Epoch: 158 [30/150 (20%)] Generator Loss:-0.18581756949424744 Student Loss:9.276676297187805
+Train Epoch: 158 [60/150 (40%)] Generator Loss:-0.1848900020122528 Student Loss:9.026200413703918
+Train Epoch: 158 [90/150 (60%)] Generator Loss:-0.18394754827022552 Student Loss:9.165568590164185
+Train Epoch: 158 [120/150 (80%)] Generator Loss:-0.18455292284488678 Student Loss:9.076502919197083
+Accuracies=> Soft Vote:35.5700%, Hard Vote:34.4100%, Es Median/Min/Max:34.2350%/33.1900%/35.2800%
+
+tDG_2_XClassic_hl_r40 epoch 159
+Train Epoch: 159 [0/150 (0%)] Generator Loss:-0.18534857034683228 Student Loss:8.671647787094116
+Train Epoch: 159 [30/150 (20%)] Generator Loss:-0.18477046489715576 Student Loss:9.835264921188354
+Train Epoch: 159 [60/150 (40%)] Generator Loss:-0.18485209345817566 Student Loss:8.6124946475029
+Train Epoch: 159 [90/150 (60%)] Generator Loss:-0.18484236299991608 Student Loss:9.699028491973877
+Train Epoch: 159 [120/150 (80%)] Generator Loss:-0.18375737965106964 Student Loss:9.025522112846375
+Accuracies=> Soft Vote:34.6700%, Hard Vote:33.8000%, Es Median/Min/Max:33.7000%/33.5300%/33.8700%
+
+tDG_2_XClassic_hl_r40 epoch 160
+Train Epoch: 160 [0/150 (0%)] Generator Loss:-0.18443913757801056 Student Loss:9.03825569152832
+Train Epoch: 160 [30/150 (20%)] Generator Loss:-0.1843850165605545 Student Loss:9.144044280052185
+Train Epoch: 160 [60/150 (40%)] Generator Loss:-0.1858569234609604 Student Loss:9.470323145389557
+Train Epoch: 160 [90/150 (60%)] Generator Loss:-0.18515454232692719 Student Loss:8.939849197864532
+Train Epoch: 160 [120/150 (80%)] Generator Loss:-0.1842830330133438 Student Loss:9.066744208335876
+Accuracies=> Soft Vote:34.9200%, Hard Vote:33.3800%, Es Median/Min/Max:33.7150%/32.9600%/34.4700%
+
+tDG_2_XClassic_hl_r40 epoch 161
+Train Epoch: 161 [0/150 (0%)] Generator Loss:-0.18506371974945068 Student Loss:9.333772659301758
+Train Epoch: 161 [30/150 (20%)] Generator Loss:-0.1848156452178955 Student Loss:9.188215434551239
+Train Epoch: 161 [60/150 (40%)] Generator Loss:-0.18543361127376556 Student Loss:9.135061621665955
+Train Epoch: 161 [90/150 (60%)] Generator Loss:-0.18523012101650238 Student Loss:9.439776182174683
+Train Epoch: 161 [120/150 (80%)] Generator Loss:-0.18597997725009918 Student Loss:9.295254945755005
+Accuracies=> Soft Vote:34.7400%, Hard Vote:32.7800%, Es Median/Min/Max:33.1700%/32.9400%/33.4000%
+
+tDG_2_XClassic_hl_r40 epoch 162
+Train Epoch: 162 [0/150 (0%)] Generator Loss:-0.1843280792236328 Student Loss:9.029704689979553
+Train Epoch: 162 [30/150 (20%)] Generator Loss:-0.1838608682155609 Student Loss:9.00834572315216
+Train Epoch: 162 [60/150 (40%)] Generator Loss:-0.18547847867012024 Student Loss:9.124539256095886
+Train Epoch: 162 [90/150 (60%)] Generator Loss:-0.18567457795143127 Student Loss:8.900330185890198
+Train Epoch: 162 [120/150 (80%)] Generator Loss:-0.18523761630058289 Student Loss:9.150110840797424
+Accuracies=> Soft Vote:35.5300%, Hard Vote:34.3300%, Es Median/Min/Max:34.5700%/34.3900%/34.7500%
+
+tDG_2_XClassic_hl_r40 epoch 163
+Train Epoch: 163 [0/150 (0%)] Generator Loss:-0.18510356545448303 Student Loss:9.191340208053589
+Train Epoch: 163 [30/150 (20%)] Generator Loss:-0.18544653058052063 Student Loss:9.075642228126526
+Train Epoch: 163 [60/150 (40%)] Generator Loss:-0.1863132268190384 Student Loss:9.347061276435852
+Train Epoch: 163 [90/150 (60%)] Generator Loss:-0.185205340385437 Student Loss:9.249555587768555
+Train Epoch: 163 [120/150 (80%)] Generator Loss:-0.18394005298614502 Student Loss:9.368071556091309
+Accuracies=> Soft Vote:35.2600%, Hard Vote:34.4000%, Es Median/Min/Max:34.1250%/33.9400%/34.3100%
+
+tDG_2_XClassic_hl_r40 epoch 164
+Train Epoch: 164 [0/150 (0%)] Generator Loss:-0.18603281676769257 Student Loss:8.727023899555206
+Train Epoch: 164 [30/150 (20%)] Generator Loss:-0.18562352657318115 Student Loss:9.004319787025452
+Train Epoch: 164 [60/150 (40%)] Generator Loss:-0.18495598435401917 Student Loss:9.462666988372803
+Train Epoch: 164 [90/150 (60%)] Generator Loss:-0.18494193255901337 Student Loss:9.268867790699005
+Train Epoch: 164 [120/150 (80%)] Generator Loss:-0.18538343906402588 Student Loss:9.522011041641235
+Accuracies=> Soft Vote:34.5300%, Hard Vote:34.0500%, Es Median/Min/Max:33.6000%/33.2200%/33.9800%
+
+tDG_2_XClassic_hl_r40 epoch 165
+Train Epoch: 165 [0/150 (0%)] Generator Loss:-0.18485680222511292 Student Loss:9.26441341638565
+Train Epoch: 165 [30/150 (20%)] Generator Loss:-0.18501608073711395 Student Loss:9.202436327934265
+Train Epoch: 165 [60/150 (40%)] Generator Loss:-0.1842450499534607 Student Loss:9.651768922805786
+Train Epoch: 165 [90/150 (60%)] Generator Loss:-0.1860584318637848 Student Loss:9.424367845058441
+Train Epoch: 165 [120/150 (80%)] Generator Loss:-0.1845824420452118 Student Loss:9.498697638511658
+Accuracies=> Soft Vote:35.3600%, Hard Vote:33.5700%, Es Median/Min/Max:33.6600%/32.9400%/34.3800%
+
+tDG_2_XClassic_hl_r40 epoch 166
+Train Epoch: 166 [0/150 (0%)] Generator Loss:-0.18544182181358337 Student Loss:9.063516616821289
+Train Epoch: 166 [30/150 (20%)] Generator Loss:-0.18576011061668396 Student Loss:9.47045111656189
+Train Epoch: 166 [60/150 (40%)] Generator Loss:-0.184232696890831 Student Loss:9.240306377410889
+Train Epoch: 166 [90/150 (60%)] Generator Loss:-0.1856190264225006 Student Loss:9.376213431358337
+Train Epoch: 166 [120/150 (80%)] Generator Loss:-0.18432410061359406 Student Loss:9.293264985084534
+Accuracies=> Soft Vote:34.9100%, Hard Vote:33.7200%, Es Median/Min/Max:33.8650%/33.6500%/34.0800%
+
+tDG_2_XClassic_hl_r40 epoch 167
+Train Epoch: 167 [0/150 (0%)] Generator Loss:-0.1846495270729065 Student Loss:9.025045275688171
+Train Epoch: 167 [30/150 (20%)] Generator Loss:-0.1847766637802124 Student Loss:9.382570028305054
+Train Epoch: 167 [60/150 (40%)] Generator Loss:-0.18540214002132416 Student Loss:9.677355885505676
+Train Epoch: 167 [90/150 (60%)] Generator Loss:-0.18522998690605164 Student Loss:9.621957540512085
+Train Epoch: 167 [120/150 (80%)] Generator Loss:-0.18418097496032715 Student Loss:9.198166608810425
+Accuracies=> Soft Vote:35.0700%, Hard Vote:33.7900%, Es Median/Min/Max:33.5600%/33.0300%/34.0900%
+
+tDG_2_XClassic_hl_r40 epoch 168
+Train Epoch: 168 [0/150 (0%)] Generator Loss:-0.18554748594760895 Student Loss:9.206645727157593
+Train Epoch: 168 [30/150 (20%)] Generator Loss:-0.18391747772693634 Student Loss:8.919859886169434
+Train Epoch: 168 [60/150 (40%)] Generator Loss:-0.18589797616004944 Student Loss:9.342652678489685
+Train Epoch: 168 [90/150 (60%)] Generator Loss:-0.1849561482667923 Student Loss:9.094698965549469
+Train Epoch: 168 [120/150 (80%)] Generator Loss:-0.18416863679885864 Student Loss:9.171019673347473
+Accuracies=> Soft Vote:34.7500%, Hard Vote:33.6900%, Es Median/Min/Max:33.6300%/33.1400%/34.1200%
+
+tDG_2_XClassic_hl_r40 epoch 169
+Train Epoch: 169 [0/150 (0%)] Generator Loss:-0.18489506840705872 Student Loss:9.240097761154175
+Train Epoch: 169 [30/150 (20%)] Generator Loss:-0.1858309954404831 Student Loss:9.247666239738464
+Train Epoch: 169 [60/150 (40%)] Generator Loss:-0.18593281507492065 Student Loss:9.280071496963501
+Train Epoch: 169 [90/150 (60%)] Generator Loss:-0.18558578193187714 Student Loss:9.303523540496826
+Train Epoch: 169 [120/150 (80%)] Generator Loss:-0.18545345962047577 Student Loss:9.295527338981628
+Accuracies=> Soft Vote:35.6800%, Hard Vote:34.1700%, Es Median/Min/Max:34.2500%/33.1600%/35.3400%
+
+tDG_2_XClassic_hl_r40 epoch 170
+Train Epoch: 170 [0/150 (0%)] Generator Loss:-0.185108482837677 Student Loss:9.380667448043823
+Train Epoch: 170 [30/150 (20%)] Generator Loss:-0.18542736768722534 Student Loss:9.281389236450195
+Train Epoch: 170 [60/150 (40%)] Generator Loss:-0.18622374534606934 Student Loss:9.174395322799683
+Train Epoch: 170 [90/150 (60%)] Generator Loss:-0.18527045845985413 Student Loss:8.890318930149078
+Train Epoch: 170 [120/150 (80%)] Generator Loss:-0.18520300090312958 Student Loss:9.132836163043976
+Accuracies=> Soft Vote:35.7500%, Hard Vote:34.3000%, Es Median/Min/Max:34.4150%/33.4900%/35.3400%
+
+tDG_2_XClassic_hl_r40 epoch 171
+Train Epoch: 171 [0/150 (0%)] Generator Loss:-0.18606610596179962 Student Loss:9.095340132713318
+Train Epoch: 171 [30/150 (20%)] Generator Loss:-0.18548566102981567 Student Loss:9.431210994720459
+Train Epoch: 171 [60/150 (40%)] Generator Loss:-0.18452055752277374 Student Loss:9.183411717414856
+Train Epoch: 171 [90/150 (60%)] Generator Loss:-0.18566446006298065 Student Loss:9.283801078796387
+Train Epoch: 171 [120/150 (80%)] Generator Loss:-0.18387725949287415 Student Loss:9.342738211154938
+Accuracies=> Soft Vote:35.5500%, Hard Vote:34.6100%, Es Median/Min/Max:34.3700%/33.9300%/34.8100%
+
+tDG_2_XClassic_hl_r40 epoch 172
+Train Epoch: 172 [0/150 (0%)] Generator Loss:-0.18430465459823608 Student Loss:9.515843987464905
+Train Epoch: 172 [30/150 (20%)] Generator Loss:-0.18554309010505676 Student Loss:9.085266530513763
+Train Epoch: 172 [60/150 (40%)] Generator Loss:-0.18435537815093994 Student Loss:9.697123646736145
+Train Epoch: 172 [90/150 (60%)] Generator Loss:-0.18623603880405426 Student Loss:8.849305331707
+Train Epoch: 172 [120/150 (80%)] Generator Loss:-0.18439528346061707 Student Loss:9.282761335372925
+Accuracies=> Soft Vote:36.4200%, Hard Vote:34.3100%, Es Median/Min/Max:34.9300%/34.8700%/34.9900%
+
+tDG_2_XClassic_hl_r40 epoch 173
+Train Epoch: 173 [0/150 (0%)] Generator Loss:-0.18595097959041595 Student Loss:9.07322108745575
+Train Epoch: 173 [30/150 (20%)] Generator Loss:-0.1854700893163681 Student Loss:8.981412708759308
+Train Epoch: 173 [60/150 (40%)] Generator Loss:-0.18569393455982208 Student Loss:9.400657057762146
+Train Epoch: 173 [90/150 (60%)] Generator Loss:-0.18481746315956116 Student Loss:8.977222800254822
+Train Epoch: 173 [120/150 (80%)] Generator Loss:-0.1858867108821869 Student Loss:9.453194856643677
+Accuracies=> Soft Vote:35.1200%, Hard Vote:33.7800%, Es Median/Min/Max:33.8100%/33.7300%/33.8900%
+
+tDG_2_XClassic_hl_r40 epoch 174
+Train Epoch: 174 [0/150 (0%)] Generator Loss:-0.18482914566993713 Student Loss:9.625070571899414
+Train Epoch: 174 [30/150 (20%)] Generator Loss:-0.18533778190612793 Student Loss:9.25739312171936
+Train Epoch: 174 [60/150 (40%)] Generator Loss:-0.18516093492507935 Student Loss:9.49210500717163
+Train Epoch: 174 [90/150 (60%)] Generator Loss:-0.18500027060508728 Student Loss:9.028876721858978
+Train Epoch: 174 [120/150 (80%)] Generator Loss:-0.1843206137418747 Student Loss:9.1836017370224
+Accuracies=> Soft Vote:34.8800%, Hard Vote:33.5300%, Es Median/Min/Max:33.3500%/32.3200%/34.3800%
+
+tDG_2_XClassic_hl_r40 epoch 175
+Train Epoch: 175 [0/150 (0%)] Generator Loss:-0.18616144359111786 Student Loss:8.614368855953217
+Train Epoch: 175 [30/150 (20%)] Generator Loss:-0.18430067598819733 Student Loss:8.742560744285583
+Train Epoch: 175 [60/150 (40%)] Generator Loss:-0.18531687557697296 Student Loss:9.257275462150574
+Train Epoch: 175 [90/150 (60%)] Generator Loss:-0.1864088922739029 Student Loss:9.344210624694824
+Train Epoch: 175 [120/150 (80%)] Generator Loss:-0.18595977127552032 Student Loss:8.894225299358368
+Accuracies=> Soft Vote:36.0700%, Hard Vote:35.0000%, Es Median/Min/Max:34.5550%/34.4600%/34.6500%
+
+tDG_2_XClassic_hl_r40 epoch 176
+Train Epoch: 176 [0/150 (0%)] Generator Loss:-0.1850118488073349 Student Loss:9.38601005077362
+Train Epoch: 176 [30/150 (20%)] Generator Loss:-0.18495158851146698 Student Loss:9.552769541740417
+Train Epoch: 176 [60/150 (40%)] Generator Loss:-0.1858980655670166 Student Loss:9.335905075073242
+Train Epoch: 176 [90/150 (60%)] Generator Loss:-0.18467795848846436 Student Loss:9.200305163860321
+Train Epoch: 176 [120/150 (80%)] Generator Loss:-0.18516913056373596 Student Loss:9.11305046081543
+Accuracies=> Soft Vote:36.5300%, Hard Vote:35.2000%, Es Median/Min/Max:35.4050%/35.1800%/35.6300%
+
+tDG_2_XClassic_hl_r40 epoch 177
+Train Epoch: 177 [0/150 (0%)] Generator Loss:-0.18476073443889618 Student Loss:9.393280625343323
+Train Epoch: 177 [30/150 (20%)] Generator Loss:-0.18549785017967224 Student Loss:9.01600432395935
+Train Epoch: 177 [60/150 (40%)] Generator Loss:-0.18570318818092346 Student Loss:9.441773056983948
+Train Epoch: 177 [90/150 (60%)] Generator Loss:-0.18558241426944733 Student Loss:9.354056596755981
+Train Epoch: 177 [120/150 (80%)] Generator Loss:-0.18511366844177246 Student Loss:9.527753472328186
+Accuracies=> Soft Vote:36.5700%, Hard Vote:34.2600%, Es Median/Min/Max:34.7100%/34.4300%/34.9900%
+
+tDG_2_XClassic_hl_r40 epoch 178
+Train Epoch: 178 [0/150 (0%)] Generator Loss:-0.1851760447025299 Student Loss:9.080456733703613
+Train Epoch: 178 [30/150 (20%)] Generator Loss:-0.18617181479930878 Student Loss:9.060947835445404
+Train Epoch: 178 [60/150 (40%)] Generator Loss:-0.1846049576997757 Student Loss:9.514667391777039
+Train Epoch: 178 [90/150 (60%)] Generator Loss:-0.18520374596118927 Student Loss:9.572577118873596
+Train Epoch: 178 [120/150 (80%)] Generator Loss:-0.18482011556625366 Student Loss:9.504405856132507
+Accuracies=> Soft Vote:35.0600%, Hard Vote:33.9200%, Es Median/Min/Max:33.9800%/33.3000%/34.6600%
+
+tDG_2_XClassic_hl_r40 epoch 179
+Train Epoch: 179 [0/150 (0%)] Generator Loss:-0.18550537526607513 Student Loss:9.082242965698242
+Train Epoch: 179 [30/150 (20%)] Generator Loss:-0.1861393302679062 Student Loss:9.416964292526245
+Train Epoch: 179 [60/150 (40%)] Generator Loss:-0.18625804781913757 Student Loss:9.42477822303772
+Train Epoch: 179 [90/150 (60%)] Generator Loss:-0.1842835545539856 Student Loss:9.395623326301575
+Train Epoch: 179 [120/150 (80%)] Generator Loss:-0.18531189858913422 Student Loss:9.327239632606506
+Accuracies=> Soft Vote:35.3800%, Hard Vote:33.8600%, Es Median/Min/Max:33.9250%/33.2500%/34.6000%
+
+tDG_2_XClassic_hl_r40 epoch 180
+Train Epoch: 180 [0/150 (0%)] Generator Loss:-0.18558906018733978 Student Loss:9.467735528945923
+Train Epoch: 180 [30/150 (20%)] Generator Loss:-0.1860150545835495 Student Loss:9.463870525360107
+Train Epoch: 180 [60/150 (40%)] Generator Loss:-0.18539772927761078 Student Loss:9.187241792678833
+Train Epoch: 180 [90/150 (60%)] Generator Loss:-0.1852327138185501 Student Loss:9.283005952835083
+Train Epoch: 180 [120/150 (80%)] Generator Loss:-0.1860405057668686 Student Loss:9.342372179031372
+Accuracies=> Soft Vote:35.5600%, Hard Vote:34.4000%, Es Median/Min/Max:34.4400%/33.7100%/35.1700%
+
+tDG_2_XClassic_hl_r40 epoch 181
+Train Epoch: 181 [0/150 (0%)] Generator Loss:-0.185039684176445 Student Loss:8.79287439584732
+Train Epoch: 181 [30/150 (20%)] Generator Loss:-0.18600712716579437 Student Loss:9.252695798873901
+Train Epoch: 181 [60/150 (40%)] Generator Loss:-0.18455491960048676 Student Loss:9.588590860366821
+Train Epoch: 181 [90/150 (60%)] Generator Loss:-0.18497006595134735 Student Loss:9.584199070930481
+Train Epoch: 181 [120/150 (80%)] Generator Loss:-0.1854250431060791 Student Loss:9.370052576065063
+Accuracies=> Soft Vote:36.9400%, Hard Vote:35.6900%, Es Median/Min/Max:35.7050%/35.0000%/36.4100%
+
+tDG_2_XClassic_hl_r40 epoch 182
+Train Epoch: 182 [0/150 (0%)] Generator Loss:-0.18474437296390533 Student Loss:9.422933578491211
+Train Epoch: 182 [30/150 (20%)] Generator Loss:-0.18562957644462585 Student Loss:9.477378964424133
+Train Epoch: 182 [60/150 (40%)] Generator Loss:-0.18506738543510437 Student Loss:8.98453176021576
+Train Epoch: 182 [90/150 (60%)] Generator Loss:-0.18636149168014526 Student Loss:9.514602780342102
+Train Epoch: 182 [120/150 (80%)] Generator Loss:-0.1860840618610382 Student Loss:9.409301280975342
+Accuracies=> Soft Vote:36.8800%, Hard Vote:35.6800%, Es Median/Min/Max:35.5450%/34.6100%/36.4800%
+
+tDG_2_XClassic_hl_r40 epoch 183
+Train Epoch: 183 [0/150 (0%)] Generator Loss:-0.18581683933734894 Student Loss:9.231135725975037
+Train Epoch: 183 [30/150 (20%)] Generator Loss:-0.1850118786096573 Student Loss:9.399144947528839
+Train Epoch: 183 [60/150 (40%)] Generator Loss:-0.18546004593372345 Student Loss:9.770878791809082
+Train Epoch: 183 [90/150 (60%)] Generator Loss:-0.18518631160259247 Student Loss:9.205356478691101
+Train Epoch: 183 [120/150 (80%)] Generator Loss:-0.18575653433799744 Student Loss:9.414332032203674
+Accuracies=> Soft Vote:36.7000%, Hard Vote:35.2600%, Es Median/Min/Max:35.3850%/34.9800%/35.7900%
+
+tDG_2_XClassic_hl_r40 epoch 184
+Train Epoch: 184 [0/150 (0%)] Generator Loss:-0.18532590568065643 Student Loss:9.010280728340149
+Train Epoch: 184 [30/150 (20%)] Generator Loss:-0.18638254702091217 Student Loss:9.03960394859314
+Train Epoch: 184 [60/150 (40%)] Generator Loss:-0.18478192389011383 Student Loss:9.705091714859009
+Train Epoch: 184 [90/150 (60%)] Generator Loss:-0.1852104812860489 Student Loss:9.243885159492493
+Train Epoch: 184 [120/150 (80%)] Generator Loss:-0.18528732657432556 Student Loss:9.15141236782074
+Accuracies=> Soft Vote:36.2100%, Hard Vote:35.2100%, Es Median/Min/Max:34.8100%/34.1000%/35.5200%
+
+tDG_2_XClassic_hl_r40 epoch 185
+Train Epoch: 185 [0/150 (0%)] Generator Loss:-0.18538090586662292 Student Loss:9.52404499053955
+Train Epoch: 185 [30/150 (20%)] Generator Loss:-0.18548999726772308 Student Loss:9.02774441242218
+Train Epoch: 185 [60/150 (40%)] Generator Loss:-0.18508051335811615 Student Loss:9.425192475318909
+Train Epoch: 185 [90/150 (60%)] Generator Loss:-0.18526747822761536 Student Loss:9.58374559879303
+Train Epoch: 185 [120/150 (80%)] Generator Loss:-0.18459349870681763 Student Loss:9.830865383148193
+Accuracies=> Soft Vote:35.3500%, Hard Vote:34.3300%, Es Median/Min/Max:33.9850%/33.5500%/34.4200%
+
+tDG_2_XClassic_hl_r40 epoch 186
+Train Epoch: 186 [0/150 (0%)] Generator Loss:-0.18566182255744934 Student Loss:9.38567054271698
+Train Epoch: 186 [30/150 (20%)] Generator Loss:-0.1855534166097641 Student Loss:9.304770827293396
+Train Epoch: 186 [60/150 (40%)] Generator Loss:-0.1852213740348816 Student Loss:9.512671828269958
+Train Epoch: 186 [90/150 (60%)] Generator Loss:-0.18664391338825226 Student Loss:9.307565450668335
+Train Epoch: 186 [120/150 (80%)] Generator Loss:-0.1849362999200821 Student Loss:9.38499230146408
+Accuracies=> Soft Vote:36.3900%, Hard Vote:35.0300%, Es Median/Min/Max:35.0800%/34.5000%/35.6600%
+
+tDG_2_XClassic_hl_r40 epoch 187
+Train Epoch: 187 [0/150 (0%)] Generator Loss:-0.18563543260097504 Student Loss:9.401190280914307
+Train Epoch: 187 [30/150 (20%)] Generator Loss:-0.1845582127571106 Student Loss:9.249552011489868
+Train Epoch: 187 [60/150 (40%)] Generator Loss:-0.18515236675739288 Student Loss:9.132744550704956
+Train Epoch: 187 [90/150 (60%)] Generator Loss:-0.18566715717315674 Student Loss:9.140290141105652
+Train Epoch: 187 [120/150 (80%)] Generator Loss:-0.18569354712963104 Student Loss:9.309350967407227
+Accuracies=> Soft Vote:36.2300%, Hard Vote:34.2600%, Es Median/Min/Max:35.0200%/33.7700%/36.2700%
+
+tDG_2_XClassic_hl_r40 epoch 188
+Train Epoch: 188 [0/150 (0%)] Generator Loss:-0.1852291077375412 Student Loss:9.818411707878113
+Train Epoch: 188 [30/150 (20%)] Generator Loss:-0.18614168465137482 Student Loss:9.236703276634216
+Train Epoch: 188 [60/150 (40%)] Generator Loss:-0.18504859507083893 Student Loss:9.705631971359253
+Train Epoch: 188 [90/150 (60%)] Generator Loss:-0.18604186177253723 Student Loss:9.502898931503296
+Train Epoch: 188 [120/150 (80%)] Generator Loss:-0.18350359797477722 Student Loss:9.153027057647705
+Accuracies=> Soft Vote:34.7200%, Hard Vote:33.7300%, Es Median/Min/Max:33.5050%/32.4100%/34.6000%
+
+tDG_2_XClassic_hl_r40 epoch 189
+Train Epoch: 189 [0/150 (0%)] Generator Loss:-0.18599927425384521 Student Loss:9.321184039115906
+Train Epoch: 189 [30/150 (20%)] Generator Loss:-0.18578289449214935 Student Loss:9.214163661003113
+Train Epoch: 189 [60/150 (40%)] Generator Loss:-0.18444550037384033 Student Loss:9.65980875492096
+Train Epoch: 189 [90/150 (60%)] Generator Loss:-0.18299980461597443 Student Loss:9.210648536682129
+Train Epoch: 189 [120/150 (80%)] Generator Loss:-0.18498612940311432 Student Loss:9.355997800827026
+Accuracies=> Soft Vote:34.9800%, Hard Vote:33.7300%, Es Median/Min/Max:33.5450%/32.6600%/34.4300%
+
+tDG_2_XClassic_hl_r40 epoch 190
+Train Epoch: 190 [0/150 (0%)] Generator Loss:-0.1848055124282837 Student Loss:9.564805150032043
+Train Epoch: 190 [30/150 (20%)] Generator Loss:-0.18494686484336853 Student Loss:9.728788018226624
+Train Epoch: 190 [60/150 (40%)] Generator Loss:-0.18571113049983978 Student Loss:8.925988554954529
+Train Epoch: 190 [90/150 (60%)] Generator Loss:-0.18547385931015015 Student Loss:9.461374878883362
+Train Epoch: 190 [120/150 (80%)] Generator Loss:-0.18576602637767792 Student Loss:9.562432646751404
+Accuracies=> Soft Vote:36.5300%, Hard Vote:35.1200%, Es Median/Min/Max:35.3700%/34.9000%/35.8400%
+
+tDG_2_XClassic_hl_r40 epoch 191
+Train Epoch: 191 [0/150 (0%)] Generator Loss:-0.18535615503787994 Student Loss:9.503567397594452
+Train Epoch: 191 [30/150 (20%)] Generator Loss:-0.18509815633296967 Student Loss:9.195212960243225
+Train Epoch: 191 [60/150 (40%)] Generator Loss:-0.1847211718559265 Student Loss:9.212669372558594
+Train Epoch: 191 [90/150 (60%)] Generator Loss:-0.18536564707756042 Student Loss:9.402559876441956
+Train Epoch: 191 [120/150 (80%)] Generator Loss:-0.18603047728538513 Student Loss:9.657348275184631
+Accuracies=> Soft Vote:36.5700%, Hard Vote:35.4800%, Es Median/Min/Max:34.8750%/34.0100%/35.7400%
+
+tDG_2_XClassic_hl_r40 epoch 192
+Train Epoch: 192 [0/150 (0%)] Generator Loss:-0.18419156968593597 Student Loss:9.062883257865906
+Train Epoch: 192 [30/150 (20%)] Generator Loss:-0.18500544130802155 Student Loss:9.311126112937927
+Train Epoch: 192 [60/150 (40%)] Generator Loss:-0.18573664128780365 Student Loss:9.268244504928589
+Train Epoch: 192 [90/150 (60%)] Generator Loss:-0.18512104451656342 Student Loss:9.467613935470581
+Train Epoch: 192 [120/150 (80%)] Generator Loss:-0.18576256930828094 Student Loss:9.32978355884552
+Accuracies=> Soft Vote:36.1100%, Hard Vote:34.9800%, Es Median/Min/Max:34.4900%/33.0800%/35.9000%
+
+tDG_2_XClassic_hl_r40 epoch 193
+Train Epoch: 193 [0/150 (0%)] Generator Loss:-0.1845635175704956 Student Loss:9.486474752426147
+Train Epoch: 193 [30/150 (20%)] Generator Loss:-0.18478918075561523 Student Loss:9.271925210952759
+Train Epoch: 193 [60/150 (40%)] Generator Loss:-0.18601267039775848 Student Loss:9.465463399887085
+Train Epoch: 193 [90/150 (60%)] Generator Loss:-0.18584196269512177 Student Loss:9.7205491065979
+Train Epoch: 193 [120/150 (80%)] Generator Loss:-0.18588906526565552 Student Loss:8.980103731155396
+Accuracies=> Soft Vote:36.9500%, Hard Vote:35.2400%, Es Median/Min/Max:35.5700%/35.2400%/35.9000%
+
+tDG_2_XClassic_hl_r40 epoch 194
+Train Epoch: 194 [0/150 (0%)] Generator Loss:-0.18521663546562195 Student Loss:9.383156895637512
+Train Epoch: 194 [30/150 (20%)] Generator Loss:-0.1852274090051651 Student Loss:9.533785998821259
+Train Epoch: 194 [60/150 (40%)] Generator Loss:-0.1860773116350174 Student Loss:9.451511025428772
+Train Epoch: 194 [90/150 (60%)] Generator Loss:-0.18608130514621735 Student Loss:9.378419160842896
+Train Epoch: 194 [120/150 (80%)] Generator Loss:-0.1848849505186081 Student Loss:9.474485516548157
+Accuracies=> Soft Vote:36.1100%, Hard Vote:34.2900%, Es Median/Min/Max:34.5500%/33.8000%/35.3000%
+
+tDG_2_XClassic_hl_r40 epoch 195
+Train Epoch: 195 [0/150 (0%)] Generator Loss:-0.1848413646221161 Student Loss:9.521575927734375
+Train Epoch: 195 [30/150 (20%)] Generator Loss:-0.1864190250635147 Student Loss:9.50843060016632
+Train Epoch: 195 [60/150 (40%)] Generator Loss:-0.18558166921138763 Student Loss:9.168112397193909
+Train Epoch: 195 [90/150 (60%)] Generator Loss:-0.18509496748447418 Student Loss:9.28817331790924
+Train Epoch: 195 [120/150 (80%)] Generator Loss:-0.18522903323173523 Student Loss:9.452796816825867
+Accuracies=> Soft Vote:36.9200%, Hard Vote:35.7200%, Es Median/Min/Max:35.4150%/34.4200%/36.4100%
+
+tDG_2_XClassic_hl_r40 epoch 196
+Train Epoch: 196 [0/150 (0%)] Generator Loss:-0.1859186440706253 Student Loss:9.8849858045578
+Train Epoch: 196 [30/150 (20%)] Generator Loss:-0.18636488914489746 Student Loss:9.657082080841064
+Train Epoch: 196 [60/150 (40%)] Generator Loss:-0.18576425313949585 Student Loss:9.51992416381836
+Train Epoch: 196 [90/150 (60%)] Generator Loss:-0.1861727386713028 Student Loss:9.419355392456055
+Train Epoch: 196 [120/150 (80%)] Generator Loss:-0.18616452813148499 Student Loss:9.430343270301819
+Accuracies=> Soft Vote:37.3200%, Hard Vote:35.8400%, Es Median/Min/Max:35.8250%/35.4800%/36.1700%
+
+tDG_2_XClassic_hl_r40 epoch 197
+Train Epoch: 197 [0/150 (0%)] Generator Loss:-0.18684133887290955 Student Loss:9.471729755401611
+Train Epoch: 197 [30/150 (20%)] Generator Loss:-0.18576861917972565 Student Loss:9.28512156009674
+Train Epoch: 197 [60/150 (40%)] Generator Loss:-0.1855483204126358 Student Loss:9.219175696372986
+Train Epoch: 197 [90/150 (60%)] Generator Loss:-0.1859428882598877 Student Loss:9.586071372032166
+Train Epoch: 197 [120/150 (80%)] Generator Loss:-0.1854872852563858 Student Loss:8.956282258033752
+Accuracies=> Soft Vote:35.9200%, Hard Vote:33.9400%, Es Median/Min/Max:34.3100%/32.7700%/35.8500%
+
+tDG_2_XClassic_hl_r40 epoch 198
+Train Epoch: 198 [0/150 (0%)] Generator Loss:-0.1860588937997818 Student Loss:9.227349758148193
+Train Epoch: 198 [30/150 (20%)] Generator Loss:-0.18501627445220947 Student Loss:9.151402533054352
+Train Epoch: 198 [60/150 (40%)] Generator Loss:-0.1855824738740921 Student Loss:9.464422345161438
+Train Epoch: 198 [90/150 (60%)] Generator Loss:-0.1860770732164383 Student Loss:9.820305109024048
+Train Epoch: 198 [120/150 (80%)] Generator Loss:-0.18474148213863373 Student Loss:9.576757311820984
+Accuracies=> Soft Vote:38.0600%, Hard Vote:35.5600%, Es Median/Min/Max:36.2450%/35.1100%/37.3800%
+
+tDG_2_XClassic_hl_r40 epoch 199
+Train Epoch: 199 [0/150 (0%)] Generator Loss:-0.18557651340961456 Student Loss:9.767529964447021
+Train Epoch: 199 [30/150 (20%)] Generator Loss:-0.18444988131523132 Student Loss:9.429624319076538
+Train Epoch: 199 [60/150 (40%)] Generator Loss:-0.18487150967121124 Student Loss:9.227928042411804
+Train Epoch: 199 [90/150 (60%)] Generator Loss:-0.18341761827468872 Student Loss:9.229738712310791
+Train Epoch: 199 [120/150 (80%)] Generator Loss:-0.18545667827129364 Student Loss:9.33184802532196
+Accuracies=> Soft Vote:36.9800%, Hard Vote:35.2100%, Es Median/Min/Max:35.4900%/35.0400%/35.9400%
+
+tDG_2_XClassic_hl_r40 epoch 200
+Train Epoch: 200 [0/150 (0%)] Generator Loss:-0.18557846546173096 Student Loss:9.363316893577576
+Train Epoch: 200 [30/150 (20%)] Generator Loss:-0.186041459441185 Student Loss:9.518279075622559
+Train Epoch: 200 [60/150 (40%)] Generator Loss:-0.1839573085308075 Student Loss:9.725142478942871
+Train Epoch: 200 [90/150 (60%)] Generator Loss:-0.18496832251548767 Student Loss:9.519578576087952
+Train Epoch: 200 [120/150 (80%)] Generator Loss:-0.18511199951171875 Student Loss:9.62808358669281
+Accuracies=> Soft Vote:38.3100%, Hard Vote:36.5300%, Es Median/Min/Max:36.3850%/35.1400%/37.6300%
+
+tDG_2_XClassic_hl_r40 epoch 201
+Train Epoch: 201 [0/150 (0%)] Generator Loss:-0.18566519021987915 Student Loss:9.372982621192932
+Train Epoch: 201 [30/150 (20%)] Generator Loss:-0.18504759669303894 Student Loss:9.673022389411926
+Train Epoch: 201 [60/150 (40%)] Generator Loss:-0.18567988276481628 Student Loss:9.33109700679779
+Train Epoch: 201 [90/150 (60%)] Generator Loss:-0.18596237897872925 Student Loss:9.51367449760437
+Train Epoch: 201 [120/150 (80%)] Generator Loss:-0.18523038923740387 Student Loss:9.474633574485779
+Accuracies=> Soft Vote:36.0800%, Hard Vote:34.3400%, Es Median/Min/Max:34.8050%/34.0000%/35.6100%
+
+tDG_2_XClassic_hl_r40 epoch 202
+Train Epoch: 202 [0/150 (0%)] Generator Loss:-0.18681266903877258 Student Loss:9.191680550575256
+Train Epoch: 202 [30/150 (20%)] Generator Loss:-0.18588151037693024 Student Loss:9.947068810462952
+Train Epoch: 202 [60/150 (40%)] Generator Loss:-0.18549087643623352 Student Loss:9.332770824432373
+Train Epoch: 202 [90/150 (60%)] Generator Loss:-0.1854444444179535 Student Loss:9.41844117641449
+Train Epoch: 202 [120/150 (80%)] Generator Loss:-0.18544979393482208 Student Loss:9.231849431991577
+Accuracies=> Soft Vote:36.1500%, Hard Vote:34.7100%, Es Median/Min/Max:34.7650%/34.0000%/35.5300%
+
+tDG_2_XClassic_hl_r40 epoch 203
+Train Epoch: 203 [0/150 (0%)] Generator Loss:-0.1856669932603836 Student Loss:9.688888788223267
+Train Epoch: 203 [30/150 (20%)] Generator Loss:-0.1858302354812622 Student Loss:9.655081987380981
+Train Epoch: 203 [60/150 (40%)] Generator Loss:-0.18437659740447998 Student Loss:9.252880215644836
+Train Epoch: 203 [90/150 (60%)] Generator Loss:-0.18555036187171936 Student Loss:9.715357542037964
+Train Epoch: 203 [120/150 (80%)] Generator Loss:-0.1864282786846161 Student Loss:9.76724648475647
+Accuracies=> Soft Vote:36.0800%, Hard Vote:35.1700%, Es Median/Min/Max:34.8700%/34.2700%/35.4700%
+
+tDG_2_XClassic_hl_r40 epoch 204
+Train Epoch: 204 [0/150 (0%)] Generator Loss:-0.18530912697315216 Student Loss:9.74531900882721
+Train Epoch: 204 [30/150 (20%)] Generator Loss:-0.18605728447437286 Student Loss:9.42081105709076
+Train Epoch: 204 [60/150 (40%)] Generator Loss:-0.1852644830942154 Student Loss:9.520042300224304
+Train Epoch: 204 [90/150 (60%)] Generator Loss:-0.18552166223526 Student Loss:9.816700100898743
+Train Epoch: 204 [120/150 (80%)] Generator Loss:-0.1860990673303604 Student Loss:9.368906855583191
+Accuracies=> Soft Vote:36.0900%, Hard Vote:35.1100%, Es Median/Min/Max:34.8900%/34.0200%/35.7600%
+
+tDG_2_XClassic_hl_r40 epoch 205
+Train Epoch: 205 [0/150 (0%)] Generator Loss:-0.18562015891075134 Student Loss:9.395006656646729
+Train Epoch: 205 [30/150 (20%)] Generator Loss:-0.1858348399400711 Student Loss:9.385183811187744
+Train Epoch: 205 [60/150 (40%)] Generator Loss:-0.1856614500284195 Student Loss:9.446391820907593
+Train Epoch: 205 [90/150 (60%)] Generator Loss:-0.18594029545783997 Student Loss:9.661914885044098
+Train Epoch: 205 [120/150 (80%)] Generator Loss:-0.18504291772842407 Student Loss:9.422558903694153
+Accuracies=> Soft Vote:36.9500%, Hard Vote:35.5600%, Es Median/Min/Max:35.6800%/34.4700%/36.8900%
+
+tDG_2_XClassic_hl_r40 epoch 206
+Train Epoch: 206 [0/150 (0%)] Generator Loss:-0.18646396696567535 Student Loss:9.59317946434021
+Train Epoch: 206 [30/150 (20%)] Generator Loss:-0.18537785112857819 Student Loss:9.570088922977448
+Train Epoch: 206 [60/150 (40%)] Generator Loss:-0.18561428785324097 Student Loss:9.679165482521057
+Train Epoch: 206 [90/150 (60%)] Generator Loss:-0.18501468002796173 Student Loss:9.449812531471252
+Train Epoch: 206 [120/150 (80%)] Generator Loss:-0.1857215017080307 Student Loss:9.44682252407074
+Accuracies=> Soft Vote:37.5000%, Hard Vote:36.0100%, Es Median/Min/Max:35.8800%/35.6800%/36.0800%
+
+tDG_2_XClassic_hl_r40 epoch 207
+Train Epoch: 207 [0/150 (0%)] Generator Loss:-0.1862952709197998 Student Loss:9.42283046245575
+Train Epoch: 207 [30/150 (20%)] Generator Loss:-0.186521977186203 Student Loss:9.331287145614624
+Train Epoch: 207 [60/150 (40%)] Generator Loss:-0.18575060367584229 Student Loss:9.310916543006897
+Train Epoch: 207 [90/150 (60%)] Generator Loss:-0.18633650243282318 Student Loss:9.973466634750366
+Train Epoch: 207 [120/150 (80%)] Generator Loss:-0.18584828078746796 Student Loss:9.96798050403595
+Accuracies=> Soft Vote:38.2100%, Hard Vote:36.5000%, Es Median/Min/Max:36.5850%/36.2000%/36.9700%
+
+tDG_2_XClassic_hl_r40 epoch 208
+Train Epoch: 208 [0/150 (0%)] Generator Loss:-0.18560445308685303 Student Loss:9.453462481498718
+Train Epoch: 208 [30/150 (20%)] Generator Loss:-0.18555963039398193 Student Loss:9.008570671081543
+Train Epoch: 208 [60/150 (40%)] Generator Loss:-0.18577361106872559 Student Loss:9.667146444320679
+Train Epoch: 208 [90/150 (60%)] Generator Loss:-0.18547597527503967 Student Loss:9.369555950164795
+Train Epoch: 208 [120/150 (80%)] Generator Loss:-0.18494290113449097 Student Loss:9.632982969284058
+Accuracies=> Soft Vote:37.5500%, Hard Vote:35.9100%, Es Median/Min/Max:36.1600%/36.0500%/36.2700%
+
+tDG_2_XClassic_hl_r40 epoch 209
+Train Epoch: 209 [0/150 (0%)] Generator Loss:-0.18672601878643036 Student Loss:9.338593482971191
+Train Epoch: 209 [30/150 (20%)] Generator Loss:-0.1866218000650406 Student Loss:8.587607562541962
+Train Epoch: 209 [60/150 (40%)] Generator Loss:-0.18675024807453156 Student Loss:8.388220429420471
+Train Epoch: 209 [90/150 (60%)] Generator Loss:-0.18637767434120178 Student Loss:8.314007580280304
+Train Epoch: 209 [120/150 (80%)] Generator Loss:-0.18578986823558807 Student Loss:8.467173874378204
+Accuracies=> Soft Vote:39.4300%, Hard Vote:38.0500%, Es Median/Min/Max:38.1800%/37.2800%/39.0800%
+
+tDG_2_XClassic_hl_r40 epoch 210
+Train Epoch: 210 [0/150 (0%)] Generator Loss:-0.18583403527736664 Student Loss:8.201459646224976
+Train Epoch: 210 [30/150 (20%)] Generator Loss:-0.18618141114711761 Student Loss:7.918653309345245
+Train Epoch: 210 [60/150 (40%)] Generator Loss:-0.18671302497386932 Student Loss:8.413425624370575
+Train Epoch: 210 [90/150 (60%)] Generator Loss:-0.18704798817634583 Student Loss:7.91230970621109
+Train Epoch: 210 [120/150 (80%)] Generator Loss:-0.18545323610305786 Student Loss:8.397168219089508
+Accuracies=> Soft Vote:40.5900%, Hard Vote:39.1200%, Es Median/Min/Max:39.3300%/38.9800%/39.6800%
+
+tDG_2_XClassic_hl_r40 epoch 211
+Train Epoch: 211 [0/150 (0%)] Generator Loss:-0.18521960079669952 Student Loss:8.29323160648346
+Train Epoch: 211 [30/150 (20%)] Generator Loss:-0.18589046597480774 Student Loss:8.378190100193024
+Train Epoch: 211 [60/150 (40%)] Generator Loss:-0.18579421937465668 Student Loss:8.356521964073181
+Train Epoch: 211 [90/150 (60%)] Generator Loss:-0.18575456738471985 Student Loss:7.9740269780159
+Train Epoch: 211 [120/150 (80%)] Generator Loss:-0.18479835987091064 Student Loss:8.332852125167847
+Accuracies=> Soft Vote:39.9200%, Hard Vote:38.7700%, Es Median/Min/Max:38.8150%/37.6600%/39.9700%
+
+tDG_2_XClassic_hl_r40 epoch 212
+Train Epoch: 212 [0/150 (0%)] Generator Loss:-0.18454696238040924 Student Loss:8.203346371650696
+Train Epoch: 212 [30/150 (20%)] Generator Loss:-0.18529535830020905 Student Loss:7.916969478130341
+Train Epoch: 212 [60/150 (40%)] Generator Loss:-0.18596525490283966 Student Loss:8.41240918636322
+Train Epoch: 212 [90/150 (60%)] Generator Loss:-0.18487820029258728 Student Loss:8.157953381538391
+Train Epoch: 212 [120/150 (80%)] Generator Loss:-0.18548329174518585 Student Loss:7.8959344029426575
+Accuracies=> Soft Vote:40.2100%, Hard Vote:38.8200%, Es Median/Min/Max:39.0150%/38.1000%/39.9300%
+
+tDG_2_XClassic_hl_r40 epoch 213
+Train Epoch: 213 [0/150 (0%)] Generator Loss:-0.18646442890167236 Student Loss:7.7553830742836
+Train Epoch: 213 [30/150 (20%)] Generator Loss:-0.18599866330623627 Student Loss:7.9477744698524475
+Train Epoch: 213 [60/150 (40%)] Generator Loss:-0.18540319800376892 Student Loss:7.8213024735450745
+Train Epoch: 213 [90/150 (60%)] Generator Loss:-0.1856575310230255 Student Loss:8.152894020080566
+Train Epoch: 213 [120/150 (80%)] Generator Loss:-0.18614709377288818 Student Loss:8.092766284942627
+Accuracies=> Soft Vote:40.3800%, Hard Vote:39.2100%, Es Median/Min/Max:39.2350%/38.1900%/40.2800%
+
+tDG_2_XClassic_hl_r40 epoch 214
+Train Epoch: 214 [0/150 (0%)] Generator Loss:-0.18525740504264832 Student Loss:8.52312445640564
+Train Epoch: 214 [30/150 (20%)] Generator Loss:-0.1850665658712387 Student Loss:8.120737075805664
+Train Epoch: 214 [60/150 (40%)] Generator Loss:-0.18574754893779755 Student Loss:7.842741310596466
+Train Epoch: 214 [90/150 (60%)] Generator Loss:-0.18557077646255493 Student Loss:8.24743002653122
+Train Epoch: 214 [120/150 (80%)] Generator Loss:-0.18550775945186615 Student Loss:8.107442915439606
+Accuracies=> Soft Vote:40.3000%, Hard Vote:39.3100%, Es Median/Min/Max:39.3850%/38.3000%/40.4700%
+
+tDG_2_XClassic_hl_r40 epoch 215
+Train Epoch: 215 [0/150 (0%)] Generator Loss:-0.18490907549858093 Student Loss:7.895156145095825
+Train Epoch: 215 [30/150 (20%)] Generator Loss:-0.18606562912464142 Student Loss:7.779085576534271
+Train Epoch: 215 [60/150 (40%)] Generator Loss:-0.1864713430404663 Student Loss:8.172732591629028
+Train Epoch: 215 [90/150 (60%)] Generator Loss:-0.18630990386009216 Student Loss:8.163622677326202
+Train Epoch: 215 [120/150 (80%)] Generator Loss:-0.1858559399843216 Student Loss:7.640768885612488
+Accuracies=> Soft Vote:41.0300%, Hard Vote:39.6900%, Es Median/Min/Max:39.8000%/39.0900%/40.5100%
+
+tDG_2_XClassic_hl_r40 epoch 216
+Train Epoch: 216 [0/150 (0%)] Generator Loss:-0.18640615046024323 Student Loss:7.784428358078003
+Train Epoch: 216 [30/150 (20%)] Generator Loss:-0.18500177562236786 Student Loss:7.627234995365143
+Train Epoch: 216 [60/150 (40%)] Generator Loss:-0.18627749383449554 Student Loss:7.820918142795563
+Train Epoch: 216 [90/150 (60%)] Generator Loss:-0.18558824062347412 Student Loss:7.565314054489136
+Train Epoch: 216 [120/150 (80%)] Generator Loss:-0.18573616445064545 Student Loss:8.071737170219421
+Accuracies=> Soft Vote:41.0800%, Hard Vote:39.5700%, Es Median/Min/Max:39.9900%/39.6800%/40.3000%
+
+tDG_2_XClassic_hl_r40 epoch 217
+Train Epoch: 217 [0/150 (0%)] Generator Loss:-0.18645456433296204 Student Loss:7.932680189609528
+Train Epoch: 217 [30/150 (20%)] Generator Loss:-0.1854543685913086 Student Loss:8.052013278007507
+Train Epoch: 217 [60/150 (40%)] Generator Loss:-0.18447789549827576 Student Loss:7.757166564464569
+Train Epoch: 217 [90/150 (60%)] Generator Loss:-0.1856836974620819 Student Loss:8.166910171508789
+Train Epoch: 217 [120/150 (80%)] Generator Loss:-0.18599629402160645 Student Loss:8.046600818634033
+Accuracies=> Soft Vote:41.3400%, Hard Vote:39.7600%, Es Median/Min/Max:39.9800%/39.0600%/40.9000%
+
+tDG_2_XClassic_hl_r40 epoch 218
+Train Epoch: 218 [0/150 (0%)] Generator Loss:-0.1849183738231659 Student Loss:7.96188747882843
+Train Epoch: 218 [30/150 (20%)] Generator Loss:-0.1862790286540985 Student Loss:7.737988770008087
+Train Epoch: 218 [60/150 (40%)] Generator Loss:-0.18580719828605652 Student Loss:7.847993969917297
+Train Epoch: 218 [90/150 (60%)] Generator Loss:-0.18525390326976776 Student Loss:7.934257924556732
+Train Epoch: 218 [120/150 (80%)] Generator Loss:-0.18524056673049927 Student Loss:7.4939499497413635
+Accuracies=> Soft Vote:40.8300%, Hard Vote:39.5800%, Es Median/Min/Max:39.4500%/38.4700%/40.4300%
+
+tDG_2_XClassic_hl_r40 epoch 219
+Train Epoch: 219 [0/150 (0%)] Generator Loss:-0.18585750460624695 Student Loss:7.8097763657569885
+Train Epoch: 219 [30/150 (20%)] Generator Loss:-0.18639619648456573 Student Loss:7.704382061958313
+Train Epoch: 219 [60/150 (40%)] Generator Loss:-0.18630662560462952 Student Loss:7.506991326808929
+Train Epoch: 219 [90/150 (60%)] Generator Loss:-0.1856507509946823 Student Loss:7.672757208347321
+Train Epoch: 219 [120/150 (80%)] Generator Loss:-0.18540669977664948 Student Loss:7.728597044944763
+Accuracies=> Soft Vote:41.8700%, Hard Vote:40.2100%, Es Median/Min/Max:40.2150%/39.5600%/40.8700%
+
+tDG_2_XClassic_hl_r40 epoch 220
+Train Epoch: 220 [0/150 (0%)] Generator Loss:-0.1851680874824524 Student Loss:7.769100666046143
+Train Epoch: 220 [30/150 (20%)] Generator Loss:-0.18589860200881958 Student Loss:7.6727688908576965
+Train Epoch: 220 [60/150 (40%)] Generator Loss:-0.18543338775634766 Student Loss:7.941575765609741
+Train Epoch: 220 [90/150 (60%)] Generator Loss:-0.18569430708885193 Student Loss:8.034093022346497
+Train Epoch: 220 [120/150 (80%)] Generator Loss:-0.18565846979618073 Student Loss:7.920686304569244
+Accuracies=> Soft Vote:41.9800%, Hard Vote:40.3000%, Es Median/Min/Max:40.5400%/39.9200%/41.1600%
+
+tDG_2_XClassic_hl_r40 epoch 221
+Train Epoch: 221 [0/150 (0%)] Generator Loss:-0.1847294718027115 Student Loss:7.8906349539756775
+Train Epoch: 221 [30/150 (20%)] Generator Loss:-0.18489855527877808 Student Loss:7.9177088141441345
+Train Epoch: 221 [60/150 (40%)] Generator Loss:-0.1858346164226532 Student Loss:7.693939030170441
+Train Epoch: 221 [90/150 (60%)] Generator Loss:-0.18589353561401367 Student Loss:7.68474954366684
+Train Epoch: 221 [120/150 (80%)] Generator Loss:-0.1860225945711136 Student Loss:8.013011932373047
+Accuracies=> Soft Vote:41.2500%, Hard Vote:39.3000%, Es Median/Min/Max:39.8000%/39.1700%/40.4300%
+
+tDG_2_XClassic_hl_r40 epoch 222
+Train Epoch: 222 [0/150 (0%)] Generator Loss:-0.18583929538726807 Student Loss:8.362729132175446
+Train Epoch: 222 [30/150 (20%)] Generator Loss:-0.18537479639053345 Student Loss:8.0352463722229
+Train Epoch: 222 [60/150 (40%)] Generator Loss:-0.18623633682727814 Student Loss:8.1105797290802
+Train Epoch: 222 [90/150 (60%)] Generator Loss:-0.18642662465572357 Student Loss:7.796822965145111
+Train Epoch: 222 [120/150 (80%)] Generator Loss:-0.18548795580863953 Student Loss:7.761800646781921
+Accuracies=> Soft Vote:41.6000%, Hard Vote:39.9000%, Es Median/Min/Max:39.9300%/39.5300%/40.3300%
+
+tDG_2_XClassic_hl_r40 epoch 223
+Train Epoch: 223 [0/150 (0%)] Generator Loss:-0.18557795882225037 Student Loss:7.629014372825623
+Train Epoch: 223 [30/150 (20%)] Generator Loss:-0.18571412563323975 Student Loss:7.8529937863349915
+Train Epoch: 223 [60/150 (40%)] Generator Loss:-0.18567106127738953 Student Loss:7.732786238193512
+Train Epoch: 223 [90/150 (60%)] Generator Loss:-0.18686288595199585 Student Loss:8.119763910770416
+Train Epoch: 223 [120/150 (80%)] Generator Loss:-0.18598572909832 Student Loss:7.930810868740082
+Accuracies=> Soft Vote:41.4300%, Hard Vote:39.8300%, Es Median/Min/Max:39.9700%/39.8800%/40.0600%
+
+tDG_2_XClassic_hl_r40 epoch 224
+Train Epoch: 224 [0/150 (0%)] Generator Loss:-0.18588344752788544 Student Loss:8.384048163890839
+Train Epoch: 224 [30/150 (20%)] Generator Loss:-0.18539442121982574 Student Loss:7.904841125011444
+Train Epoch: 224 [60/150 (40%)] Generator Loss:-0.18592490255832672 Student Loss:7.7630415558815
+Train Epoch: 224 [90/150 (60%)] Generator Loss:-0.1860041618347168 Student Loss:8.009051859378815
+Train Epoch: 224 [120/150 (80%)] Generator Loss:-0.18575774133205414 Student Loss:8.113010704517365
+Accuracies=> Soft Vote:42.4300%, Hard Vote:40.8100%, Es Median/Min/Max:40.9100%/40.1700%/41.6500%
+
+tDG_2_XClassic_hl_r40 epoch 225
+Train Epoch: 225 [0/150 (0%)] Generator Loss:-0.18602561950683594 Student Loss:8.165928959846497
+Train Epoch: 225 [30/150 (20%)] Generator Loss:-0.18607798218727112 Student Loss:7.993814408779144
+Train Epoch: 225 [60/150 (40%)] Generator Loss:-0.18507736921310425 Student Loss:8.396916687488556
+Train Epoch: 225 [90/150 (60%)] Generator Loss:-0.1855875700712204 Student Loss:8.107070326805115
+Train Epoch: 225 [120/150 (80%)] Generator Loss:-0.18628095090389252 Student Loss:8.254906237125397
+Accuracies=> Soft Vote:41.7700%, Hard Vote:39.6400%, Es Median/Min/Max:40.1800%/39.6800%/40.6800%
+
+tDG_2_XClassic_hl_r40 epoch 226
+Train Epoch: 226 [0/150 (0%)] Generator Loss:-0.18605349957942963 Student Loss:8.306264698505402
+Train Epoch: 226 [30/150 (20%)] Generator Loss:-0.18528510630130768 Student Loss:7.99752414226532
+Train Epoch: 226 [60/150 (40%)] Generator Loss:-0.18462401628494263 Student Loss:8.26639074087143
+Train Epoch: 226 [90/150 (60%)] Generator Loss:-0.18666377663612366 Student Loss:8.17733371257782
+Train Epoch: 226 [120/150 (80%)] Generator Loss:-0.1858367621898651 Student Loss:8.172199666500092
+Accuracies=> Soft Vote:42.5800%, Hard Vote:41.1200%, Es Median/Min/Max:41.0950%/40.0900%/42.1000%
+
+tDG_2_XClassic_hl_r40 epoch 227
+Train Epoch: 227 [0/150 (0%)] Generator Loss:-0.1858920156955719 Student Loss:8.082859933376312
+Train Epoch: 227 [30/150 (20%)] Generator Loss:-0.18599583208560944 Student Loss:8.126681625843048
+Train Epoch: 227 [60/150 (40%)] Generator Loss:-0.1850898563861847 Student Loss:8.553431928157806
+Train Epoch: 227 [90/150 (60%)] Generator Loss:-0.18569861352443695 Student Loss:7.623838782310486
+Train Epoch: 227 [120/150 (80%)] Generator Loss:-0.1854570209980011 Student Loss:8.010693669319153
+Accuracies=> Soft Vote:42.4700%, Hard Vote:40.6600%, Es Median/Min/Max:40.9950%/40.2600%/41.7300%
+
+tDG_2_XClassic_hl_r40 epoch 228
+Train Epoch: 228 [0/150 (0%)] Generator Loss:-0.1848287731409073 Student Loss:8.287000238895416
+Train Epoch: 228 [30/150 (20%)] Generator Loss:-0.18604129552841187 Student Loss:7.95802903175354
+Train Epoch: 228 [60/150 (40%)] Generator Loss:-0.1857704073190689 Student Loss:8.163605391979218
+Train Epoch: 228 [90/150 (60%)] Generator Loss:-0.18578429520130157 Student Loss:8.580537617206573
+Train Epoch: 228 [120/150 (80%)] Generator Loss:-0.18636544048786163 Student Loss:7.672800540924072
+Accuracies=> Soft Vote:42.1500%, Hard Vote:40.5600%, Es Median/Min/Max:40.5100%/40.2500%/40.7700%
+
+tDG_2_XClassic_hl_r40 epoch 229
+Train Epoch: 229 [0/150 (0%)] Generator Loss:-0.1854720115661621 Student Loss:8.057327687740326
+Train Epoch: 229 [30/150 (20%)] Generator Loss:-0.18592819571495056 Student Loss:8.169501900672913
+Train Epoch: 229 [60/150 (40%)] Generator Loss:-0.18558044731616974 Student Loss:8.164544939994812
+Train Epoch: 229 [90/150 (60%)] Generator Loss:-0.18481820821762085 Student Loss:8.159421980381012
+Train Epoch: 229 [120/150 (80%)] Generator Loss:-0.18636859953403473 Student Loss:8.360054969787598
+Accuracies=> Soft Vote:43.0100%, Hard Vote:41.6900%, Es Median/Min/Max:41.5350%/41.1600%/41.9100%
+
+tDG_2_XClassic_hl_r40 epoch 230
+Train Epoch: 230 [0/150 (0%)] Generator Loss:-0.1856328248977661 Student Loss:7.7838104367256165
+Train Epoch: 230 [30/150 (20%)] Generator Loss:-0.18605534732341766 Student Loss:7.49677711725235
+Train Epoch: 230 [60/150 (40%)] Generator Loss:-0.18659962713718414 Student Loss:7.77925032377243
+Train Epoch: 230 [90/150 (60%)] Generator Loss:-0.18536144495010376 Student Loss:7.82230019569397
+Train Epoch: 230 [120/150 (80%)] Generator Loss:-0.18581989407539368 Student Loss:7.423318266868591
+Accuracies=> Soft Vote:42.0200%, Hard Vote:40.9500%, Es Median/Min/Max:40.6250%/40.4200%/40.8300%
+
+tDG_2_XClassic_hl_r40 epoch 231
+Train Epoch: 231 [0/150 (0%)] Generator Loss:-0.18610543012619019 Student Loss:7.84915828704834
+Train Epoch: 231 [30/150 (20%)] Generator Loss:-0.18600089848041534 Student Loss:8.09956693649292
+Train Epoch: 231 [60/150 (40%)] Generator Loss:-0.18653526902198792 Student Loss:8.26078087091446
+Train Epoch: 231 [90/150 (60%)] Generator Loss:-0.185149148106575 Student Loss:8.024469435214996
+Train Epoch: 231 [120/150 (80%)] Generator Loss:-0.18680591881275177 Student Loss:8.247503101825714
+Accuracies=> Soft Vote:42.1200%, Hard Vote:40.7100%, Es Median/Min/Max:40.6700%/40.0400%/41.3000%
+
+tDG_2_XClassic_hl_r40 epoch 232
+Train Epoch: 232 [0/150 (0%)] Generator Loss:-0.18650852143764496 Student Loss:7.977626144886017
+Train Epoch: 232 [30/150 (20%)] Generator Loss:-0.18541628122329712 Student Loss:8.808744490146637
+Train Epoch: 232 [60/150 (40%)] Generator Loss:-0.1860256940126419 Student Loss:7.6920769810676575
+Train Epoch: 232 [90/150 (60%)] Generator Loss:-0.18692871928215027 Student Loss:7.85149884223938
+Train Epoch: 232 [120/150 (80%)] Generator Loss:-0.1863454282283783 Student Loss:8.352008759975433
+Accuracies=> Soft Vote:42.6600%, Hard Vote:41.1000%, Es Median/Min/Max:41.1250%/40.1800%/42.0700%
+
+tDG_2_XClassic_hl_r40 epoch 233
+Train Epoch: 233 [0/150 (0%)] Generator Loss:-0.1863289624452591 Student Loss:7.962919175624847
+Train Epoch: 233 [30/150 (20%)] Generator Loss:-0.18567004799842834 Student Loss:8.021749556064606
+Train Epoch: 233 [60/150 (40%)] Generator Loss:-0.1861526370048523 Student Loss:7.7410160303115845
+Train Epoch: 233 [90/150 (60%)] Generator Loss:-0.1855800598859787 Student Loss:7.691985547542572
+Train Epoch: 233 [120/150 (80%)] Generator Loss:-0.18651022017002106 Student Loss:8.232378542423248
+Accuracies=> Soft Vote:42.2000%, Hard Vote:40.1300%, Es Median/Min/Max:40.7100%/40.4000%/41.0200%
+
+tDG_2_XClassic_hl_r40 epoch 234
+Train Epoch: 234 [0/150 (0%)] Generator Loss:-0.1862429976463318 Student Loss:7.977999031543732
+Train Epoch: 234 [30/150 (20%)] Generator Loss:-0.18550579249858856 Student Loss:8.094210386276245
+Train Epoch: 234 [60/150 (40%)] Generator Loss:-0.1861250251531601 Student Loss:7.976532399654388
+Train Epoch: 234 [90/150 (60%)] Generator Loss:-0.18552260100841522 Student Loss:7.721616506576538
+Train Epoch: 234 [120/150 (80%)] Generator Loss:-0.18573135137557983 Student Loss:8.159091770648956
+Accuracies=> Soft Vote:42.1900%, Hard Vote:40.9300%, Es Median/Min/Max:40.8500%/40.4000%/41.3000%
+
+tDG_2_XClassic_hl_r40 epoch 235
+Train Epoch: 235 [0/150 (0%)] Generator Loss:-0.18579928576946259 Student Loss:8.48814082145691
+Train Epoch: 235 [30/150 (20%)] Generator Loss:-0.1851566880941391 Student Loss:8.268032550811768
+Train Epoch: 235 [60/150 (40%)] Generator Loss:-0.18566523492336273 Student Loss:8.30750823020935
+Train Epoch: 235 [90/150 (60%)] Generator Loss:-0.18569666147232056 Student Loss:8.02426940202713
+Train Epoch: 235 [120/150 (80%)] Generator Loss:-0.18573389947414398 Student Loss:8.166261970996857
+Accuracies=> Soft Vote:42.4300%, Hard Vote:41.0500%, Es Median/Min/Max:40.8650%/40.5800%/41.1500%
+
+tDG_2_XClassic_hl_r40 epoch 236
+Train Epoch: 236 [0/150 (0%)] Generator Loss:-0.18553029000759125 Student Loss:8.636784136295319
+Train Epoch: 236 [30/150 (20%)] Generator Loss:-0.1856616884469986 Student Loss:8.398194909095764
+Train Epoch: 236 [60/150 (40%)] Generator Loss:-0.18636994063854218 Student Loss:8.231231153011322
+Train Epoch: 236 [90/150 (60%)] Generator Loss:-0.18614432215690613 Student Loss:7.97454035282135
+Train Epoch: 236 [120/150 (80%)] Generator Loss:-0.18587131798267365 Student Loss:7.826822757720947
+Accuracies=> Soft Vote:41.8500%, Hard Vote:40.3900%, Es Median/Min/Max:40.6000%/39.8000%/41.4000%
+
+tDG_2_XClassic_hl_r40 epoch 237
+Train Epoch: 237 [0/150 (0%)] Generator Loss:-0.18597236275672913 Student Loss:8.329314768314362
+Train Epoch: 237 [30/150 (20%)] Generator Loss:-0.1861388236284256 Student Loss:8.089612662792206
+Train Epoch: 237 [60/150 (40%)] Generator Loss:-0.1860472857952118 Student Loss:8.079157054424286
+Train Epoch: 237 [90/150 (60%)] Generator Loss:-0.1850997805595398 Student Loss:8.309694230556488
+Train Epoch: 237 [120/150 (80%)] Generator Loss:-0.18555568158626556 Student Loss:8.136850774288177
+Accuracies=> Soft Vote:42.6400%, Hard Vote:41.2300%, Es Median/Min/Max:41.3500%/41.1600%/41.5400%
+
+tDG_2_XClassic_hl_r40 epoch 238
+Train Epoch: 238 [0/150 (0%)] Generator Loss:-0.1863877922296524 Student Loss:8.086154043674469
+Train Epoch: 238 [30/150 (20%)] Generator Loss:-0.18624112010002136 Student Loss:8.68641847372055
+Train Epoch: 238 [60/150 (40%)] Generator Loss:-0.18595007061958313 Student Loss:8.238647282123566
+Train Epoch: 238 [90/150 (60%)] Generator Loss:-0.18641652166843414 Student Loss:8.005742847919464
+Train Epoch: 238 [120/150 (80%)] Generator Loss:-0.186144158244133 Student Loss:8.06447434425354
+Accuracies=> Soft Vote:42.3100%, Hard Vote:40.9600%, Es Median/Min/Max:40.8150%/40.2800%/41.3500%
+
+tDG_2_XClassic_hl_r40 epoch 239
+Train Epoch: 239 [0/150 (0%)] Generator Loss:-0.18612496554851532 Student Loss:8.130656599998474
+Train Epoch: 239 [30/150 (20%)] Generator Loss:-0.18593324720859528 Student Loss:8.30875676870346
+Train Epoch: 239 [60/150 (40%)] Generator Loss:-0.18580034375190735 Student Loss:7.713978171348572
+Train Epoch: 239 [90/150 (60%)] Generator Loss:-0.18553856015205383 Student Loss:8.135527849197388
+Train Epoch: 239 [120/150 (80%)] Generator Loss:-0.18548400700092316 Student Loss:8.154762268066406
+Accuracies=> Soft Vote:43.0500%, Hard Vote:41.3300%, Es Median/Min/Max:41.3000%/40.7600%/41.8400%
+
+tDG_2_XClassic_hl_r40 epoch 240
+Train Epoch: 240 [0/150 (0%)] Generator Loss:-0.18514509499073029 Student Loss:8.317397654056549
+Train Epoch: 240 [30/150 (20%)] Generator Loss:-0.18609507381916046 Student Loss:8.133754432201385
+Train Epoch: 240 [60/150 (40%)] Generator Loss:-0.18606866896152496 Student Loss:7.883875250816345
+Train Epoch: 240 [90/150 (60%)] Generator Loss:-0.18579213321208954 Student Loss:8.345909714698792
+Train Epoch: 240 [120/150 (80%)] Generator Loss:-0.18623550236225128 Student Loss:8.436963021755219
+Accuracies=> Soft Vote:41.7900%, Hard Vote:40.5800%, Es Median/Min/Max:40.6400%/40.1000%/41.1800%
+
+tDG_2_XClassic_hl_r40 epoch 241
+Train Epoch: 241 [0/150 (0%)] Generator Loss:-0.1859888881444931 Student Loss:8.22466653585434
+Train Epoch: 241 [30/150 (20%)] Generator Loss:-0.185920849442482 Student Loss:8.321409523487091
+Train Epoch: 241 [60/150 (40%)] Generator Loss:-0.1863096058368683 Student Loss:8.295006155967712
+Train Epoch: 241 [90/150 (60%)] Generator Loss:-0.1856476366519928 Student Loss:8.15718299150467
+Train Epoch: 241 [120/150 (80%)] Generator Loss:-0.18589763343334198 Student Loss:8.17097020149231
+Accuracies=> Soft Vote:42.1900%, Hard Vote:40.6100%, Es Median/Min/Max:40.8900%/40.7700%/41.0100%
+
+tDG_2_XClassic_hl_r40 epoch 242
+Train Epoch: 242 [0/150 (0%)] Generator Loss:-0.18582817912101746 Student Loss:8.500559628009796
+Train Epoch: 242 [30/150 (20%)] Generator Loss:-0.18629857897758484 Student Loss:8.271788835525513
+Train Epoch: 242 [60/150 (40%)] Generator Loss:-0.18498365581035614 Student Loss:8.531916439533234
+Train Epoch: 242 [90/150 (60%)] Generator Loss:-0.18646548688411713 Student Loss:8.222641170024872
+Train Epoch: 242 [120/150 (80%)] Generator Loss:-0.18579931557178497 Student Loss:8.187631487846375
+Accuracies=> Soft Vote:41.2300%, Hard Vote:40.0400%, Es Median/Min/Max:40.1250%/39.3200%/40.9300%
+
+tDG_2_XClassic_hl_r40 epoch 243
+Train Epoch: 243 [0/150 (0%)] Generator Loss:-0.18689455091953278 Student Loss:8.229975938796997
+Train Epoch: 243 [30/150 (20%)] Generator Loss:-0.1861802488565445 Student Loss:8.043007671833038
+Train Epoch: 243 [60/150 (40%)] Generator Loss:-0.1862841099500656 Student Loss:7.987188816070557
+Train Epoch: 243 [90/150 (60%)] Generator Loss:-0.18657508492469788 Student Loss:8.211333572864532
+Train Epoch: 243 [120/150 (80%)] Generator Loss:-0.1855432093143463 Student Loss:8.076484560966492
+Accuracies=> Soft Vote:42.9300%, Hard Vote:41.5300%, Es Median/Min/Max:41.4350%/40.8300%/42.0400%
+
+tDG_2_XClassic_hl_r40 epoch 244
+Train Epoch: 244 [0/150 (0%)] Generator Loss:-0.1859247088432312 Student Loss:8.368131697177887
+Train Epoch: 244 [30/150 (20%)] Generator Loss:-0.18535380065441132 Student Loss:8.142518997192383
+Train Epoch: 244 [60/150 (40%)] Generator Loss:-0.18591046333312988 Student Loss:8.111268043518066
+Train Epoch: 244 [90/150 (60%)] Generator Loss:-0.1853460967540741 Student Loss:8.053935885429382
+Train Epoch: 244 [120/150 (80%)] Generator Loss:-0.1854993849992752 Student Loss:8.365847110748291
+Accuracies=> Soft Vote:42.3800%, Hard Vote:40.5500%, Es Median/Min/Max:40.9950%/40.1600%/41.8300%
+
+tDG_2_XClassic_hl_r40 epoch 245
+Train Epoch: 245 [0/150 (0%)] Generator Loss:-0.18602029979228973 Student Loss:7.903198659420013
+Train Epoch: 245 [30/150 (20%)] Generator Loss:-0.18596425652503967 Student Loss:7.996965706348419
+Train Epoch: 245 [60/150 (40%)] Generator Loss:-0.18601606786251068 Student Loss:8.020323395729065
+Train Epoch: 245 [90/150 (60%)] Generator Loss:-0.1838255226612091 Student Loss:8.413947701454163
+Train Epoch: 245 [120/150 (80%)] Generator Loss:-0.1868971735239029 Student Loss:8.351777732372284
+Accuracies=> Soft Vote:43.0700%, Hard Vote:41.8900%, Es Median/Min/Max:41.7350%/41.6400%/41.8300%
+
+tDG_2_XClassic_hl_r40 epoch 246
+Train Epoch: 246 [0/150 (0%)] Generator Loss:-0.18621546030044556 Student Loss:8.518903374671936
+Train Epoch: 246 [30/150 (20%)] Generator Loss:-0.1864156723022461 Student Loss:8.240402042865753
+Train Epoch: 246 [60/150 (40%)] Generator Loss:-0.18518994748592377 Student Loss:8.042196691036224
+Train Epoch: 246 [90/150 (60%)] Generator Loss:-0.18423177301883698 Student Loss:8.421460330486298
+Train Epoch: 246 [120/150 (80%)] Generator Loss:-0.18641281127929688 Student Loss:8.376442074775696
+Accuracies=> Soft Vote:43.0600%, Hard Vote:41.7400%, Es Median/Min/Max:41.4950%/41.1400%/41.8500%
+
+tDG_2_XClassic_hl_r40 epoch 247
+Train Epoch: 247 [0/150 (0%)] Generator Loss:-0.18570753931999207 Student Loss:8.278277277946472
+Train Epoch: 247 [30/150 (20%)] Generator Loss:-0.18639791011810303 Student Loss:8.290665984153748
+Train Epoch: 247 [60/150 (40%)] Generator Loss:-0.18520621955394745 Student Loss:8.497988402843475
+Train Epoch: 247 [90/150 (60%)] Generator Loss:-0.18600305914878845 Student Loss:8.304054021835327
+Train Epoch: 247 [120/150 (80%)] Generator Loss:-0.1856015920639038 Student Loss:8.348588168621063
+Accuracies=> Soft Vote:42.8300%, Hard Vote:41.6500%, Es Median/Min/Max:41.1850%/40.5200%/41.8500%
+
+tDG_2_XClassic_hl_r40 epoch 248
+Train Epoch: 248 [0/150 (0%)] Generator Loss:-0.18543200194835663 Student Loss:7.980023920536041
+Train Epoch: 248 [30/150 (20%)] Generator Loss:-0.1865774393081665 Student Loss:8.270650565624237
+Train Epoch: 248 [60/150 (40%)] Generator Loss:-0.18613386154174805 Student Loss:8.09769093990326
+Train Epoch: 248 [90/150 (60%)] Generator Loss:-0.18554960191249847 Student Loss:7.799409508705139
+Train Epoch: 248 [120/150 (80%)] Generator Loss:-0.185964435338974 Student Loss:8.097990274429321
+Accuracies=> Soft Vote:42.4400%, Hard Vote:41.5500%, Es Median/Min/Max:41.1350%/40.4900%/41.7800%
+
+tDG_2_XClassic_hl_r40 epoch 249
+Train Epoch: 249 [0/150 (0%)] Generator Loss:-0.18606479465961456 Student Loss:8.327551305294037
+Train Epoch: 249 [30/150 (20%)] Generator Loss:-0.18636496365070343 Student Loss:7.758616089820862
+Train Epoch: 249 [60/150 (40%)] Generator Loss:-0.18650370836257935 Student Loss:8.085748672485352
+Train Epoch: 249 [90/150 (60%)] Generator Loss:-0.18610987067222595 Student Loss:8.597448527812958
+Train Epoch: 249 [120/150 (80%)] Generator Loss:-0.18506641685962677 Student Loss:8.115056991577148
+Accuracies=> Soft Vote:43.1400%, Hard Vote:41.4800%, Es Median/Min/Max:41.3050%/41.0300%/41.5800%
+
+tDG_2_XClassic_hl_r40 epoch 250
+Train Epoch: 250 [0/150 (0%)] Generator Loss:-0.1864122897386551 Student Loss:8.197596728801727
+Train Epoch: 250 [30/150 (20%)] Generator Loss:-0.18637508153915405 Student Loss:8.002493917942047
+Train Epoch: 250 [60/150 (40%)] Generator Loss:-0.18607498705387115 Student Loss:8.303655624389648
+Train Epoch: 250 [90/150 (60%)] Generator Loss:-0.1859857589006424 Student Loss:8.468970954418182
+Train Epoch: 250 [120/150 (80%)] Generator Loss:-0.18550989031791687 Student Loss:8.10029411315918
+Accuracies=> Soft Vote:42.0900%, Hard Vote:40.6500%, Es Median/Min/Max:40.3700%/40.0900%/40.6500%
+
+tDG_2_XClassic_hl_r40 epoch 251
+Train Epoch: 251 [0/150 (0%)] Generator Loss:-0.185532346367836 Student Loss:8.216567933559418
+Train Epoch: 251 [30/150 (20%)] Generator Loss:-0.18643631041049957 Student Loss:8.237453937530518
+Train Epoch: 251 [60/150 (40%)] Generator Loss:-0.18619708716869354 Student Loss:8.02356332540512
+Train Epoch: 251 [90/150 (60%)] Generator Loss:-0.18535956740379333 Student Loss:7.760934889316559
+Train Epoch: 251 [120/150 (80%)] Generator Loss:-0.18618297576904297 Student Loss:8.22181624174118
+Accuracies=> Soft Vote:42.9200%, Hard Vote:40.9000%, Es Median/Min/Max:41.0100%/40.6000%/41.4200%
+
+tDG_2_XClassic_hl_r40 epoch 252
+Train Epoch: 252 [0/150 (0%)] Generator Loss:-0.18615931272506714 Student Loss:8.061024487018585
+Train Epoch: 252 [30/150 (20%)] Generator Loss:-0.1862572580575943 Student Loss:8.113330364227295
+Train Epoch: 252 [60/150 (40%)] Generator Loss:-0.1844821721315384 Student Loss:8.388817131519318
+Train Epoch: 252 [90/150 (60%)] Generator Loss:-0.18609808385372162 Student Loss:8.166531920433044
+Train Epoch: 252 [120/150 (80%)] Generator Loss:-0.18574021756649017 Student Loss:8.543878614902496
+Accuracies=> Soft Vote:42.1600%, Hard Vote:40.3800%, Es Median/Min/Max:40.6100%/40.2300%/40.9900%
+
+tDG_2_XClassic_hl_r40 epoch 253
+Train Epoch: 253 [0/150 (0%)] Generator Loss:-0.18656045198440552 Student Loss:8.28385728597641
+Train Epoch: 253 [30/150 (20%)] Generator Loss:-0.18455250561237335 Student Loss:8.271474480628967
+Train Epoch: 253 [60/150 (40%)] Generator Loss:-0.18597526848316193 Student Loss:7.931020081043243
+Train Epoch: 253 [90/150 (60%)] Generator Loss:-0.18477174639701843 Student Loss:8.329436302185059
+Train Epoch: 253 [120/150 (80%)] Generator Loss:-0.1862560361623764 Student Loss:8.153150737285614
+Accuracies=> Soft Vote:43.0700%, Hard Vote:42.0100%, Es Median/Min/Max:41.5950%/41.2200%/41.9700%
+
+tDG_2_XClassic_hl_r40 epoch 254
+Train Epoch: 254 [0/150 (0%)] Generator Loss:-0.18645544350147247 Student Loss:7.859734117984772
+Train Epoch: 254 [30/150 (20%)] Generator Loss:-0.18574754893779755 Student Loss:7.967609465122223
+Train Epoch: 254 [60/150 (40%)] Generator Loss:-0.18634411692619324 Student Loss:8.352047622203827
+Train Epoch: 254 [90/150 (60%)] Generator Loss:-0.1850455403327942 Student Loss:8.190114915370941
+Train Epoch: 254 [120/150 (80%)] Generator Loss:-0.18594862520694733 Student Loss:8.080091774463654
+Accuracies=> Soft Vote:42.6700%, Hard Vote:41.2800%, Es Median/Min/Max:41.1750%/40.2600%/42.0900%
+
+tDG_2_XClassic_hl_r40 epoch 255
+Train Epoch: 255 [0/150 (0%)] Generator Loss:-0.18658359348773956 Student Loss:8.837507009506226
+Train Epoch: 255 [30/150 (20%)] Generator Loss:-0.18609994649887085 Student Loss:8.453040063381195
+Train Epoch: 255 [60/150 (40%)] Generator Loss:-0.18589170277118683 Student Loss:8.446522533893585
+Train Epoch: 255 [90/150 (60%)] Generator Loss:-0.186622753739357 Student Loss:7.7818984389305115
+Train Epoch: 255 [120/150 (80%)] Generator Loss:-0.18552008271217346 Student Loss:8.681740403175354
+Accuracies=> Soft Vote:42.5400%, Hard Vote:41.5500%, Es Median/Min/Max:41.4150%/40.2900%/42.5400%
+
+tDG_2_XClassic_hl_r40 epoch 256
+Train Epoch: 256 [0/150 (0%)] Generator Loss:-0.18738771975040436 Student Loss:8.29680985212326
+Train Epoch: 256 [30/150 (20%)] Generator Loss:-0.1854059249162674 Student Loss:8.227332890033722
+Train Epoch: 256 [60/150 (40%)] Generator Loss:-0.18611817061901093 Student Loss:7.891115427017212
+Train Epoch: 256 [90/150 (60%)] Generator Loss:-0.1855969876050949 Student Loss:8.485948204994202
+Train Epoch: 256 [120/150 (80%)] Generator Loss:-0.18655477464199066 Student Loss:8.212419927120209
+Accuracies=> Soft Vote:43.0900%, Hard Vote:40.9500%, Es Median/Min/Max:41.3500%/40.8600%/41.8400%
+
+tDG_2_XClassic_hl_r40 epoch 257
+Train Epoch: 257 [0/150 (0%)] Generator Loss:-0.18544834852218628 Student Loss:7.629796028137207
+Train Epoch: 257 [30/150 (20%)] Generator Loss:-0.18695561587810516 Student Loss:8.619665026664734
+Train Epoch: 257 [60/150 (40%)] Generator Loss:-0.18568748235702515 Student Loss:8.389896631240845
+Train Epoch: 257 [90/150 (60%)] Generator Loss:-0.18603011965751648 Student Loss:7.944807946681976
+Train Epoch: 257 [120/150 (80%)] Generator Loss:-0.1859111785888672 Student Loss:8.522083342075348
+Accuracies=> Soft Vote:42.8300%, Hard Vote:41.5900%, Es Median/Min/Max:41.6250%/40.8300%/42.4200%
+
+tDG_2_XClassic_hl_r40 epoch 258
+Train Epoch: 258 [0/150 (0%)] Generator Loss:-0.18617525696754456 Student Loss:8.590039253234863
+Train Epoch: 258 [30/150 (20%)] Generator Loss:-0.18615032732486725 Student Loss:8.095291674137115
+Train Epoch: 258 [60/150 (40%)] Generator Loss:-0.18594983220100403 Student Loss:8.575881123542786
+Train Epoch: 258 [90/150 (60%)] Generator Loss:-0.1856597661972046 Student Loss:8.08074027299881
+Train Epoch: 258 [120/150 (80%)] Generator Loss:-0.18607006967067719 Student Loss:7.936901390552521
+Accuracies=> Soft Vote:42.0600%, Hard Vote:40.6500%, Es Median/Min/Max:40.8150%/39.9500%/41.6800%
+
+tDG_2_XClassic_hl_r40 epoch 259
+Train Epoch: 259 [0/150 (0%)] Generator Loss:-0.1856732964515686 Student Loss:7.925660848617554
+Train Epoch: 259 [30/150 (20%)] Generator Loss:-0.18641214072704315 Student Loss:8.384815096855164
+Train Epoch: 259 [60/150 (40%)] Generator Loss:-0.18547704815864563 Student Loss:8.265977144241333
+Train Epoch: 259 [90/150 (60%)] Generator Loss:-0.18607959151268005 Student Loss:8.15276575088501
+Train Epoch: 259 [120/150 (80%)] Generator Loss:-0.1854662001132965 Student Loss:7.8635939955711365
+Accuracies=> Soft Vote:41.9500%, Hard Vote:40.8100%, Es Median/Min/Max:40.9200%/40.1400%/41.7000%
+
+tDG_2_XClassic_hl_r40 epoch 260
+Train Epoch: 260 [0/150 (0%)] Generator Loss:-0.1860644817352295 Student Loss:7.819744050502777
+Train Epoch: 260 [30/150 (20%)] Generator Loss:-0.18599393963813782 Student Loss:8.459768533706665
+Train Epoch: 260 [60/150 (40%)] Generator Loss:-0.18542374670505524 Student Loss:8.41798621416092
+Train Epoch: 260 [90/150 (60%)] Generator Loss:-0.18680469691753387 Student Loss:8.663937151432037
+Train Epoch: 260 [120/150 (80%)] Generator Loss:-0.18632519245147705 Student Loss:8.279195427894592
+Accuracies=> Soft Vote:42.5800%, Hard Vote:41.2300%, Es Median/Min/Max:41.1750%/40.8700%/41.4800%
+
+tDG_2_XClassic_hl_r40 epoch 261
+Train Epoch: 261 [0/150 (0%)] Generator Loss:-0.18687832355499268 Student Loss:8.221959054470062
+Train Epoch: 261 [30/150 (20%)] Generator Loss:-0.1864783614873886 Student Loss:8.06920063495636
+Train Epoch: 261 [60/150 (40%)] Generator Loss:-0.18513496220111847 Student Loss:8.514784276485443
+Accuracies=> Soft Vote:41.9300%, Hard Vote:40.1800%, Es Median/Min/Max:40.7250%/40.6800%/40.7700%
+
+Goal 0.75: 0
+Goal 0.8: 0
+Goal 0.85: 0
+Goal 0.9: 0
+Best Acc=0.431400

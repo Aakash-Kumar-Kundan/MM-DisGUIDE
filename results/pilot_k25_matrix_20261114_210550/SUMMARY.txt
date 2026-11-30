@@ -1,0 +1,12 @@
+PROTOTYPE PILOT MATRIX (k=25 + LEARNED CONTROL) STARTED: Sat Nov 14 09:05:50 PM IST 2026
+=== PHASE 0: SMOKE TEST ===
+SMOKETEST_prototype_k25 -> Best Acc=0.016500
+Smoke test PASSED. Proceeding to pilot runs.
+=== PHASE 1: PILOT RUNS (k=25, seed=1) ===
+PILOT_real_k25_seed1 -> Best Acc=0.465000
+PILOT_shuffle_k25_seed1 -> Best Acc=0.435200
+PILOT_random_k25_seed1 -> Best Acc=0.396800
+PILOT_learned_k25_seed1 -> Best Acc=0.517700
+ALL PILOT RUNS COMPLETE: Mon Nov 16 08:08:56 AM IST 2026
+
+Compare all four. If learned >> real/shuffle/random, the bottleneck itself isn't the problem -- freezing is. If learned is ALSO far below our original 55-58% range, the k=25 bottleneck itself is too restrictive regardless of what's in the table, and this whole prototype-head direction should be abandoned in favor of the original cross-attention architecture (reported honestly as: fusion helps a little, content doesn't matter, and we couldn't find a sound architecture where content matters without destroying overall accuracy).

@@ -1,0 +1,11 @@
+PROTOTYPE PILOT MATRIX STARTED: Thu Nov 12 10:08:56 AM IST 2026
+=== PHASE 0: SMOKE TEST ===
+SMOKETEST_prototype -> Best Acc=0.012900
+Smoke test PASSED. Proceeding to pilot runs.
+=== PHASE 1: PILOT RUNS (k=10, seed=1) ===
+PILOT_real_k10_seed1 -> Best Acc=0.295200
+PILOT_shuffle_k10_seed1 -> Best Acc=0.349400
+PILOT_random_k10_seed1 -> Best Acc=0.332300
+ALL PILOT RUNS COMPLETE: Fri Nov 13 12:26:21 PM IST 2026
+
+PILOT COMPLETE -- compare PILOT_real_k10_seed1 vs PILOT_random_k10_seed1. If real clearly exceeds random, run run_full_prototype_matrix.sh next.

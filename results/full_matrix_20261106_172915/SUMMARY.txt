@@ -1,0 +1,20 @@
+FULL EXPERIMENT MATRIX STARTED: Fri Nov  6 05:29:15 PM IST 2026
+=== PHASE 0: SMOKE TEST ===
+SMOKETEST_multimodal -> Best Acc=0.017800
+Smoke test PASSED. Proceeding to full runs.
+=== PHASE 1: Image-only baseline, 2 more seeds ===
+A_imageonly_seed2 -> Best Acc=0.558600
+A_imageonly_seed3 -> Best Acc=0.566200
+=== PHASE 2: Multimodal real GloVe, 3 seeds ===
+B_multimodal_real_seed1 -> Best Acc=0.591900
+B_multimodal_real_seed2 -> Best Acc=0.553900
+B_multimodal_real_seed3 -> Best Acc=0.559500
+=== PHASE 3: Multimodal shuffled GloVe (control), 3 seeds ===
+C_multimodal_shuffle_seed1 -> Best Acc=0.585800
+C_multimodal_shuffle_seed2 -> Best Acc=0.518800
+C_multimodal_shuffle_seed3 -> Best Acc=0.571400
+=== PHASE 4: Multimodal random vectors (control), 3 seeds ===
+D_multimodal_random_seed1 -> Best Acc=0.584400
+D_multimodal_random_seed2 -> Best Acc=0.586900
+D_multimodal_random_seed3 -> Best Acc=0.585800
+ALL RUNS COMPLETE: Wed Nov 11 02:48:01 PM IST 2026
