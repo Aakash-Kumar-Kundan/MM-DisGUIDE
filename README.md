@@ -4,7 +4,7 @@
 This project presents **MM-DisGUIDE**, a multimodal extension of DisGUIDE (Hard-Label Data-Free Model Extraction). While original data-free extraction relies purely on visual queries to a black-box teacher, MM-DisGUIDE investigates fusing visual feature representations with semantic text embeddings (GloVe vectors for CIFAR-100 classes). Across our experimental progression:
 1. We diagnosed that naive cross-attention fusion decoupled the classification head from embedding identity (rendering real and shuffled semantics mathematically equivalent).
 2. We developed class-identity-bound semantic prototype heads (via PCA reduction, cosine similarity classification, and hyperspherical geometry).
-3. We investigated bottleneck capacity ($k=10, 25, 100$) and multi-seed stability, proving that while $k=25$ was capacity-limited, expanding to $k=100$ establishes a $+2.25\%$ advantage for real semantics over shuffled controls, while quasi-orthogonal random prototypes reveal an Equiangular Tight Frame (ETF) property.
+3. We investigated bottleneck capacity ($k=10, 25, 100$) and multi-seed stability, proving that while $k=25$ was capacity-limited, expanding to $k=100$ establishes a $+2.25\%$ advantage for real semantics over shuffled controls, while quasi-orthogonal random prototypes reveal an Equiangular Tight Frame ( ETF ) property.
 4. We explored architectural alternatives (Early Concat+MLP Fusion and Gated Fusion), reconciling semantic constraints with non-linear representation capacity.
 
 ---
